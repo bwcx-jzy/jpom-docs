@@ -13,7 +13,7 @@ export default <Footer>{
     penName +
     footerTitle +
     // " | " +
-    '<p><a href="/pages/user/">我们用户</a> | <a href="/pages/praise/friends/">贡献者们</a> | <a href="/pages/souvenir/">专属纪念品</a></p>'
+    '<p><a href="/pages/user/">我们用户</a> | <a href="/pages/praise/friends/">贡献者们</a> | <a href="/pages/souvenir/">专属纪念品</a> | <a href="/pages/aishop/">AI 订阅代充</a></p>'
     +
     "<span id='busuanzi_container_site_pv'>本站访问量：<span id='busuanzi_value_site_pv'>-</span></span>" +
     " | " +

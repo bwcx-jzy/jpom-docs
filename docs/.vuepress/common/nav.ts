@@ -175,6 +175,7 @@ export default [
           { text: "🔋赞赏支持💰", link: "/pages/praise/" },
           { text: "📑赞赏记录", link: "/pages/praise/publicity/" },
           { text: "🎁专属纪念品", link: "/pages/souvenir/" },
+          { text: "🤖AI 订阅代充", link: "/pages/aishop/" },
           { text: "💬社群讨论", link: "/pages/praise/join/" },
         ],
       },

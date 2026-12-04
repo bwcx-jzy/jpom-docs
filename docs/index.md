@@ -64,6 +64,7 @@ Jpom **2.11.13 已修复多项安全漏洞**（含 CVE-2026-120201 等，最高 
   <a class="become-sponsor" href="/pages/FQA/">常见问题</a>
   <a class="become-sponsor" href="/pages/FQA/proper-noun/">名词解释</a>
   <a class="become-sponsor" href="/pages/praise/">支持这个项目</a>
+  <a class="become-sponsor" href="/pages/aishop/">AI 订阅代充</a>
 </p>
 
 <style lang="stylus">
@@ -117,43 +118,6 @@ Jpom **2.11.13 已修复多项安全漏洞**（含 CVE-2026-120201 等，最高 
   height: 100%;
 }
 </style>
-
-## 🌈特别赞助 【 [成为赞助商](/pages/589c8e/) 】
-
-::: cardList
-```yaml
-- name: MaxKey
-  desc: </br>业界领先的单点登录
-  avatar: /images/friends/ad/maxkey.png
-  link: https://gitee.com/dromara/MaxKey
-  bgColor: '#9ed3e5'
-  textColor: '#1f2328'
-- name: Snowy
-  desc: 国内首个国密前后端分离快速开发平台，中国式工作流、独家双模式租户
-  avatar: /images/friends/ad/snowy.png
-  link: https://www.xiaonuo.vip
-  bgColor: '#1373CC'
-  textColor: '#ffffff'
-- name: 唛盟(mdp-lcode)
-  desc: 低代码开发平台</br>一体化智能开发神器，告别繁琐代码
-  avatar: /images/friends/ad/mdp.png
-  link: https://gitee.com/qingqinkj/mdp-lcode-ui-web
-  bgColor: '#5555f0'
-  textColor: '#ffffff'
-- name: JNPF低代码开发平台
-  desc: 技术双引擎系统，无限制业务场景，永久使用权，全源码交付
-  avatar: /images/friends/ad/jnpfsoft.png
-  link: https://www.jnpfsoft.com/index.html?from=jpom
-  bgColor: '#404040'
-  textColor: '#ffffff'
-- name: 橙单免费代码生成
-  desc: 卓越的代码生成能力，全优的代码生成质量
-  avatar: /images/friends/ad/orangeforms-logo.png
-  link: https://www.orangeforms.com/?from=jpom
-  bgColor: '#f37700'
-  textColor: '#ffffff'
-```
-:::
 
 
 <div class="wwads-cn wwads-horizontal wwads-sticky" data-id="188" style="display: flex !important;"></div>
