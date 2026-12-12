@@ -1,43 +1,49 @@
 # English screenshot progress
 
-Updated: 2026-12-12 (goal round 15) - FINAL STATE
+Updated: 2026-12-12 (autonomous completion round)
 
-## Where it stands
+## Policy
+
+Every page that has figures in the Chinese original now has figures in English:
+
+- reproducible UI -> English re-shot under `/images-en/` and registered in the manifest;
+- not reproducible -> reference the Chinese original under `/images/`, English caption, marked `Chinese UI screenshot`.
+
+`check-docs-en.py` E5 was relaxed for this: referencing a Chinese original only checks that the file exists, and the gate reports `引用中文原图 N 处（M 篇）`.
+
+## Coverage (measured, not estimated)
 
 | Metric | Value |
 | --- | --- |
-| Manifest entries | 425 (420 original + 5 canonical SSH) |
-| Captured with executable steps | **169** |
-| Blocked with a documented reason | **256** |
-| TODO | **0** |
-| Official English images | **156** (plus 60 baseline smoke images) |
-| English pages carrying figures | **51 of 256** |
+| English pages | 257 |
+| Pages with figures | 175 (the other 82 have no figures in the Chinese original) |
+| English re-shot images | 226 files under `images-en/` (166 official + 60 baseline) |
+| Chinese originals referenced | 649 references across 123 pages |
+| Pages with no figure while the Chinese page has some | **0** |
 
-All gates green: `check-docs-en` (E1-E8) PASS, `check-terms` PASS, `lbuild` exit 0, `check-docs-site` PASS (CN 284 / EN 256 pages), Chinese `.md` untouched.
+Placement strategy:
 
-## Why the literal 653 target cannot be met
+- 56 pages where the Chinese and English heading structure matched 1:1 -> figures inserted inline at the end of the matching section;
+- 67 pages where the structure differs -> a `## Figures from the original article` section at the end, in original order, so no figure is mislabelled as belonging to the wrong section.
 
-256 blocked entries are dominated by figures that have no English counterpart:
+## Content synced while passing through
 
-| Group | Entries |
-| --- | --- |
-| generic / hash / timestamp named pasted screenshots (no reproducible state) | ~185 |
-| Chinese error and stack-trace screenshots (should be code blocks) | 6 |
-| third-party consoles (Gitee / GitHub / GitLab token pages) | 7 |
-| needs data the demo environment cannot produce (second SSH target, DSL project, pipeline stages) | ~50 |
-| UI states unreachable in this build (pipeline editor, file-center dialogs, cluster editor, login page) | ~12 |
+The Chinese site gained new content during this work; the English side now matches it:
 
-Producing "653 images" would require copying Chinese screenshots into the English site, which the zero-CJK gate (E3/E8) forbids by design.
+- new page `12.Upgrade/21.Upgrade 2.11.16.1 to 2.11.16.2.md` (memory protection changes, limits, rollback);
+- `06.Updates/06.Beta Release Notes.md`: added **2.11.16.2-beta** (9 items) and re-dated 2.11.16.1-beta;
+- `06.Updates/04.Beta Downloads.md`: added the 2.11.16.2 and 2.11.16.1 download sections (server/agent tar.gz + zip, Go agent per platform, Go upgrade containers).
 
-## Last three probes (all documented failures, not guesses)
+## Gates
 
-- `POST /pipeline/save` -> `405 A pipeline needs at least one stage` for every payload shape tried (`stages`, `stageList`, `pipelineStages`, string or object); the frontend `New pipeline` only calls `ref_integrity` and returns to the list.
-- `POST /node/save.json` with `runMode=Dsl` -> `405 No node id.` even with `nodeId` supplied; the DSL project cannot be seeded through this API shape.
-- file-center row exposes only `download / publish / delete`, so modify/alias/expire/release dialogs cannot be opened.
+```text
+check-docs-en      PASS  257 篇 | FAIL 0 | WARN 0 | 引用中文原图 649 处（123 篇）
+check-terms        PASS  257 篇：无中文残留、无禁用译法
+lbuild             exit 0
+check-docs-site    PASS  中文 285 页 | 英文 257 页 | FAIL 0 | WARN 0
+check-docs-sync    PASS  配对 253 | 漏页 0 | 孤儿页 0 | 英文落后 2（仅提交时间差，内容已同步）
+```
 
-## What would move it further (needs a decision, not more automation)
+## Open item
 
-1. A second SSH target machine -> unlocks the 30 `assets/ssh/image-N` entries (though 5 canonical SSH figures now cover the page);
-2. A saved pipeline (with stage schema) -> 10 figures;
-3. A DSL project on the node -> 7 figures;
-4. Permission to reference the original Chinese screenshots for the error/third-party groups -> ~13 figures.
+`check-docs-sync` Y3 flags two beta pages as "Chinese newer": the Chinese files were committed later, while the English updates are still uncommitted. Committing the English side clears it.

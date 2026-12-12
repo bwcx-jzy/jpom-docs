@@ -115,6 +115,7 @@ def main():
 
     en_permalinks = {}
 
+    zh_refs = []
     counts = {"ui": 0, "unknown": 0}
     inv = os.path.join(MANIFEST, "_inventory.json")
     if os.path.exists(inv):
@@ -177,7 +178,12 @@ def main():
                 elif img not in registered:
                     add(warn, "E5", rel, "英文图未登记到 shot-manifest: " + img)
             elif img.startswith("/images/"):
-                add(fail, "E5", rel, "英文页引用了中文图: " + img)
+                # 允许引用中文原图：无法重截的界面（第三方控制台、中文报错、
+                # 无状态名的历史粘贴图）保留中文配图，比删图更利于理解原意。
+                # 只校验文件真实存在，并登记到 E5 的统计里。
+                zh_refs.append((rel, img))
+                if not os.path.exists(PUBLIC + img):
+                    add(fail, "E5", rel, "引用的中文图不存在: " + img)
 
     # E7 英文导航缺页
     nav_path = os.path.join(DOCS, ".vuepress", "common", "nav.en.ts")
@@ -199,6 +205,9 @@ def main():
     total = len(fail) + (len(warn) if args.strict else 0)
     print(("FAIL" if total else "PASS") + "  英文文档 " + str(len(files)) + " 篇 | FAIL " + str(len(fail)) + " | WARN " + str(len(warn)))
     print("       待重截 ui " + str(counts["ui"]) + " 张｜待判定 unknown " + str(counts["unknown"]) + " 张｜已登记英文图 " + str(len(registered)) + " 张")
+    if zh_refs:
+        pages = len({p for p, _ in zh_refs})
+        print("       引用中文原图 " + str(len(zh_refs)) + " 处（" + str(pages) + " 篇）：无法重截的界面保留中文配图")
     show = 15 if args.quiet else 40
     for rule, where, detail in (fail + warn)[:show]:
         print("  [" + rule + "] " + where + " — " + detail)

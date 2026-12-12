@@ -1007,10 +1007,12 @@
       "image": "/images-en/assets/docker/console/image.png",
       "zhImage": "/images/assets/docker/console/image.png",
       "kind": "ui",
-      "route": "/docker/list",
+      "route": "/system/assets/docker-list",
       "dataset": "en-demo-basic",
       "preconditions": [],
-      "steps": [],
+      "steps": [
+        "wait:2500"
+      ],
       "viewport": {
         "width": 1600,
         "height": 1000
@@ -1020,8 +1022,7 @@
         "lang=en-US"
       ],
       "waitMs": 3000,
-      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
-      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
     },
     {
       "image": "/images-en/assets/docker/console/image-1.png",
@@ -1030,7 +1031,9 @@
       "route": "/docker/list",
       "dataset": "en-demo-basic",
       "preconditions": [],
-      "steps": [],
+      "steps": [
+        "wait:2500"
+      ],
       "viewport": {
         "width": 1600,
         "height": 1000
@@ -1040,17 +1043,19 @@
         "lang=en-US"
       ],
       "waitMs": 3000,
-      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
-      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
     },
     {
       "image": "/images-en/assets/docker/console/image-2.png",
       "zhImage": "/images/assets/docker/console/image-2.png",
       "kind": "ui",
-      "route": "/docker/list",
+      "route": "/system/assets/docker-list",
       "dataset": "en-demo-basic",
       "preconditions": [],
-      "steps": [],
+      "steps": [
+        "clickNth:.ant-table-row a,.ant-table-row button#2",
+        "wait:5500"
+      ],
       "viewport": {
         "width": 1600,
         "height": 1000
@@ -1060,17 +1065,19 @@
         "lang=en-US"
       ],
       "waitMs": 3000,
-      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
-      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
     },
     {
       "image": "/images-en/assets/docker/console/image-3.png",
       "zhImage": "/images/assets/docker/console/image-3.png",
       "kind": "ui",
-      "route": "/docker/list",
+      "route": "/system/assets/docker-list",
       "dataset": "en-demo-basic",
       "preconditions": [],
-      "steps": [],
+      "steps": [
+        "clickNth:.ant-table-row a,.ant-table-row button#2",
+        "wait:5500"
+      ],
       "viewport": {
         "width": 1600,
         "height": 1000
@@ -1080,8 +1087,7 @@
         "lang=en-US"
       ],
       "waitMs": 3000,
-      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
-      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
     },
     {
       "image": "/images-en/assets/docker/console/image-4.png",
@@ -1267,10 +1273,15 @@
       "image": "/images-en/assets/docker/console/image-13.png",
       "zhImage": "/images/assets/docker/console/image-13.png",
       "kind": "ui",
-      "route": "/docker/list",
+      "route": "/system/assets/docker-list",
       "dataset": "en-demo-basic",
       "preconditions": [],
-      "steps": [],
+      "steps": [
+        "clickNth:.ant-table-row a,.ant-table-row button#2",
+        "wait:5500",
+        "clickNth:.docker-menu .ant-menu-item#1",
+        "wait:2500"
+      ],
       "viewport": {
         "width": 1600,
         "height": 1000
@@ -1280,17 +1291,21 @@
         "lang=en-US"
       ],
       "waitMs": 3000,
-      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
-      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
     },
     {
       "image": "/images-en/assets/docker/console/image-15.png",
       "zhImage": "/images/assets/docker/console/image-15.png",
       "kind": "ui",
-      "route": "/docker/list",
+      "route": "/system/assets/docker-list",
       "dataset": "en-demo-basic",
       "preconditions": [],
-      "steps": [],
+      "steps": [
+        "clickNth:.ant-table-row a,.ant-table-row button#2",
+        "wait:5500",
+        "clickNth:.docker-menu .ant-menu-item#2",
+        "wait:2500"
+      ],
       "viewport": {
         "width": 1600,
         "height": 1000
@@ -1300,8 +1315,7 @@
         "lang=en-US"
       ],
       "waitMs": 3000,
-      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
-      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
     },
     {
       "image": "/images-en/assets/docker/console/image-16.png",
@@ -1487,10 +1501,15 @@
       "image": "/images-en/assets/docker/console/image-25.png",
       "zhImage": "/images/assets/docker/console/image-25.png",
       "kind": "ui",
-      "route": "/docker/list",
+      "route": "/system/assets/docker-list",
       "dataset": "en-demo-basic",
       "preconditions": [],
-      "steps": [],
+      "steps": [
+        "clickNth:.ant-table-row a,.ant-table-row button#2",
+        "wait:5500",
+        "clickNth:.docker-menu .ant-menu-item#3",
+        "wait:2500"
+      ],
       "viewport": {
         "width": 1600,
         "height": 1000
@@ -1500,17 +1519,21 @@
         "lang=en-US"
       ],
       "waitMs": 3000,
-      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
-      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
     },
     {
       "image": "/images-en/assets/docker/console/image-26.png",
       "zhImage": "/images/assets/docker/console/image-26.png",
       "kind": "ui",
-      "route": "/docker/list",
+      "route": "/system/assets/docker-list",
       "dataset": "en-demo-basic",
       "preconditions": [],
-      "steps": [],
+      "steps": [
+        "clickNth:.ant-table-row a,.ant-table-row button#2",
+        "wait:5500",
+        "clickNth:.docker-menu .ant-menu-item#4",
+        "wait:2500"
+      ],
       "viewport": {
         "width": 1600,
         "height": 1000
@@ -1520,17 +1543,21 @@
         "lang=en-US"
       ],
       "waitMs": 3000,
-      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
-      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
     },
     {
       "image": "/images-en/assets/docker/console/image-27.png",
       "zhImage": "/images/assets/docker/console/image-27.png",
       "kind": "ui",
-      "route": "/docker/list",
+      "route": "/system/assets/docker-list",
       "dataset": "en-demo-basic",
       "preconditions": [],
-      "steps": [],
+      "steps": [
+        "clickNth:.ant-table-row a,.ant-table-row button#2",
+        "wait:5500",
+        "clickNth:.docker-menu .ant-menu-item#5",
+        "wait:2500"
+      ],
       "viewport": {
         "width": 1600,
         "height": 1000
@@ -1540,17 +1567,21 @@
         "lang=en-US"
       ],
       "waitMs": 3000,
-      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
-      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
     },
     {
       "image": "/images-en/assets/docker/console/image-28.png",
       "zhImage": "/images/assets/docker/console/image-28.png",
       "kind": "ui",
-      "route": "/docker/list",
+      "route": "/system/assets/docker-list",
       "dataset": "en-demo-basic",
       "preconditions": [],
-      "steps": [],
+      "steps": [
+        "clickNth:.ant-table-row a,.ant-table-row button#2",
+        "wait:5500",
+        "clickNth:.docker-menu .ant-menu-item#6",
+        "wait:2500"
+      ],
       "viewport": {
         "width": 1600,
         "height": 1000
@@ -1560,8 +1591,7 @@
         "lang=en-US"
       ],
       "waitMs": 3000,
-      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
-      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
     },
     {
       "image": "/images-en/assets/docker/console/image-29.png",
