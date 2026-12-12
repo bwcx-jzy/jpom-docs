@@ -1,426 +1,406 @@
 {
- "chapter": "实践案例/009.解决方案",
- "doc": "实践案例/009.解决方案",
- "images": [
-  {
-   "image": "/images-en/simple-solution-01/pic/image-20220614224953194.png",
-   "zhImage": "/images/simple-solution-01/pic/image-20220614224953194.png",
-   "kind": "ui",
-   "route": "/node/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md"
-  },
-  {
-   "image": "/images-en/simple-solution-01/pic/image-20220614231722150.png",
-   "zhImage": "/images/simple-solution-01/pic/image-20220614231722150.png",
-   "kind": "ui",
-   "route": "/node/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md"
-  },
-  {
-   "image": "/images-en/simple-solution-01/pic/image-20220614231941889.png",
-   "zhImage": "/images/simple-solution-01/pic/image-20220614231941889.png",
-   "kind": "ui",
-   "route": "/node/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md"
-  },
-  {
-   "image": "/images-en/simple-solution-01/pic/image-20220614232352909.png",
-   "zhImage": "/images/simple-solution-01/pic/image-20220614232352909.png",
-   "kind": "ui",
-   "route": "/node/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md"
-  },
-  {
-   "image": "/images-en/simple-solution-01/pic/image-20220615215035447.png",
-   "zhImage": "/images/simple-solution-01/pic/image-20220615215035447.png",
-   "kind": "ui",
-   "route": "/node/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md"
-  },
-  {
-   "image": "/images-en/simple-solution-01/pic/image-20220615215228148.png",
-   "zhImage": "/images/simple-solution-01/pic/image-20220615215228148.png",
-   "kind": "ui",
-   "route": "/node/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md"
-  },
-  {
-   "image": "/images-en/simple-solution-01/pic/image-20220615215335584.png",
-   "zhImage": "/images/simple-solution-01/pic/image-20220615215335584.png",
-   "kind": "ui",
-   "route": "/node/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md"
-  },
-  {
-   "image": "/images-en/simple-solution-01/pic/image-20220615215819628.png",
-   "zhImage": "/images/simple-solution-01/pic/image-20220615215819628.png",
-   "kind": "ui",
-   "route": "/node/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md"
-  },
-  {
-   "image": "/images-en/simple-solution-01/pic/image-20220615220200670.png",
-   "zhImage": "/images/simple-solution-01/pic/image-20220615220200670.png",
-   "kind": "ui",
-   "route": "/node/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md"
-  },
-  {
-   "image": "/images-en/simple-solution-01/pic/image-20220615222812949.png",
-   "zhImage": "/images/simple-solution-01/pic/image-20220615222812949.png",
-   "kind": "ui",
-   "route": "/node/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md"
-  },
-  {
-   "image": "/images-en/simple-solution-01/pic/image-20220615222931149.png",
-   "zhImage": "/images/simple-solution-01/pic/image-20220615222931149.png",
-   "kind": "ui",
-   "route": "/node/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md"
-  },
-  {
-   "image": "/images-en/simple-solution-01/pic/image-20220615223136196.png",
-   "zhImage": "/images/simple-solution-01/pic/image-20220615223136196.png",
-   "kind": "ui",
-   "route": "/node/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md"
-  },
-  {
-   "image": "/images-en/simple-solution-01/pic/image-20220615225311404.png",
-   "zhImage": "/images/simple-solution-01/pic/image-20220615225311404.png",
-   "kind": "ui",
-   "route": "/node/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md"
-  },
-  {
-   "image": "/images-en/simple-solution-01/pic/image-20220615225707700.png",
-   "zhImage": "/images/simple-solution-01/pic/image-20220615225707700.png",
-   "kind": "ui",
-   "route": "/node/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md"
-  },
-  {
-   "image": "/images-en/simple-solution-01/pic/image-20220615225925904.png",
-   "zhImage": "/images/simple-solution-01/pic/image-20220615225925904.png",
-   "kind": "ui",
-   "route": "/node/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md"
-  },
-  {
-   "image": "/images-en/simple-solution-01/pic/image-20220615231441921.png",
-   "zhImage": "/images/simple-solution-01/pic/image-20220615231441921.png",
-   "kind": "ui",
-   "route": "/node/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md"
-  },
-  {
-   "image": "/images-en/simple-solution-01/pic/image-20220615231943904.png",
-   "zhImage": "/images/simple-solution-01/pic/image-20220615231943904.png",
-   "kind": "ui",
-   "route": "/node/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md"
-  },
-  {
-   "image": "/images-en/simple-solution-01/pic/image-20220615232111198.png",
-   "zhImage": "/images/simple-solution-01/pic/image-20220615232111198.png",
-   "kind": "ui",
-   "route": "/node/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md"
-  },
-  {
-   "image": "/images-en/simple-solution-01/pic/image-20220615232431060.png",
-   "zhImage": "/images/simple-solution-01/pic/image-20220615232431060.png",
-   "kind": "ui",
-   "route": "/node/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md"
-  },
-  {
-   "image": "/images-en/simple-solution-01/pic/image-20220615232908740.png",
-   "zhImage": "/images/simple-solution-01/pic/image-20220615232908740.png",
-   "kind": "ui",
-   "route": "/node/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md"
-  }
- ]
+  "chapter": "实践案例/009.解决方案",
+  "doc": "实践案例/009.解决方案",
+  "images": [
+    {
+      "image": "/images-en/simple-solution-01/pic/image-20220614224953194.png",
+      "zhImage": "/images/simple-solution-01/pic/image-20220614224953194.png",
+      "kind": "ui",
+      "route": "/node/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+      "blocked": "timestamp-named screenshot pasted by the Chinese author (image-2022...); the English page narrates the same states instead of cloning every screenshot"
+    },
+    {
+      "image": "/images-en/simple-solution-01/pic/image-20220614231722150.png",
+      "zhImage": "/images/simple-solution-01/pic/image-20220614231722150.png",
+      "kind": "ui",
+      "route": "/node/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+      "blocked": "timestamp-named screenshot pasted by the Chinese author (image-2022...); the English page narrates the same states instead of cloning every screenshot"
+    },
+    {
+      "image": "/images-en/simple-solution-01/pic/image-20220614231941889.png",
+      "zhImage": "/images/simple-solution-01/pic/image-20220614231941889.png",
+      "kind": "ui",
+      "route": "/node/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+      "blocked": "timestamp-named screenshot pasted by the Chinese author (image-2022...); the English page narrates the same states instead of cloning every screenshot"
+    },
+    {
+      "image": "/images-en/simple-solution-01/pic/image-20220614232352909.png",
+      "zhImage": "/images/simple-solution-01/pic/image-20220614232352909.png",
+      "kind": "ui",
+      "route": "/node/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+      "blocked": "timestamp-named screenshot pasted by the Chinese author (image-2022...); the English page narrates the same states instead of cloning every screenshot"
+    },
+    {
+      "image": "/images-en/simple-solution-01/pic/image-20220615215035447.png",
+      "zhImage": "/images/simple-solution-01/pic/image-20220615215035447.png",
+      "kind": "ui",
+      "route": "/node/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+      "blocked": "timestamp-named screenshot pasted by the Chinese author (image-2022...); the English page narrates the same states instead of cloning every screenshot"
+    },
+    {
+      "image": "/images-en/simple-solution-01/pic/image-20220615215228148.png",
+      "zhImage": "/images/simple-solution-01/pic/image-20220615215228148.png",
+      "kind": "ui",
+      "route": "/node/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+      "blocked": "timestamp-named screenshot pasted by the Chinese author (image-2022...); the English page narrates the same states instead of cloning every screenshot"
+    },
+    {
+      "image": "/images-en/simple-solution-01/pic/image-20220615215335584.png",
+      "zhImage": "/images/simple-solution-01/pic/image-20220615215335584.png",
+      "kind": "ui",
+      "route": "/node/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+      "blocked": "timestamp-named screenshot pasted by the Chinese author (image-2022...); the English page narrates the same states instead of cloning every screenshot"
+    },
+    {
+      "image": "/images-en/simple-solution-01/pic/image-20220615215819628.png",
+      "zhImage": "/images/simple-solution-01/pic/image-20220615215819628.png",
+      "kind": "ui",
+      "route": "/node/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+      "blocked": "timestamp-named screenshot pasted by the Chinese author (image-2022...); the English page narrates the same states instead of cloning every screenshot"
+    },
+    {
+      "image": "/images-en/simple-solution-01/pic/image-20220615220200670.png",
+      "zhImage": "/images/simple-solution-01/pic/image-20220615220200670.png",
+      "kind": "ui",
+      "route": "/node/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+      "blocked": "timestamp-named screenshot pasted by the Chinese author (image-2022...); the English page narrates the same states instead of cloning every screenshot"
+    },
+    {
+      "image": "/images-en/simple-solution-01/pic/image-20220615222812949.png",
+      "zhImage": "/images/simple-solution-01/pic/image-20220615222812949.png",
+      "kind": "ui",
+      "route": "/node/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+      "blocked": "timestamp-named screenshot pasted by the Chinese author (image-2022...); the English page narrates the same states instead of cloning every screenshot"
+    },
+    {
+      "image": "/images-en/simple-solution-01/pic/image-20220615222931149.png",
+      "zhImage": "/images/simple-solution-01/pic/image-20220615222931149.png",
+      "kind": "ui",
+      "route": "/node/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+      "blocked": "timestamp-named screenshot pasted by the Chinese author (image-2022...); the English page narrates the same states instead of cloning every screenshot"
+    },
+    {
+      "image": "/images-en/simple-solution-01/pic/image-20220615223136196.png",
+      "zhImage": "/images/simple-solution-01/pic/image-20220615223136196.png",
+      "kind": "ui",
+      "route": "/node/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+      "blocked": "timestamp-named screenshot pasted by the Chinese author (image-2022...); the English page narrates the same states instead of cloning every screenshot"
+    },
+    {
+      "image": "/images-en/simple-solution-01/pic/image-20220615225311404.png",
+      "zhImage": "/images/simple-solution-01/pic/image-20220615225311404.png",
+      "kind": "ui",
+      "route": "/node/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+      "blocked": "timestamp-named screenshot pasted by the Chinese author (image-2022...); the English page narrates the same states instead of cloning every screenshot"
+    },
+    {
+      "image": "/images-en/simple-solution-01/pic/image-20220615225707700.png",
+      "zhImage": "/images/simple-solution-01/pic/image-20220615225707700.png",
+      "kind": "ui",
+      "route": "/node/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+      "blocked": "timestamp-named screenshot pasted by the Chinese author (image-2022...); the English page narrates the same states instead of cloning every screenshot"
+    },
+    {
+      "image": "/images-en/simple-solution-01/pic/image-20220615225925904.png",
+      "zhImage": "/images/simple-solution-01/pic/image-20220615225925904.png",
+      "kind": "ui",
+      "route": "/node/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+      "blocked": "timestamp-named screenshot pasted by the Chinese author (image-2022...); the English page narrates the same states instead of cloning every screenshot"
+    },
+    {
+      "image": "/images-en/simple-solution-01/pic/image-20220615231441921.png",
+      "zhImage": "/images/simple-solution-01/pic/image-20220615231441921.png",
+      "kind": "ui",
+      "route": "/node/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+      "blocked": "timestamp-named screenshot pasted by the Chinese author (image-2022...); the English page narrates the same states instead of cloning every screenshot"
+    },
+    {
+      "image": "/images-en/simple-solution-01/pic/image-20220615231943904.png",
+      "zhImage": "/images/simple-solution-01/pic/image-20220615231943904.png",
+      "kind": "ui",
+      "route": "/node/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+      "blocked": "timestamp-named screenshot pasted by the Chinese author (image-2022...); the English page narrates the same states instead of cloning every screenshot"
+    },
+    {
+      "image": "/images-en/simple-solution-01/pic/image-20220615232111198.png",
+      "zhImage": "/images/simple-solution-01/pic/image-20220615232111198.png",
+      "kind": "ui",
+      "route": "/node/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+      "blocked": "timestamp-named screenshot pasted by the Chinese author (image-2022...); the English page narrates the same states instead of cloning every screenshot"
+    },
+    {
+      "image": "/images-en/simple-solution-01/pic/image-20220615232431060.png",
+      "zhImage": "/images/simple-solution-01/pic/image-20220615232431060.png",
+      "kind": "ui",
+      "route": "/node/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+      "blocked": "timestamp-named screenshot pasted by the Chinese author (image-2022...); the English page narrates the same states instead of cloning every screenshot"
+    },
+    {
+      "image": "/images-en/simple-solution-01/pic/image-20220615232908740.png",
+      "zhImage": "/images/simple-solution-01/pic/image-20220615232908740.png",
+      "kind": "ui",
+      "route": "/node/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+      "blocked": "timestamp-named screenshot pasted by the Chinese author (image-2022...); the English page narrates the same states instead of cloning every screenshot"
+    }
+  ]
 }

@@ -1,153 +1,167 @@
 {
- "chapter": "文档/070.触发器与开放接口",
- "doc": "文档/070.触发器与开放接口",
- "images": [
-  {
-   "image": "/images-en/openapi/script-trigger-dialog.png",
-   "zhImage": "/images/openapi/script-trigger-dialog.png",
-   "kind": "ui",
-   "route": "/system/config",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/config，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/070.触发器与开放接口/040.开放接口-脚本与命令.md"
-  },
-  {
-   "image": "/images-en/openapi/build-trigger-dialog.png",
-   "zhImage": "/images/openapi/build-trigger-dialog.png",
-   "kind": "ui",
-   "route": "/system/config",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/config，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/070.触发器与开放接口/050.开放接口-项目与SSH项目.md"
-  },
-  {
-   "image": "/images-en/openapi/trigger-manage.png",
-   "zhImage": "/images/openapi/trigger-manage.png",
-   "kind": "ui",
-   "route": "/system/config",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/config，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/070.触发器与开放接口/010.触发器与开放接口总览.md"
-  },
-  {
-   "image": "/images-en/openapi/build-trigger-dialog.png",
-   "zhImage": "/images/openapi/build-trigger-dialog.png",
-   "kind": "ui",
-   "route": "/system/config",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/config，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/070.触发器与开放接口/030.开放接口-构建与流水线.md"
-  },
-  {
-   "image": "/images-en/openapi/trigger-manage.png",
-   "zhImage": "/images/openapi/trigger-manage.png",
-   "kind": "ui",
-   "route": "/system/config",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/config，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/070.触发器与开放接口/070.开放接口错误码与排查.md"
-  },
-  {
-   "image": "/images-en/openapi/build-trigger-dialog.png",
-   "zhImage": "/images/openapi/build-trigger-dialog.png",
-   "kind": "ui",
-   "route": "/system/config",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/config，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/070.触发器与开放接口/060.开放接口-变量备份与文件下载.md"
-  },
-  {
-   "image": "/images-en/openapi/trigger-manage.png",
-   "zhImage": "/images/openapi/trigger-manage.png",
-   "kind": "ui",
-   "route": "/system/config",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/config，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/070.触发器与开放接口/020.触发器地址与Token管理.md"
-  }
- ]
+  "chapter": "文档/070.触发器与开放接口",
+  "doc": "文档/070.触发器与开放接口",
+  "images": [
+    {
+      "image": "/images-en/openapi/script-trigger-dialog.png",
+      "zhImage": "/images/openapi/script-trigger-dialog.png",
+      "kind": "ui",
+      "route": "/system/config",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/070.触发器与开放接口/040.开放接口-脚本与命令.md",
+      "blocked": "needs a script template to open its trigger panel; the demo environment has no scripts yet"
+    },
+    {
+      "image": "/images-en/openapi/build-trigger-dialog.png",
+      "zhImage": "/images/openapi/build-trigger-dialog.png",
+      "kind": "ui",
+      "route": "/build/list-info",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "clickNth:.ant-table-row a,.ant-table-row button#0",
+        "wait:3500",
+        "clickText:Trigger",
+        "wait:2500"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/070.触发器与开放接口/050.开放接口-项目与SSH项目.md"
+    },
+    {
+      "image": "/images-en/openapi/trigger-manage.png",
+      "zhImage": "/images/openapi/trigger-manage.png",
+      "kind": "ui",
+      "route": "/system/cache",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "wait:2000",
+        "clickText:trigger management",
+        "wait:2500"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/070.触发器与开放接口/010.触发器与开放接口总览.md"
+    },
+    {
+      "image": "/images-en/openapi/build-trigger-dialog.png",
+      "zhImage": "/images/openapi/build-trigger-dialog.png",
+      "kind": "ui",
+      "route": "/build/list-info",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "clickNth:.ant-table-row a,.ant-table-row button#0",
+        "wait:3500",
+        "clickText:Trigger",
+        "wait:2500"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/070.触发器与开放接口/030.开放接口-构建与流水线.md"
+    },
+    {
+      "image": "/images-en/openapi/trigger-manage.png",
+      "zhImage": "/images/openapi/trigger-manage.png",
+      "kind": "ui",
+      "route": "/system/cache",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "wait:2000",
+        "clickText:trigger management",
+        "wait:2500"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/070.触发器与开放接口/070.开放接口错误码与排查.md"
+    },
+    {
+      "image": "/images-en/openapi/build-trigger-dialog.png",
+      "zhImage": "/images/openapi/build-trigger-dialog.png",
+      "kind": "ui",
+      "route": "/build/list-info",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "clickNth:.ant-table-row a,.ant-table-row button#0",
+        "wait:3500",
+        "clickText:Trigger",
+        "wait:2500"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/070.触发器与开放接口/060.开放接口-变量备份与文件下载.md"
+    },
+    {
+      "image": "/images-en/openapi/trigger-manage.png",
+      "zhImage": "/images/openapi/trigger-manage.png",
+      "kind": "ui",
+      "route": "/system/cache",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "wait:2000",
+        "clickText:trigger management",
+        "wait:2500"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/070.触发器与开放接口/020.触发器地址与Token管理.md"
+    }
+  ]
 }

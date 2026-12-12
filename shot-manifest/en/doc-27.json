@@ -1,90 +1,92 @@
 {
- "chapter": "文档/097.FTP运维",
- "doc": "文档/097.FTP运维",
- "images": [
-  {
-   "image": "/images-en/ftp-ops/ftp-list.png",
-   "zhImage": "/images/ftp-ops/ftp-list.png",
-   "kind": "ui",
-   "route": "/ftp",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /ftp，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/097.FTP运维/010.FTP运维业务侧与FTP列表.md"
-  },
-  {
-   "image": "/images-en/ftp-ops/ftp-list.png",
-   "zhImage": "/images/ftp-ops/ftp-list.png",
-   "kind": "ui",
-   "route": "/ftp",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /ftp，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/097.FTP运维/030.FTP后缀与目录限制.md"
-  },
-  {
-   "image": "/images-en/ftp-ops/ftp-file.png",
-   "zhImage": "/images/ftp-ops/ftp-file.png",
-   "kind": "ui",
-   "route": "/ftp",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /ftp，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/097.FTP运维/030.FTP后缀与目录限制.md"
-  },
-  {
-   "image": "/images-en/ftp-ops/ftp-file.png",
-   "zhImage": "/images/ftp-ops/ftp-file.png",
-   "kind": "ui",
-   "route": "/ftp",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /ftp，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/097.FTP运维/020.FTP文件管理.md"
-  }
- ]
+  "chapter": "文档/097.FTP运维",
+  "doc": "文档/097.FTP运维",
+  "images": [
+    {
+      "image": "/images-en/ftp-ops/ftp-list.png",
+      "zhImage": "/images/ftp-ops/ftp-list.png",
+      "kind": "ui",
+      "route": "/ftp",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "wait:2500"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/097.FTP运维/010.FTP运维业务侧与FTP列表.md"
+    },
+    {
+      "image": "/images-en/ftp-ops/ftp-list.png",
+      "zhImage": "/images/ftp-ops/ftp-list.png",
+      "kind": "ui",
+      "route": "/ftp",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "wait:2500"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/097.FTP运维/030.FTP后缀与目录限制.md"
+    },
+    {
+      "image": "/images-en/ftp-ops/ftp-file.png",
+      "zhImage": "/images/ftp-ops/ftp-file.png",
+      "kind": "ui",
+      "route": "/ftp",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "clickNth:.ant-table-row a,.ant-table-row button#0",
+        "wait:3000"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/097.FTP运维/030.FTP后缀与目录限制.md"
+    },
+    {
+      "image": "/images-en/ftp-ops/ftp-file.png",
+      "zhImage": "/images/ftp-ops/ftp-file.png",
+      "kind": "ui",
+      "route": "/ftp",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "clickNth:.ant-table-row a,.ant-table-row button#0",
+        "wait:3000"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/097.FTP运维/020.FTP文件管理.md"
+    }
+  ]
 }

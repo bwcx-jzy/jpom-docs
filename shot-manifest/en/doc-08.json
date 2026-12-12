@@ -1,132 +1,129 @@
 {
- "chapter": "文档/012.备份&升级/020.数据库管理",
- "doc": "文档/012.备份&升级/020.数据库管理",
- "images": [
-  {
-   "image": "/images-en/backup/list.png",
-   "zhImage": "/images/backup/list.png",
-   "kind": "ui",
-   "route": "/system/backup",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/backup，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/012.备份&升级/020.数据库管理/030.数据库备份与还原.md"
-  },
-  {
-   "image": "/images-en/backup/create.png",
-   "zhImage": "/images/backup/create.png",
-   "kind": "ui",
-   "route": "/system/backup",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/backup，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/012.备份&升级/020.数据库管理/030.数据库备份与还原.md"
-  },
-  {
-   "image": "/images-en/databases/25069897d46ff5c3651174fa515126ee.png",
-   "zhImage": "/images/databases/25069897d46ff5c3651174fa515126ee.png",
-   "kind": "ui",
-   "route": "/system/backup",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/backup，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/012.备份&升级/020.数据库管理/020.数据库管理.md"
-  },
-  {
-   "image": "/images-en/databases/d0c1a7cee889df14ae49cc4657f55346.png",
-   "zhImage": "/images/databases/d0c1a7cee889df14ae49cc4657f55346.png",
-   "kind": "ui",
-   "route": "/system/backup",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/backup，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/012.备份&升级/020.数据库管理/020.数据库管理.md"
-  },
-  {
-   "image": "/images-en/databases/8c2168f4e7e3c0b01fa875a941a81610.png",
-   "zhImage": "/images/databases/8c2168f4e7e3c0b01fa875a941a81610.png",
-   "kind": "ui",
-   "route": "/system/backup",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/backup，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/012.备份&升级/020.数据库管理/020.数据库管理.md"
-  },
-  {
-   "image": "/images-en/databases/54d6de04ec767ad414cb2fa8bcbcb5ac.png",
-   "zhImage": "/images/databases/54d6de04ec767ad414cb2fa8bcbcb5ac.png",
-   "kind": "ui",
-   "route": "/system/backup",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/backup，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/012.备份&升级/020.数据库管理/020.数据库管理.md"
-  }
- ]
+  "chapter": "文档/012.备份&升级/020.数据库管理",
+  "doc": "文档/012.备份&升级/020.数据库管理",
+  "images": [
+    {
+      "image": "/images-en/backup/list.png",
+      "zhImage": "/images/backup/list.png",
+      "kind": "ui",
+      "route": "/system/backup",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "wait:2500"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/012.备份&升级/020.数据库管理/030.数据库备份与还原.md"
+    },
+    {
+      "image": "/images-en/backup/create.png",
+      "zhImage": "/images/backup/create.png",
+      "kind": "ui",
+      "route": "/system/backup",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "clickText:Create backup",
+        "wait:2500"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/012.备份&升级/020.数据库管理/030.数据库备份与还原.md"
+    },
+    {
+      "image": "/images-en/databases/25069897d46ff5c3651174fa515126ee.png",
+      "zhImage": "/images/databases/25069897d46ff5c3651174fa515126ee.png",
+      "kind": "ui",
+      "route": "/system/backup",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/012.备份&升级/020.数据库管理/020.数据库管理.md",
+      "blocked": "hash-named pasted screenshot from the Chinese page (no semantic name, no reproducible state); the English page already documents the steps as text"
+    },
+    {
+      "image": "/images-en/databases/d0c1a7cee889df14ae49cc4657f55346.png",
+      "zhImage": "/images/databases/d0c1a7cee889df14ae49cc4657f55346.png",
+      "kind": "ui",
+      "route": "/system/backup",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/012.备份&升级/020.数据库管理/020.数据库管理.md",
+      "blocked": "hash-named pasted screenshot from the Chinese page (no semantic name, no reproducible state); the English page already documents the steps as text"
+    },
+    {
+      "image": "/images-en/databases/8c2168f4e7e3c0b01fa875a941a81610.png",
+      "zhImage": "/images/databases/8c2168f4e7e3c0b01fa875a941a81610.png",
+      "kind": "ui",
+      "route": "/system/backup",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/012.备份&升级/020.数据库管理/020.数据库管理.md",
+      "blocked": "hash-named pasted screenshot from the Chinese page (no semantic name, no reproducible state); the English page already documents the steps as text"
+    },
+    {
+      "image": "/images-en/databases/54d6de04ec767ad414cb2fa8bcbcb5ac.png",
+      "zhImage": "/images/databases/54d6de04ec767ad414cb2fa8bcbcb5ac.png",
+      "kind": "ui",
+      "route": "/system/backup",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/012.备份&升级/020.数据库管理/020.数据库管理.md",
+      "blocked": "hash-named pasted screenshot from the Chinese page (no semantic name, no reproducible state); the English page already documents the steps as text"
+    }
+  ]
 }

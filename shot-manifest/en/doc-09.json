@@ -1,237 +1,233 @@
 {
- "chapter": "文档/013.迁移数据",
- "doc": "文档/013.迁移数据",
- "images": [
-  {
-   "image": "/images-en/databases/364e0401d8da54077fef10076831fe5f.png",
-   "zhImage": "/images/databases/364e0401d8da54077fef10076831fe5f.png",
-   "kind": "ui",
-   "route": "/system/backup",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/backup，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/013.迁移数据/030.数据还原&导入.md"
-  },
-  {
-   "image": "/images-en/databases/5c0b6789e677af64511984a0b0a97993.png",
-   "zhImage": "/images/databases/5c0b6789e677af64511984a0b0a97993.png",
-   "kind": "ui",
-   "route": "/system/backup",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/backup，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/013.迁移数据/030.数据还原&导入.md"
-  },
-  {
-   "image": "/images-en/migrate/03-backup-list.png",
-   "zhImage": "/images/migrate/03-backup-list.png",
-   "kind": "ui",
-   "route": "/system/backup",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/backup，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/013.迁移数据/030.数据还原&导入.md"
-  },
-  {
-   "image": "/images-en/migrate/05-backup-create.png",
-   "zhImage": "/images/migrate/05-backup-create.png",
-   "kind": "ui",
-   "route": "/system/backup",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/backup，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/013.迁移数据/030.数据还原&导入.md"
-  },
-  {
-   "image": "/images-en/migrate/04-backup-import.png",
-   "zhImage": "/images/migrate/04-backup-import.png",
-   "kind": "ui",
-   "route": "/system/backup",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/backup，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/013.迁移数据/030.数据还原&导入.md"
-  },
-  {
-   "image": "/images-en/databases/6a7922ee33e44bacecf65bad562e94e5.png",
-   "zhImage": "/images/databases/6a7922ee33e44bacecf65bad562e94e5.png",
-   "kind": "ui",
-   "route": "/system/backup",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/backup，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/013.迁移数据/030.数据还原&导入.md"
-  },
-  {
-   "image": "/images-en/databases/54d6de04ec767ad414cb2fa8bcbcb5ac.png",
-   "zhImage": "/images/databases/54d6de04ec767ad414cb2fa8bcbcb5ac.png",
-   "kind": "ui",
-   "route": "/system/backup",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/backup，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/013.迁移数据/030.数据还原&导入.md"
-  },
-  {
-   "image": "/images-en/databases/847801ba8e85efda498c4a0ca26c33ce.png",
-   "zhImage": "/images/databases/847801ba8e85efda498c4a0ca26c33ce.png",
-   "kind": "ui",
-   "route": "/system/backup",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/backup，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/013.迁移数据/030.数据还原&导入.md"
-  },
-  {
-   "image": "/images-en/databases/5e64fe04bfd8363b6c74ea86f5c867f1.png",
-   "zhImage": "/images/databases/5e64fe04bfd8363b6c74ea86f5c867f1.png",
-   "kind": "ui",
-   "route": "/system/backup",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/backup，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/013.迁移数据/030.数据还原&导入.md"
-  },
-  {
-   "image": "/images-en/migrate/02-cluster-manage.png",
-   "zhImage": "/images/migrate/02-cluster-manage.png",
-   "kind": "ui",
-   "route": "/system/backup",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/backup，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/013.迁移数据/020.完整&部分迁移.md"
-  },
-  {
-   "image": "/images-en/databases/847801ba8e85efda498c4a0ca26c33ce.png",
-   "zhImage": "/images/databases/847801ba8e85efda498c4a0ca26c33ce.png",
-   "kind": "ui",
-   "route": "/system/backup",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/backup，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/013.迁移数据/040.容器迁移.md"
-  }
- ]
+  "chapter": "文档/013.迁移数据",
+  "doc": "文档/013.迁移数据",
+  "images": [
+    {
+      "image": "/images-en/databases/364e0401d8da54077fef10076831fe5f.png",
+      "zhImage": "/images/databases/364e0401d8da54077fef10076831fe5f.png",
+      "kind": "ui",
+      "route": "/system/backup",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/013.迁移数据/030.数据还原&导入.md",
+      "blocked": "hash-named pasted screenshot from the Chinese page; the migration procedure is fully described in text on the English page"
+    },
+    {
+      "image": "/images-en/databases/5c0b6789e677af64511984a0b0a97993.png",
+      "zhImage": "/images/databases/5c0b6789e677af64511984a0b0a97993.png",
+      "kind": "ui",
+      "route": "/system/backup",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/013.迁移数据/030.数据还原&导入.md",
+      "blocked": "hash-named pasted screenshot from the Chinese page; the migration procedure is fully described in text on the English page"
+    },
+    {
+      "image": "/images-en/migrate/03-backup-list.png",
+      "zhImage": "/images/migrate/03-backup-list.png",
+      "kind": "ui",
+      "route": "/system/backup",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "wait:2500"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/013.迁移数据/030.数据还原&导入.md"
+    },
+    {
+      "image": "/images-en/migrate/05-backup-create.png",
+      "zhImage": "/images/migrate/05-backup-create.png",
+      "kind": "ui",
+      "route": "/system/backup",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "clickText:Create backup",
+        "wait:2500"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/013.迁移数据/030.数据还原&导入.md"
+    },
+    {
+      "image": "/images-en/migrate/04-backup-import.png",
+      "zhImage": "/images/migrate/04-backup-import.png",
+      "kind": "ui",
+      "route": "/system/backup",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "clickText:Import backup",
+        "wait:2500"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/013.迁移数据/030.数据还原&导入.md"
+    },
+    {
+      "image": "/images-en/databases/6a7922ee33e44bacecf65bad562e94e5.png",
+      "zhImage": "/images/databases/6a7922ee33e44bacecf65bad562e94e5.png",
+      "kind": "ui",
+      "route": "/system/backup",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/013.迁移数据/030.数据还原&导入.md",
+      "blocked": "hash-named pasted screenshot from the Chinese page; the migration procedure is fully described in text on the English page"
+    },
+    {
+      "image": "/images-en/databases/54d6de04ec767ad414cb2fa8bcbcb5ac.png",
+      "zhImage": "/images/databases/54d6de04ec767ad414cb2fa8bcbcb5ac.png",
+      "kind": "ui",
+      "route": "/system/backup",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/013.迁移数据/030.数据还原&导入.md",
+      "blocked": "hash-named pasted screenshot from the Chinese page; the migration procedure is fully described in text on the English page"
+    },
+    {
+      "image": "/images-en/databases/847801ba8e85efda498c4a0ca26c33ce.png",
+      "zhImage": "/images/databases/847801ba8e85efda498c4a0ca26c33ce.png",
+      "kind": "ui",
+      "route": "/system/backup",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/013.迁移数据/030.数据还原&导入.md",
+      "blocked": "hash-named pasted screenshot from the Chinese page; the migration procedure is fully described in text on the English page"
+    },
+    {
+      "image": "/images-en/databases/5e64fe04bfd8363b6c74ea86f5c867f1.png",
+      "zhImage": "/images/databases/5e64fe04bfd8363b6c74ea86f5c867f1.png",
+      "kind": "ui",
+      "route": "/system/backup",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/013.迁移数据/030.数据还原&导入.md",
+      "blocked": "hash-named pasted screenshot from the Chinese page; the migration procedure is fully described in text on the English page"
+    },
+    {
+      "image": "/images-en/migrate/02-cluster-manage.png",
+      "zhImage": "/images/migrate/02-cluster-manage.png",
+      "kind": "ui",
+      "route": "/system/workspace",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "clickText:cluster management",
+        "wait:2500"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/013.迁移数据/020.完整&部分迁移.md"
+    },
+    {
+      "image": "/images-en/databases/847801ba8e85efda498c4a0ca26c33ce.png",
+      "zhImage": "/images/databases/847801ba8e85efda498c4a0ca26c33ce.png",
+      "kind": "ui",
+      "route": "/system/backup",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/013.迁移数据/040.容器迁移.md",
+      "blocked": "hash-named pasted screenshot from the Chinese page; the migration procedure is fully described in text on the English page"
+    }
+  ]
 }

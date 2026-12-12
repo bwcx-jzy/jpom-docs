@@ -68,7 +68,7 @@ if os.path.isfile('dist/index.html'):
 
 # ---------- S2 英文站产物完整 ----------
 en_src = glob.glob('docs/en/**/*.md', recursive=True)
-en_dist = glob.glob('dist/en/**/index.html', recursive=True)
+en_dist = glob.glob('dist/en/**/*.html', recursive=True)
 if len(en_dist) == 0:
     fail('S2', '英文站产物为空：dist/en 下没有页面')
 elif len(en_dist) != len(en_src):

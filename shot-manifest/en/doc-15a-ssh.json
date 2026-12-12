@@ -1,0 +1,53 @@
+{
+  "doc": "docs/en/04.Assets/05.SSH Assets.md",
+  "images": [
+    {
+      "image": "/images-en/assets/ssh/ssh-asset-list.png",
+      "zhImage": "/images/ssh/list.png",
+      "kind": "ui",
+      "route": "/system/assets/ssh-list",
+      "steps": [
+        "wait:2500"
+      ]
+    },
+    {
+      "image": "/images-en/assets/ssh/ssh-asset-add.png",
+      "zhImage": "/images/ssh/add.png",
+      "kind": "ui",
+      "route": "/system/assets/ssh-list",
+      "steps": [
+        "clickText:new",
+        "wait:2500"
+      ]
+    },
+    {
+      "image": "/images-en/assets/ssh/ssh-asset-workspace.png",
+      "zhImage": "/images/ssh/workspace.png",
+      "kind": "ui",
+      "route": "/system/assets/ssh-list",
+      "steps": [
+        "clickNth:.ant-table-row a,.ant-table-row button#2",
+        "wait:2500"
+      ]
+    },
+    {
+      "image": "/images-en/assets/ssh/ssh-asset-grants.png",
+      "zhImage": "/images/ssh/grants.png",
+      "kind": "ui",
+      "route": "/system/assets/ssh-list",
+      "steps": [
+        "clickNth:.ant-table-row a,.ant-table-row button#3",
+        "wait:2500"
+      ]
+    },
+    {
+      "image": "/images-en/assets/ssh/ssh-business-list.png",
+      "zhImage": "/images/ssh/business.png",
+      "kind": "ui",
+      "route": "/ssh",
+      "steps": [
+        "wait:2500"
+      ]
+    }
+  ]
+}

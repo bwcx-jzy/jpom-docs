@@ -1,636 +1,628 @@
 {
- "chapter": "文档/015.快速上手",
- "doc": "文档/015.快速上手",
- "images": [
-  {
-   "image": "/images-en/guide/03-overview-system.png",
-   "zhImage": "/images/guide/03-overview-system.png",
-   "kind": "ui",
-   "route": "/overview",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /overview，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/015.快速上手/020.菜单地图.md"
-  },
-  {
-   "image": "/images-en/guide/29-workspace-cluster.png",
-   "zhImage": "/images/guide/29-workspace-cluster.png",
-   "kind": "ui",
-   "route": "/overview",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /overview，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/015.快速上手/020.菜单地图.md"
-  },
-  {
-   "image": "/images-en/pipeline/02-edit-source.png",
-   "zhImage": "/images/pipeline/02-edit-source.png",
-   "kind": "ui",
-   "route": "/pipeline/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /pipeline/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/015.快速上手/035.流水线.md"
-  },
-  {
-   "image": "/images-en/pipeline/03-edit-stages.png",
-   "zhImage": "/images/pipeline/03-edit-stages.png",
-   "kind": "ui",
-   "route": "/pipeline/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /pipeline/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/015.快速上手/035.流水线.md"
-  },
-  {
-   "image": "/images-en/pipeline/06-yaml-view.png",
-   "zhImage": "/images/pipeline/06-yaml-view.png",
-   "kind": "ui",
-   "route": "/pipeline/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /pipeline/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/015.快速上手/035.流水线.md"
-  },
-  {
-   "image": "/images-en/pipeline/07-stage-release.png",
-   "zhImage": "/images/pipeline/07-stage-release.png",
-   "kind": "ui",
-   "route": "/pipeline/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /pipeline/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/015.快速上手/035.流水线.md"
-  },
-  {
-   "image": "/images-en/pipeline/08-stage-release-target.png",
-   "zhImage": "/images/pipeline/08-stage-release-target.png",
-   "kind": "ui",
-   "route": "/pipeline/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /pipeline/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/015.快速上手/035.流水线.md"
-  },
-  {
-   "image": "/images-en/pipeline/04-edit-options.png",
-   "zhImage": "/images/pipeline/04-edit-options.png",
-   "kind": "ui",
-   "route": "/pipeline/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /pipeline/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/015.快速上手/035.流水线.md"
-  },
-  {
-   "image": "/images-en/pipeline/01-pipeline-list.png",
-   "zhImage": "/images/pipeline/01-pipeline-list.png",
-   "kind": "ui",
-   "route": "/pipeline/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /pipeline/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/015.快速上手/035.流水线.md"
-  },
-  {
-   "image": "/images-en/pipeline/09-run-list.png",
-   "zhImage": "/images/pipeline/09-run-list.png",
-   "kind": "ui",
-   "route": "/pipeline/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /pipeline/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/015.快速上手/035.流水线.md"
-  },
-  {
-   "image": "/images-en/pipeline/10-run-log.png",
-   "zhImage": "/images/pipeline/10-run-log.png",
-   "kind": "ui",
-   "route": "/pipeline/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /pipeline/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/015.快速上手/035.流水线.md"
-  },
-  {
-   "image": "/images-en/pipeline/11-events.png",
-   "zhImage": "/images/pipeline/11-events.png",
-   "kind": "ui",
-   "route": "/pipeline/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /pipeline/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/015.快速上手/035.流水线.md"
-  },
-  {
-   "image": "/images-en/pipeline/05-edit-hooks.png",
-   "zhImage": "/images/pipeline/05-edit-hooks.png",
-   "kind": "ui",
-   "route": "/pipeline/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /pipeline/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/015.快速上手/035.流水线.md"
-  },
-  {
-   "image": "/images-en/guide/15-build-list.png",
-   "zhImage": "/images/guide/15-build-list.png",
-   "kind": "ui",
-   "route": "/overview",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /overview，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/015.快速上手/030.在线构建.md"
-  },
-  {
-   "image": "/images-en/guide/14-repository-add.png",
-   "zhImage": "/images/guide/14-repository-add.png",
-   "kind": "ui",
-   "route": "/overview",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /overview，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/015.快速上手/030.在线构建.md"
-  },
-  {
-   "image": "/images-en/guide/13-repository-list.png",
-   "zhImage": "/images/guide/13-repository-list.png",
-   "kind": "ui",
-   "route": "/overview",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /overview，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/015.快速上手/030.在线构建.md"
-  },
-  {
-   "image": "/images-en/guide/16-build-wizard-step1.png",
-   "zhImage": "/images/guide/16-build-wizard-step1.png",
-   "kind": "ui",
-   "route": "/overview",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /overview，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/015.快速上手/030.在线构建.md"
-  },
-  {
-   "image": "/images-en/guide/17-build-wizard-step2.png",
-   "zhImage": "/images/guide/17-build-wizard-step2.png",
-   "kind": "ui",
-   "route": "/overview",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /overview，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/015.快速上手/030.在线构建.md"
-  },
-  {
-   "image": "/images-en/guide/01-login.png",
-   "zhImage": "/images/guide/01-login.png",
-   "kind": "ui",
-   "route": "/overview",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /overview，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/015.快速上手/010.十分钟上手.md"
-  },
-  {
-   "image": "/images-en/guide/02-overview-workspace.png",
-   "zhImage": "/images/guide/02-overview-workspace.png",
-   "kind": "ui",
-   "route": "/overview",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /overview，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/015.快速上手/010.十分钟上手.md"
-  },
-  {
-   "image": "/images-en/guide/07-node-quick-install.png",
-   "zhImage": "/images/guide/07-node-quick-install.png",
-   "kind": "ui",
-   "route": "/overview",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /overview，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/015.快速上手/010.十分钟上手.md"
-  },
-  {
-   "image": "/images-en/guide/04-machine-list.png",
-   "zhImage": "/images/guide/04-machine-list.png",
-   "kind": "ui",
-   "route": "/overview",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /overview，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/015.快速上手/010.十分钟上手.md"
-  },
-  {
-   "image": "/images-en/guide/06-machine-assign.png",
-   "zhImage": "/images/guide/06-machine-assign.png",
-   "kind": "ui",
-   "route": "/overview",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /overview，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/015.快速上手/010.十分钟上手.md"
-  },
-  {
-   "image": "/images-en/guide/12-whitelist.png",
-   "zhImage": "/images/guide/12-whitelist.png",
-   "kind": "ui",
-   "route": "/overview",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /overview，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/015.快速上手/010.十分钟上手.md"
-  },
-  {
-   "image": "/images-en/guide/09-project-add.png",
-   "zhImage": "/images/guide/09-project-add.png",
-   "kind": "ui",
-   "route": "/overview",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /overview，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/015.快速上手/010.十分钟上手.md"
-  },
-  {
-   "image": "/images-en/guide/10-project-form.png",
-   "zhImage": "/images/guide/10-project-form.png",
-   "kind": "ui",
-   "route": "/overview",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /overview，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/015.快速上手/010.十分钟上手.md"
-  },
-  {
-   "image": "/images-en/guide/11-project-file.png",
-   "zhImage": "/images/guide/11-project-file.png",
-   "kind": "ui",
-   "route": "/overview",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /overview，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/015.快速上手/010.十分钟上手.md"
-  },
-  {
-   "image": "/images-en/guide/23-monitor-list.png",
-   "zhImage": "/images/guide/23-monitor-list.png",
-   "kind": "ui",
-   "route": "/overview",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /overview，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/015.快速上手/040.监控与告警.md"
-  },
-  {
-   "image": "/images-en/guide/31-mail-config.png",
-   "zhImage": "/images/guide/31-mail-config.png",
-   "kind": "ui",
-   "route": "/overview",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /overview，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/015.快速上手/040.监控与告警.md"
-  },
-  {
-   "image": "/images-en/guide/24-monitor-add.png",
-   "zhImage": "/images/guide/24-monitor-add.png",
-   "kind": "ui",
-   "route": "/overview",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /overview，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/015.快速上手/040.监控与告警.md"
-  }
- ]
+  "chapter": "文档/015.快速上手",
+  "doc": "文档/015.快速上手",
+  "images": [
+    {
+      "image": "/images-en/guide/03-overview-system.png",
+      "zhImage": "/images/guide/03-overview-system.png",
+      "kind": "ui",
+      "route": "/system/overview",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "wait:2200"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/015.快速上手/020.菜单地图.md"
+    },
+    {
+      "image": "/images-en/guide/29-workspace-cluster.png",
+      "zhImage": "/images/guide/29-workspace-cluster.png",
+      "kind": "ui",
+      "route": "/overview",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/015.快速上手/020.菜单地图.md",
+      "blocked": "same figure already captured under doc-14 (workspace cluster tab)"
+    },
+    {
+      "image": "/images-en/pipeline/02-edit-source.png",
+      "zhImage": "/images/pipeline/02-edit-source.png",
+      "kind": "ui",
+      "route": "/pipeline/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/015.快速上手/035.流水线.md",
+      "blocked": "pipeline editor tabs (sources / stages / hooks / YAML / runs) are only reachable inside a saved pipeline; in this build \"New pipeline\" calls /pipeline/ref_integrity and returns to the list without opening the editor, so the tabs cannot be captured"
+    },
+    {
+      "image": "/images-en/pipeline/03-edit-stages.png",
+      "zhImage": "/images/pipeline/03-edit-stages.png",
+      "kind": "ui",
+      "route": "/pipeline/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/015.快速上手/035.流水线.md",
+      "blocked": "pipeline editor tabs (sources / stages / hooks / YAML / runs) are only reachable inside a saved pipeline; in this build \"New pipeline\" calls /pipeline/ref_integrity and returns to the list without opening the editor, so the tabs cannot be captured"
+    },
+    {
+      "image": "/images-en/pipeline/06-yaml-view.png",
+      "zhImage": "/images/pipeline/06-yaml-view.png",
+      "kind": "ui",
+      "route": "/pipeline/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/015.快速上手/035.流水线.md",
+      "blocked": "pipeline editor tabs (sources / stages / hooks / YAML / runs) are only reachable inside a saved pipeline; in this build \"New pipeline\" calls /pipeline/ref_integrity and returns to the list without opening the editor, so the tabs cannot be captured"
+    },
+    {
+      "image": "/images-en/pipeline/07-stage-release.png",
+      "zhImage": "/images/pipeline/07-stage-release.png",
+      "kind": "ui",
+      "route": "/pipeline/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/015.快速上手/035.流水线.md",
+      "blocked": "pipeline editor tabs (sources / stages / hooks / YAML / runs) are only reachable inside a saved pipeline; in this build \"New pipeline\" calls /pipeline/ref_integrity and returns to the list without opening the editor, so the tabs cannot be captured"
+    },
+    {
+      "image": "/images-en/pipeline/08-stage-release-target.png",
+      "zhImage": "/images/pipeline/08-stage-release-target.png",
+      "kind": "ui",
+      "route": "/pipeline/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/015.快速上手/035.流水线.md",
+      "blocked": "pipeline editor tabs (sources / stages / hooks / YAML / runs) are only reachable inside a saved pipeline; in this build \"New pipeline\" calls /pipeline/ref_integrity and returns to the list without opening the editor, so the tabs cannot be captured"
+    },
+    {
+      "image": "/images-en/pipeline/04-edit-options.png",
+      "zhImage": "/images/pipeline/04-edit-options.png",
+      "kind": "ui",
+      "route": "/pipeline/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/015.快速上手/035.流水线.md",
+      "blocked": "pipeline editor tabs (sources / stages / hooks / YAML / runs) are only reachable inside a saved pipeline; in this build \"New pipeline\" calls /pipeline/ref_integrity and returns to the list without opening the editor, so the tabs cannot be captured"
+    },
+    {
+      "image": "/images-en/pipeline/01-pipeline-list.png",
+      "zhImage": "/images/pipeline/01-pipeline-list.png",
+      "kind": "ui",
+      "route": "/pipeline/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "wait:2500"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/015.快速上手/035.流水线.md"
+    },
+    {
+      "image": "/images-en/pipeline/09-run-list.png",
+      "zhImage": "/images/pipeline/09-run-list.png",
+      "kind": "ui",
+      "route": "/pipeline/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/015.快速上手/035.流水线.md",
+      "blocked": "pipeline editor tabs (sources / stages / hooks / YAML / runs) are only reachable inside a saved pipeline; in this build \"New pipeline\" calls /pipeline/ref_integrity and returns to the list without opening the editor, so the tabs cannot be captured"
+    },
+    {
+      "image": "/images-en/pipeline/10-run-log.png",
+      "zhImage": "/images/pipeline/10-run-log.png",
+      "kind": "ui",
+      "route": "/pipeline/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/015.快速上手/035.流水线.md",
+      "blocked": "pipeline editor tabs (sources / stages / hooks / YAML / runs) are only reachable inside a saved pipeline; in this build \"New pipeline\" calls /pipeline/ref_integrity and returns to the list without opening the editor, so the tabs cannot be captured"
+    },
+    {
+      "image": "/images-en/pipeline/11-events.png",
+      "zhImage": "/images/pipeline/11-events.png",
+      "kind": "ui",
+      "route": "/pipeline/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/015.快速上手/035.流水线.md",
+      "blocked": "pipeline editor tabs (sources / stages / hooks / YAML / runs) are only reachable inside a saved pipeline; in this build \"New pipeline\" calls /pipeline/ref_integrity and returns to the list without opening the editor, so the tabs cannot be captured"
+    },
+    {
+      "image": "/images-en/pipeline/05-edit-hooks.png",
+      "zhImage": "/images/pipeline/05-edit-hooks.png",
+      "kind": "ui",
+      "route": "/pipeline/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/015.快速上手/035.流水线.md",
+      "blocked": "pipeline editor tabs (sources / stages / hooks / YAML / runs) are only reachable inside a saved pipeline; in this build \"New pipeline\" calls /pipeline/ref_integrity and returns to the list without opening the editor, so the tabs cannot be captured"
+    },
+    {
+      "image": "/images-en/guide/15-build-list.png",
+      "zhImage": "/images/guide/15-build-list.png",
+      "kind": "ui",
+      "route": "/build/list-info",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "wait:2200"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/015.快速上手/030.在线构建.md"
+    },
+    {
+      "image": "/images-en/guide/14-repository-add.png",
+      "zhImage": "/images/guide/14-repository-add.png",
+      "kind": "ui",
+      "route": "/repository/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "clickText:new",
+        "wait:2500"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/015.快速上手/030.在线构建.md"
+    },
+    {
+      "image": "/images-en/guide/13-repository-list.png",
+      "zhImage": "/images/guide/13-repository-list.png",
+      "kind": "ui",
+      "route": "/repository/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "wait:2200"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/015.快速上手/030.在线构建.md"
+    },
+    {
+      "image": "/images-en/guide/16-build-wizard-step1.png",
+      "zhImage": "/images/guide/16-build-wizard-step1.png",
+      "kind": "ui",
+      "route": "/build/list-info",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "clickText:new",
+        "wait:3000"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/015.快速上手/030.在线构建.md"
+    },
+    {
+      "image": "/images-en/guide/17-build-wizard-step2.png",
+      "zhImage": "/images/guide/17-build-wizard-step2.png",
+      "kind": "ui",
+      "route": "/build/list-info",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "clickText:new",
+        "wait:2500",
+        "clickText:Next step",
+        "wait:2500"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/015.快速上手/030.在线构建.md"
+    },
+    {
+      "image": "/images-en/guide/01-login.png",
+      "zhImage": "/images/guide/01-login.png",
+      "kind": "ui",
+      "route": "/login",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/015.快速上手/010.十分钟上手.md",
+      "blocked": "a signed-in capture session cannot render /login (it redirects to the workspace overview), so the login page figure needs a separate anonymous session"
+    },
+    {
+      "image": "/images-en/guide/02-overview-workspace.png",
+      "zhImage": "/images/guide/02-overview-workspace.png",
+      "kind": "ui",
+      "route": "/overview",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "wait:2200"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/015.快速上手/010.十分钟上手.md"
+    },
+    {
+      "image": "/images-en/guide/07-node-quick-install.png",
+      "zhImage": "/images/guide/07-node-quick-install.png",
+      "kind": "ui",
+      "route": "/node/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "wait:2200"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/015.快速上手/010.十分钟上手.md"
+    },
+    {
+      "image": "/images-en/guide/04-machine-list.png",
+      "zhImage": "/images/guide/04-machine-list.png",
+      "kind": "ui",
+      "route": "/system/assets/machine-list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "wait:2200"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/015.快速上手/010.十分钟上手.md"
+    },
+    {
+      "image": "/images-en/guide/06-machine-assign.png",
+      "zhImage": "/images/guide/06-machine-assign.png",
+      "kind": "ui",
+      "route": "/system/assets/machine-list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "clickNth:.ant-table-row a,.ant-table-row button#2",
+        "wait:2500"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/015.快速上手/010.十分钟上手.md"
+    },
+    {
+      "image": "/images-en/guide/12-whitelist.png",
+      "zhImage": "/images/guide/12-whitelist.png",
+      "kind": "ui",
+      "route": "/system/assets/whitelist",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "wait:2200"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/015.快速上手/010.十分钟上手.md"
+    },
+    {
+      "image": "/images-en/guide/09-project-add.png",
+      "zhImage": "/images/guide/09-project-add.png",
+      "kind": "ui",
+      "route": "/overview",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/015.快速上手/010.十分钟上手.md",
+      "blocked": "project create/edit dialogs live in the node-manage drawer; the list-page new button opens the distribution dialog in this build, so these three cannot be reached by a stable route"
+    },
+    {
+      "image": "/images-en/guide/10-project-form.png",
+      "zhImage": "/images/guide/10-project-form.png",
+      "kind": "ui",
+      "route": "/overview",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/015.快速上手/010.十分钟上手.md",
+      "blocked": "project create/edit dialogs live in the node-manage drawer; the list-page new button opens the distribution dialog in this build, so these three cannot be reached by a stable route"
+    },
+    {
+      "image": "/images-en/guide/11-project-file.png",
+      "zhImage": "/images/guide/11-project-file.png",
+      "kind": "ui",
+      "route": "/overview",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/015.快速上手/010.十分钟上手.md",
+      "blocked": "project create/edit dialogs live in the node-manage drawer; the list-page new button opens the distribution dialog in this build, so these three cannot be reached by a stable route"
+    },
+    {
+      "image": "/images-en/guide/23-monitor-list.png",
+      "zhImage": "/images/guide/23-monitor-list.png",
+      "kind": "ui",
+      "route": "/monitor/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "wait:2200"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/015.快速上手/040.监控与告警.md"
+    },
+    {
+      "image": "/images-en/guide/31-mail-config.png",
+      "zhImage": "/images/guide/31-mail-config.png",
+      "kind": "ui",
+      "route": "/system/mail",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "wait:2200"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/015.快速上手/040.监控与告警.md"
+    },
+    {
+      "image": "/images-en/guide/24-monitor-add.png",
+      "zhImage": "/images/guide/24-monitor-add.png",
+      "kind": "ui",
+      "route": "/monitor/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "clickText:new",
+        "wait:2500"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/015.快速上手/040.监控与告警.md"
+    }
+  ]
 }

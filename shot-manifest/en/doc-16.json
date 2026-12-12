@@ -1,1644 +1,1587 @@
 {
- "chapter": "文档/035.资产管理/30.Docker资产",
- "doc": "文档/035.资产管理/30.Docker资产",
- "images": [
-  {
-   "image": "/images-en/assets/docker/swarm-m/image.png",
-   "zhImage": "/images/assets/docker/swarm-m/image.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md"
-  },
-  {
-   "image": "/images-en/assets/docker/swarm-m/image-1.png",
-   "zhImage": "/images/assets/docker/swarm-m/image-1.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md"
-  },
-  {
-   "image": "/images-en/assets/docker/swarm-m/image-2.png",
-   "zhImage": "/images/assets/docker/swarm-m/image-2.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md"
-  },
-  {
-   "image": "/images-en/assets/docker/swarm-m/image-3.png",
-   "zhImage": "/images/assets/docker/swarm-m/image-3.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md"
-  },
-  {
-   "image": "/images-en/assets/docker/swarm-m/image-4.png",
-   "zhImage": "/images/assets/docker/swarm-m/image-4.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md"
-  },
-  {
-   "image": "/images-en/assets/docker/swarm-m/image-5.png",
-   "zhImage": "/images/assets/docker/swarm-m/image-5.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md"
-  },
-  {
-   "image": "/images-en/assets/docker/swarm-m/image-6.png",
-   "zhImage": "/images/assets/docker/swarm-m/image-6.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md"
-  },
-  {
-   "image": "/images-en/assets/docker/swarm-m/image-7.png",
-   "zhImage": "/images/assets/docker/swarm-m/image-7.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md"
-  },
-  {
-   "image": "/images-en/assets/docker/swarm-m/image-8.png",
-   "zhImage": "/images/assets/docker/swarm-m/image-8.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md"
-  },
-  {
-   "image": "/images-en/assets/docker/swarm-m/image-9.png",
-   "zhImage": "/images/assets/docker/swarm-m/image-9.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md"
-  },
-  {
-   "image": "/images-en/assets/docker/swarm-m/image-10.png",
-   "zhImage": "/images/assets/docker/swarm-m/image-10.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md"
-  },
-  {
-   "image": "/images-en/assets/docker/swarm-m/image-11.png",
-   "zhImage": "/images/assets/docker/swarm-m/image-11.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md"
-  },
-  {
-   "image": "/images-en/assets/docker/image.png",
-   "zhImage": "/images/assets/docker/image.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md"
-  },
-  {
-   "image": "/images-en/assets/docker/image-4.png",
-   "zhImage": "/images/assets/docker/image-4.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md"
-  },
-  {
-   "image": "/images-en/assets/docker/image-1.png",
-   "zhImage": "/images/assets/docker/image-1.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md"
-  },
-  {
-   "image": "/images-en/assets/docker/image-2.png",
-   "zhImage": "/images/assets/docker/image-2.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md"
-  },
-  {
-   "image": "/images-en/assets/docker/image-3.png",
-   "zhImage": "/images/assets/docker/image-3.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md"
-  },
-  {
-   "image": "/images-en/assets/docker/image-5.png",
-   "zhImage": "/images/assets/docker/image-5.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md"
-  },
-  {
-   "image": "/images-en/assets/docker/image-6.png",
-   "zhImage": "/images/assets/docker/image-6.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md"
-  },
-  {
-   "image": "/images-en/assets/docker/image-7.png",
-   "zhImage": "/images/assets/docker/image-7.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md"
-  },
-  {
-   "image": "/images-en/assets/docker/image-8.png",
-   "zhImage": "/images/assets/docker/image-8.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md"
-  },
-  {
-   "image": "/images-en/assets/docker/image-9.png",
-   "zhImage": "/images/assets/docker/image-9.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md"
-  },
-  {
-   "image": "/images-en/assets/docker/image-10.png",
-   "zhImage": "/images/assets/docker/image-10.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md"
-  },
-  {
-   "image": "/images-en/assets/docker/image-11.png",
-   "zhImage": "/images/assets/docker/image-11.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md"
-  },
-  {
-   "image": "/images-en/assets/ssh/image2-2.png",
-   "zhImage": "/images/assets/ssh/image2-2.png",
-   "kind": "ui",
-   "route": "/ssh",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /ssh，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md"
-  },
-  {
-   "image": "/images-en/assets/docker/image-12.png",
-   "zhImage": "/images/assets/docker/image-12.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md"
-  },
-  {
-   "image": "/images-en/assets/docker/image-13.png",
-   "zhImage": "/images/assets/docker/image-13.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md"
-  },
-  {
-   "image": "/images-en/assets/docker/console/image-14.png",
-   "zhImage": "/images/assets/docker/console/image-14.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md"
-  },
-  {
-   "image": "/images-en/assets/docker/image4.png",
-   "zhImage": "/images/assets/docker/image4.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md"
-  },
-  {
-   "image": "/images-en/assets/docker/image4-1.png",
-   "zhImage": "/images/assets/docker/image4-1.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md"
-  },
-  {
-   "image": "/images-en/assets/docker/swarm-console/image.png",
-   "zhImage": "/images/assets/docker/swarm-console/image.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/swarm-console/image-1.png",
-   "zhImage": "/images/assets/docker/swarm-console/image-1.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/swarm-console/image-2.png",
-   "zhImage": "/images/assets/docker/swarm-console/image-2.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/swarm-console/image-3.png",
-   "zhImage": "/images/assets/docker/swarm-console/image-3.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/swarm-console/image-4.png",
-   "zhImage": "/images/assets/docker/swarm-console/image-4.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/swarm-console/image-5.png",
-   "zhImage": "/images/assets/docker/swarm-console/image-5.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/swarm-console/image-6.png",
-   "zhImage": "/images/assets/docker/swarm-console/image-6.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/swarm-services.png",
-   "zhImage": "/images/assets/docker/swarm-services.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/swarm-service-edit.png",
-   "zhImage": "/images/assets/docker/swarm-service-edit.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/swarm-console/image-7.png",
-   "zhImage": "/images/assets/docker/swarm-console/image-7.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/swarm-console/image-8.png",
-   "zhImage": "/images/assets/docker/swarm-console/image-8.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/swarm-console/image-9.png",
-   "zhImage": "/images/assets/docker/swarm-console/image-9.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/swarm-console/image-10.png",
-   "zhImage": "/images/assets/docker/swarm-console/image-10.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/swarm-tasks.png",
-   "zhImage": "/images/assets/docker/swarm-tasks.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/swarm-console/image-11.png",
-   "zhImage": "/images/assets/docker/swarm-console/image-11.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/swarm-console/image-12.png",
-   "zhImage": "/images/assets/docker/swarm-console/image-12.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/list.png",
-   "zhImage": "/images/assets/docker/list.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/20.分配Docker.md"
-  },
-  {
-   "image": "/images-en/assets/docker/batch-assign.png",
-   "zhImage": "/images/assets/docker/batch-assign.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/20.分配Docker.md"
-  },
-  {
-   "image": "/images-en/assets/docker/delete-confirm.png",
-   "zhImage": "/images/assets/docker/delete-confirm.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/20.分配Docker.md"
-  },
-  {
-   "image": "/images-en/assets/docker/console/image.png",
-   "zhImage": "/images/assets/docker/console/image.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/console/image-1.png",
-   "zhImage": "/images/assets/docker/console/image-1.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/console/image-2.png",
-   "zhImage": "/images/assets/docker/console/image-2.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/console/image-3.png",
-   "zhImage": "/images/assets/docker/console/image-3.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/console/image-4.png",
-   "zhImage": "/images/assets/docker/console/image-4.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/console/image-5.png",
-   "zhImage": "/images/assets/docker/console/image-5.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/console/image-6.png",
-   "zhImage": "/images/assets/docker/console/image-6.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/console/image-7.png",
-   "zhImage": "/images/assets/docker/console/image-7.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/console/image-8.png",
-   "zhImage": "/images/assets/docker/console/image-8.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/console/image-9.png",
-   "zhImage": "/images/assets/docker/console/image-9.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/console/image-10.png",
-   "zhImage": "/images/assets/docker/console/image-10.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/console/image-11.png",
-   "zhImage": "/images/assets/docker/console/image-11.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/console/image-12.png",
-   "zhImage": "/images/assets/docker/console/image-12.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/console/image-13.png",
-   "zhImage": "/images/assets/docker/console/image-13.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/console/image-15.png",
-   "zhImage": "/images/assets/docker/console/image-15.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/console/image-16.png",
-   "zhImage": "/images/assets/docker/console/image-16.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/console/image-17.png",
-   "zhImage": "/images/assets/docker/console/image-17.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/console/image-18.png",
-   "zhImage": "/images/assets/docker/console/image-18.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/console/image-19.png",
-   "zhImage": "/images/assets/docker/console/image-19.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/console/image-20.png",
-   "zhImage": "/images/assets/docker/console/image-20.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/console/image-21.png",
-   "zhImage": "/images/assets/docker/console/image-21.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/console/image-22.png",
-   "zhImage": "/images/assets/docker/console/image-22.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/console/image-23.png",
-   "zhImage": "/images/assets/docker/console/image-23.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/console/image-24.png",
-   "zhImage": "/images/assets/docker/console/image-24.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/console/image-25.png",
-   "zhImage": "/images/assets/docker/console/image-25.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/console/image-26.png",
-   "zhImage": "/images/assets/docker/console/image-26.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/console/image-27.png",
-   "zhImage": "/images/assets/docker/console/image-27.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/console/image-28.png",
-   "zhImage": "/images/assets/docker/console/image-28.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
-  },
-  {
-   "image": "/images-en/assets/docker/console/image-29.png",
-   "zhImage": "/images/assets/docker/console/image-29.png",
-   "kind": "ui",
-   "route": "/docker/list",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md"
-  }
- ]
+  "chapter": "文档/035.资产管理/30.Docker资产",
+  "doc": "文档/035.资产管理/30.Docker资产",
+  "images": [
+    {
+      "image": "/images-en/assets/docker/swarm-m/image.png",
+      "zhImage": "/images/assets/docker/swarm-m/image.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/swarm-m/image-1.png",
+      "zhImage": "/images/assets/docker/swarm-m/image-1.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/swarm-m/image-2.png",
+      "zhImage": "/images/assets/docker/swarm-m/image-2.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/swarm-m/image-3.png",
+      "zhImage": "/images/assets/docker/swarm-m/image-3.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/swarm-m/image-4.png",
+      "zhImage": "/images/assets/docker/swarm-m/image-4.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/swarm-m/image-5.png",
+      "zhImage": "/images/assets/docker/swarm-m/image-5.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/swarm-m/image-6.png",
+      "zhImage": "/images/assets/docker/swarm-m/image-6.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/swarm-m/image-7.png",
+      "zhImage": "/images/assets/docker/swarm-m/image-7.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/swarm-m/image-8.png",
+      "zhImage": "/images/assets/docker/swarm-m/image-8.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/swarm-m/image-9.png",
+      "zhImage": "/images/assets/docker/swarm-m/image-9.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/swarm-m/image-10.png",
+      "zhImage": "/images/assets/docker/swarm-m/image-10.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/swarm-m/image-11.png",
+      "zhImage": "/images/assets/docker/swarm-m/image-11.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/image.png",
+      "zhImage": "/images/assets/docker/image.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/image-4.png",
+      "zhImage": "/images/assets/docker/image-4.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/image-1.png",
+      "zhImage": "/images/assets/docker/image-1.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/image-2.png",
+      "zhImage": "/images/assets/docker/image-2.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/image-3.png",
+      "zhImage": "/images/assets/docker/image-3.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/image-5.png",
+      "zhImage": "/images/assets/docker/image-5.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/image-6.png",
+      "zhImage": "/images/assets/docker/image-6.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/image-7.png",
+      "zhImage": "/images/assets/docker/image-7.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/image-8.png",
+      "zhImage": "/images/assets/docker/image-8.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/image-9.png",
+      "zhImage": "/images/assets/docker/image-9.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/image-10.png",
+      "zhImage": "/images/assets/docker/image-10.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/image-11.png",
+      "zhImage": "/images/assets/docker/image-11.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/ssh/image2-2.png",
+      "zhImage": "/images/assets/ssh/image2-2.png",
+      "kind": "ui",
+      "route": "/ssh",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+      "blocked": "generic image-N screenshot without a reproducible state (Docker asset chapter); the English page documents the panels in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/image-12.png",
+      "zhImage": "/images/assets/docker/image-12.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/image-13.png",
+      "zhImage": "/images/assets/docker/image-13.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/console/image-14.png",
+      "zhImage": "/images/assets/docker/console/image-14.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/image4.png",
+      "zhImage": "/images/assets/docker/image4.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+      "blocked": "generic image-N screenshot without a reproducible state (Docker asset chapter); the English page documents the panels in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/image4-1.png",
+      "zhImage": "/images/assets/docker/image4-1.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+      "blocked": "generic image-N screenshot without a reproducible state (Docker asset chapter); the English page documents the panels in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/swarm-console/image.png",
+      "zhImage": "/images/assets/docker/swarm-console/image.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/swarm-console/image-1.png",
+      "zhImage": "/images/assets/docker/swarm-console/image-1.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/swarm-console/image-2.png",
+      "zhImage": "/images/assets/docker/swarm-console/image-2.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/swarm-console/image-3.png",
+      "zhImage": "/images/assets/docker/swarm-console/image-3.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/swarm-console/image-4.png",
+      "zhImage": "/images/assets/docker/swarm-console/image-4.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/swarm-console/image-5.png",
+      "zhImage": "/images/assets/docker/swarm-console/image-5.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/swarm-console/image-6.png",
+      "zhImage": "/images/assets/docker/swarm-console/image-6.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/swarm-services.png",
+      "zhImage": "/images/assets/docker/swarm-services.png",
+      "kind": "ui",
+      "route": "/system/assets/docker-list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "clickNth:.ant-table-row a,.ant-table-row button#3",
+        "wait:5000",
+        "clickText:cluster service",
+        "wait:2500"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md"
+    },
+    {
+      "image": "/images-en/assets/docker/swarm-service-edit.png",
+      "zhImage": "/images/assets/docker/swarm-service-edit.png",
+      "kind": "ui",
+      "route": "/system/assets/docker-list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "clickNth:.ant-table-row a,.ant-table-row button#3",
+        "wait:5000",
+        "clickText:cluster service",
+        "wait:2500",
+        "clickNth:.ant-table-row button#0",
+        "wait:2500"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md"
+    },
+    {
+      "image": "/images-en/assets/docker/swarm-console/image-7.png",
+      "zhImage": "/images/assets/docker/swarm-console/image-7.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/swarm-console/image-8.png",
+      "zhImage": "/images/assets/docker/swarm-console/image-8.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/swarm-console/image-9.png",
+      "zhImage": "/images/assets/docker/swarm-console/image-9.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/swarm-console/image-10.png",
+      "zhImage": "/images/assets/docker/swarm-console/image-10.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/swarm-tasks.png",
+      "zhImage": "/images/assets/docker/swarm-tasks.png",
+      "kind": "ui",
+      "route": "/system/assets/docker-list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "clickNth:.ant-table-row a,.ant-table-row button#3",
+        "wait:5000",
+        "clickText:cluster task",
+        "wait:2500"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md"
+    },
+    {
+      "image": "/images-en/assets/docker/swarm-console/image-11.png",
+      "zhImage": "/images/assets/docker/swarm-console/image-11.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/swarm-console/image-12.png",
+      "zhImage": "/images/assets/docker/swarm-console/image-12.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/list.png",
+      "zhImage": "/images/assets/docker/list.png",
+      "kind": "ui",
+      "route": "/system/assets/docker-list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "wait:2500"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/20.分配Docker.md"
+    },
+    {
+      "image": "/images-en/assets/docker/batch-assign.png",
+      "zhImage": "/images/assets/docker/batch-assign.png",
+      "kind": "ui",
+      "route": "/system/assets/docker-list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "clickText:batch distribution",
+        "wait:2200"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/20.分配Docker.md"
+    },
+    {
+      "image": "/images-en/assets/docker/delete-confirm.png",
+      "zhImage": "/images/assets/docker/delete-confirm.png",
+      "kind": "ui",
+      "route": "/system/assets/docker-list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "clickNth:.ant-table-row a,.ant-table-row button#5",
+        "wait:900",
+        "clickText:delete",
+        "wait:1800"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/20.分配Docker.md"
+    },
+    {
+      "image": "/images-en/assets/docker/console/image.png",
+      "zhImage": "/images/assets/docker/console/image.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/console/image-1.png",
+      "zhImage": "/images/assets/docker/console/image-1.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/console/image-2.png",
+      "zhImage": "/images/assets/docker/console/image-2.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/console/image-3.png",
+      "zhImage": "/images/assets/docker/console/image-3.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/console/image-4.png",
+      "zhImage": "/images/assets/docker/console/image-4.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/console/image-5.png",
+      "zhImage": "/images/assets/docker/console/image-5.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/console/image-6.png",
+      "zhImage": "/images/assets/docker/console/image-6.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/console/image-7.png",
+      "zhImage": "/images/assets/docker/console/image-7.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/console/image-8.png",
+      "zhImage": "/images/assets/docker/console/image-8.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/console/image-9.png",
+      "zhImage": "/images/assets/docker/console/image-9.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/console/image-10.png",
+      "zhImage": "/images/assets/docker/console/image-10.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/console/image-11.png",
+      "zhImage": "/images/assets/docker/console/image-11.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/console/image-12.png",
+      "zhImage": "/images/assets/docker/console/image-12.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/console/image-13.png",
+      "zhImage": "/images/assets/docker/console/image-13.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/console/image-15.png",
+      "zhImage": "/images/assets/docker/console/image-15.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/console/image-16.png",
+      "zhImage": "/images/assets/docker/console/image-16.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/console/image-17.png",
+      "zhImage": "/images/assets/docker/console/image-17.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/console/image-18.png",
+      "zhImage": "/images/assets/docker/console/image-18.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/console/image-19.png",
+      "zhImage": "/images/assets/docker/console/image-19.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/console/image-20.png",
+      "zhImage": "/images/assets/docker/console/image-20.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/console/image-21.png",
+      "zhImage": "/images/assets/docker/console/image-21.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/console/image-22.png",
+      "zhImage": "/images/assets/docker/console/image-22.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/console/image-23.png",
+      "zhImage": "/images/assets/docker/console/image-23.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/console/image-24.png",
+      "zhImage": "/images/assets/docker/console/image-24.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/console/image-25.png",
+      "zhImage": "/images/assets/docker/console/image-25.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/console/image-26.png",
+      "zhImage": "/images/assets/docker/console/image-26.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/console/image-27.png",
+      "zhImage": "/images/assets/docker/console/image-27.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/console/image-28.png",
+      "zhImage": "/images/assets/docker/console/image-28.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    },
+    {
+      "image": "/images-en/assets/docker/console/image-29.png",
+      "zhImage": "/images/assets/docker/console/image-29.png",
+      "kind": "ui",
+      "route": "/docker/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+      "blocked": "generic image-N screenshot pasted by the Chinese author; no reproducible state name. The English page describes the same panel in tables"
+    }
+  ]
 }

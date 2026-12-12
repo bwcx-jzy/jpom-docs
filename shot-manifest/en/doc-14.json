@@ -1,489 +1,489 @@
 {
- "chapter": "文档/030.工作空间&集群",
- "doc": "文档/030.工作空间&集群",
- "images": [
-  {
-   "image": "/images-en/databases/847801ba8e85efda498c4a0ca26c33ce.png",
-   "zhImage": "/images/databases/847801ba8e85efda498c4a0ca26c33ce.png",
-   "kind": "ui",
-   "route": "/system/backup",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/backup，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/030.工作空间&集群/000.集群管理.md"
-  },
-  {
-   "image": "/images-en/cluster/6a89d7af8e69908538962eda70151af2.png",
-   "zhImage": "/images/cluster/6a89d7af8e69908538962eda70151af2.png",
-   "kind": "ui",
-   "route": "/system/workspace",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/workspace，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/030.工作空间&集群/000.集群管理.md"
-  },
-  {
-   "image": "/images-en/cluster/98bdeee98d70e918658a82e1f962aa0b.png",
-   "zhImage": "/images/cluster/98bdeee98d70e918658a82e1f962aa0b.png",
-   "kind": "ui",
-   "route": "/system/workspace",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/workspace，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/030.工作空间&集群/000.集群管理.md"
-  },
-  {
-   "image": "/images-en/cluster/2aa65dc93c74a7944a92dc70bbb9a142.png",
-   "zhImage": "/images/cluster/2aa65dc93c74a7944a92dc70bbb9a142.png",
-   "kind": "ui",
-   "route": "/system/workspace",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/workspace，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/030.工作空间&集群/000.集群管理.md"
-  },
-  {
-   "image": "/images-en/cluster/a6cfd04f4bdf7356f6bc94c4ebb75954.png",
-   "zhImage": "/images/cluster/a6cfd04f4bdf7356f6bc94c4ebb75954.png",
-   "kind": "ui",
-   "route": "/system/workspace",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/workspace，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/030.工作空间&集群/000.集群管理.md"
-  },
-  {
-   "image": "/images-en/cluster/ed64da307fd296738380b3d7bb63daf7.png",
-   "zhImage": "/images/cluster/ed64da307fd296738380b3d7bb63daf7.png",
-   "kind": "ui",
-   "route": "/system/workspace",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/workspace，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/030.工作空间&集群/000.集群管理.md"
-  },
-  {
-   "image": "/images-en/cluster/057e74f1ffeca162e0c0151fc903390d.png",
-   "zhImage": "/images/cluster/057e74f1ffeca162e0c0151fc903390d.png",
-   "kind": "ui",
-   "route": "/system/workspace",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/workspace，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/030.工作空间&集群/000.集群管理.md"
-  },
-  {
-   "image": "/images-en/cluster/3cea7b54a228c319207d3fce6734afe0.png",
-   "zhImage": "/images/cluster/3cea7b54a228c319207d3fce6734afe0.png",
-   "kind": "ui",
-   "route": "/system/workspace",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/workspace，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/030.工作空间&集群/000.集群管理.md"
-  },
-  {
-   "image": "/images-en/cluster/190c77c9475e3ed370442ae3904c1681.png",
-   "zhImage": "/images/cluster/190c77c9475e3ed370442ae3904c1681.png",
-   "kind": "ui",
-   "route": "/system/workspace",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/workspace，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/030.工作空间&集群/000.集群管理.md"
-  },
-  {
-   "image": "/images-en/workspace/workspace-list.png",
-   "zhImage": "/images/workspace/workspace-list.png",
-   "kind": "ui",
-   "route": "/system/workspace",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/workspace，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/030.工作空间&集群/020.工作空间列表与菜单配置.md"
-  },
-  {
-   "image": "/images-en/workspace/workspace-edit.png",
-   "zhImage": "/images/workspace/workspace-edit.png",
-   "kind": "ui",
-   "route": "/system/workspace",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/workspace，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/030.工作空间&集群/020.工作空间列表与菜单配置.md"
-  },
-  {
-   "image": "/images-en/workspace/workspace-menu.png",
-   "zhImage": "/images/workspace/workspace-menu.png",
-   "kind": "ui",
-   "route": "/system/workspace",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/workspace，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/030.工作空间&集群/020.工作空间列表与菜单配置.md"
-  },
-  {
-   "image": "/images-en/guide/26-my-workspace.png",
-   "zhImage": "/images/guide/26-my-workspace.png",
-   "kind": "ui",
-   "route": "/overview",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /overview，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/030.工作空间&集群/010.工作空间.md"
-  },
-  {
-   "image": "/images-en/guide/29-workspace-cluster.png",
-   "zhImage": "/images/guide/29-workspace-cluster.png",
-   "kind": "ui",
-   "route": "/overview",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /overview，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/030.工作空间&集群/010.工作空间.md"
-  },
-  {
-   "image": "/images-en/guide/06-machine-assign.png",
-   "zhImage": "/images/guide/06-machine-assign.png",
-   "kind": "ui",
-   "route": "/overview",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /overview，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/030.工作空间&集群/010.工作空间.md"
-  },
-  {
-   "image": "/images-en/guide/28-permission-group.png",
-   "zhImage": "/images/guide/28-permission-group.png",
-   "kind": "ui",
-   "route": "/overview",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /overview，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/030.工作空间&集群/010.工作空间.md"
-  },
-  {
-   "image": "/images-en/workspace/workspace-grant.png",
-   "zhImage": "/images/workspace/workspace-grant.png",
-   "kind": "ui",
-   "route": "/system/workspace",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/workspace，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/030.工作空间&集群/050.空间授权只读视图.md"
-  },
-  {
-   "image": "/images-en/workspace/space-grant-readonly.png",
-   "zhImage": "/images/workspace/space-grant-readonly.png",
-   "kind": "ui",
-   "route": "/system/workspace",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/workspace，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/030.工作空间&集群/050.空间授权只读视图.md"
-  },
-  {
-   "image": "/images-en/workspace/cluster-list.png",
-   "zhImage": "/images/workspace/cluster-list.png",
-   "kind": "ui",
-   "route": "/system/workspace",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/workspace，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/030.工作空间&集群/060.集群条目与分组绑定.md"
-  },
-  {
-   "image": "/images-en/workspace/cluster-edit.png",
-   "zhImage": "/images/workspace/cluster-edit.png",
-   "kind": "ui",
-   "route": "/system/workspace",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/workspace，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/030.工作空间&集群/060.集群条目与分组绑定.md"
-  },
-  {
-   "image": "/images-en/workspace/env-page.png",
-   "zhImage": "/images/workspace/env-page.png",
-   "kind": "ui",
-   "route": "/system/workspace",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/workspace，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/030.工作空间&集群/030.工作空间环境变量.md"
-  },
-  {
-   "image": "/images-en/workspace/env-edit.png",
-   "zhImage": "/images/workspace/env-edit.png",
-   "kind": "ui",
-   "route": "/system/workspace",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/workspace，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/030.工作空间&集群/030.工作空间环境变量.md"
-  },
-  {
-   "image": "/images-en/workspace/my-workspace.png",
-   "zhImage": "/images/workspace/my-workspace.png",
-   "kind": "ui",
-   "route": "/system/workspace",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/workspace，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/030.工作空间&集群/040.我的工作空间.md"
-  }
- ]
+  "chapter": "文档/030.工作空间&集群",
+  "doc": "文档/030.工作空间&集群",
+  "images": [
+    {
+      "image": "/images-en/databases/847801ba8e85efda498c4a0ca26c33ce.png",
+      "zhImage": "/images/databases/847801ba8e85efda498c4a0ca26c33ce.png",
+      "kind": "ui",
+      "route": "/system/backup",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/030.工作空间&集群/000.集群管理.md",
+      "blocked": "hash-named pasted screenshot from the Chinese page (cluster / database panels); the English pages document the same panels as tables"
+    },
+    {
+      "image": "/images-en/cluster/6a89d7af8e69908538962eda70151af2.png",
+      "zhImage": "/images/cluster/6a89d7af8e69908538962eda70151af2.png",
+      "kind": "ui",
+      "route": "/system/workspace",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/030.工作空间&集群/000.集群管理.md",
+      "blocked": "hash-named pasted screenshot from the Chinese page (cluster / database panels); the English pages document the same panels as tables"
+    },
+    {
+      "image": "/images-en/cluster/98bdeee98d70e918658a82e1f962aa0b.png",
+      "zhImage": "/images/cluster/98bdeee98d70e918658a82e1f962aa0b.png",
+      "kind": "ui",
+      "route": "/system/workspace",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/030.工作空间&集群/000.集群管理.md",
+      "blocked": "hash-named pasted screenshot from the Chinese page (cluster / database panels); the English pages document the same panels as tables"
+    },
+    {
+      "image": "/images-en/cluster/2aa65dc93c74a7944a92dc70bbb9a142.png",
+      "zhImage": "/images/cluster/2aa65dc93c74a7944a92dc70bbb9a142.png",
+      "kind": "ui",
+      "route": "/system/workspace",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/030.工作空间&集群/000.集群管理.md",
+      "blocked": "hash-named pasted screenshot from the Chinese page (cluster / database panels); the English pages document the same panels as tables"
+    },
+    {
+      "image": "/images-en/cluster/a6cfd04f4bdf7356f6bc94c4ebb75954.png",
+      "zhImage": "/images/cluster/a6cfd04f4bdf7356f6bc94c4ebb75954.png",
+      "kind": "ui",
+      "route": "/system/workspace",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/030.工作空间&集群/000.集群管理.md",
+      "blocked": "hash-named pasted screenshot from the Chinese page (cluster / database panels); the English pages document the same panels as tables"
+    },
+    {
+      "image": "/images-en/cluster/ed64da307fd296738380b3d7bb63daf7.png",
+      "zhImage": "/images/cluster/ed64da307fd296738380b3d7bb63daf7.png",
+      "kind": "ui",
+      "route": "/system/workspace",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/030.工作空间&集群/000.集群管理.md",
+      "blocked": "hash-named pasted screenshot from the Chinese page (cluster / database panels); the English pages document the same panels as tables"
+    },
+    {
+      "image": "/images-en/cluster/057e74f1ffeca162e0c0151fc903390d.png",
+      "zhImage": "/images/cluster/057e74f1ffeca162e0c0151fc903390d.png",
+      "kind": "ui",
+      "route": "/system/workspace",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/030.工作空间&集群/000.集群管理.md",
+      "blocked": "hash-named pasted screenshot from the Chinese page (cluster / database panels); the English pages document the same panels as tables"
+    },
+    {
+      "image": "/images-en/cluster/3cea7b54a228c319207d3fce6734afe0.png",
+      "zhImage": "/images/cluster/3cea7b54a228c319207d3fce6734afe0.png",
+      "kind": "ui",
+      "route": "/system/workspace",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/030.工作空间&集群/000.集群管理.md",
+      "blocked": "hash-named pasted screenshot from the Chinese page (cluster / database panels); the English pages document the same panels as tables"
+    },
+    {
+      "image": "/images-en/cluster/190c77c9475e3ed370442ae3904c1681.png",
+      "zhImage": "/images/cluster/190c77c9475e3ed370442ae3904c1681.png",
+      "kind": "ui",
+      "route": "/system/workspace",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/030.工作空间&集群/000.集群管理.md",
+      "blocked": "hash-named pasted screenshot from the Chinese page (cluster / database panels); the English pages document the same panels as tables"
+    },
+    {
+      "image": "/images-en/workspace/workspace-list.png",
+      "zhImage": "/images/workspace/workspace-list.png",
+      "kind": "ui",
+      "route": "/system/workspace",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "wait:2000"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/030.工作空间&集群/020.工作空间列表与菜单配置.md"
+    },
+    {
+      "image": "/images-en/workspace/workspace-edit.png",
+      "zhImage": "/images/workspace/workspace-edit.png",
+      "kind": "ui",
+      "route": "/system/workspace",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "clickNth:.ant-table-row a,.ant-table-row button#0",
+        "wait:2000"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/030.工作空间&集群/020.工作空间列表与菜单配置.md"
+    },
+    {
+      "image": "/images-en/workspace/workspace-menu.png",
+      "zhImage": "/images/workspace/workspace-menu.png",
+      "kind": "ui",
+      "route": "/system/workspace",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "clickNth:.ant-table-row a,.ant-table-row button#1",
+        "wait:2000"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/030.工作空间&集群/020.工作空间列表与菜单配置.md"
+    },
+    {
+      "image": "/images-en/guide/26-my-workspace.png",
+      "zhImage": "/images/guide/26-my-workspace.png",
+      "kind": "ui",
+      "route": "/my-workspace",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "wait:2000"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/030.工作空间&集群/010.工作空间.md"
+    },
+    {
+      "image": "/images-en/guide/29-workspace-cluster.png",
+      "zhImage": "/images/guide/29-workspace-cluster.png",
+      "kind": "ui",
+      "route": "/system/workspace",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "clickText:cluster management",
+        "wait:2000"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/030.工作空间&集群/010.工作空间.md"
+    },
+    {
+      "image": "/images-en/guide/06-machine-assign.png",
+      "zhImage": "/images/guide/06-machine-assign.png",
+      "kind": "ui",
+      "route": "/system/assets/machine-list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "clickNth:.ant-table-row a,.ant-table-row button#2",
+        "wait:2500"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/030.工作空间&集群/010.工作空间.md"
+    },
+    {
+      "image": "/images-en/guide/28-permission-group.png",
+      "zhImage": "/images/guide/28-permission-group.png",
+      "kind": "ui",
+      "route": "/user/permission-group",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "wait:2500"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/030.工作空间&集群/010.工作空间.md"
+    },
+    {
+      "image": "/images-en/workspace/workspace-grant.png",
+      "zhImage": "/images/workspace/workspace-grant.png",
+      "kind": "ui",
+      "route": "/system/workspace",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "clickNth:.ant-table-row a,.ant-table-row button#2",
+        "wait:2200"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/030.工作空间&集群/050.空间授权只读视图.md"
+    },
+    {
+      "image": "/images-en/workspace/space-grant-readonly.png",
+      "zhImage": "/images/workspace/space-grant-readonly.png",
+      "kind": "ui",
+      "route": "/node/list",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "wait:2000"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/030.工作空间&集群/050.空间授权只读视图.md"
+    },
+    {
+      "image": "/images-en/workspace/cluster-list.png",
+      "zhImage": "/images/workspace/cluster-list.png",
+      "kind": "ui",
+      "route": "/system/workspace",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "clickText:cluster management",
+        "wait:2000"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/030.工作空间&集群/060.集群条目与分组绑定.md"
+    },
+    {
+      "image": "/images-en/workspace/cluster-edit.png",
+      "zhImage": "/images/workspace/cluster-edit.png",
+      "kind": "ui",
+      "route": "/system/workspace",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/030.工作空间&集群/060.集群条目与分组绑定.md",
+      "blocked": "the cluster management tab has no create/edit button in this build, so the cluster editor cannot be captured"
+    },
+    {
+      "image": "/images-en/workspace/env-page.png",
+      "zhImage": "/images/workspace/env-page.png",
+      "kind": "ui",
+      "route": "/system/workspace",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "clickNth:.ant-table-row a,.ant-table-row button#3",
+        "wait:2500"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/030.工作空间&集群/030.工作空间环境变量.md"
+    },
+    {
+      "image": "/images-en/workspace/env-edit.png",
+      "zhImage": "/images/workspace/env-edit.png",
+      "kind": "ui",
+      "route": "/system/workspace",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "clickNth:.ant-table-row a,.ant-table-row button#3",
+        "wait:2600",
+        "clickText:new",
+        "wait:2000"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/030.工作空间&集群/030.工作空间环境变量.md"
+    },
+    {
+      "image": "/images-en/workspace/my-workspace.png",
+      "zhImage": "/images/workspace/my-workspace.png",
+      "kind": "ui",
+      "route": "/my-workspace",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "wait:2000"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/030.工作空间&集群/040.我的工作空间.md"
+    }
+  ]
 }

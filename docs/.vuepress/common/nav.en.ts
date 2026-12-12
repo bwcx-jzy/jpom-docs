@@ -2,10 +2,10 @@
  * English navigation (/en/).
  *
  * 结构原则与中文站一致（见 `common/nav.ts`）：
- * 1. 一级菜单不超过 7 个，短标签，1280px 屏幕不横向溢出；
- * 2. 同类收进下拉分组；
- * 3. 所有 link 均以 /en/ 开头，permalink 严格等于「/en」+ 中文页 permalink，
- *    这样 vdoing 内建语言切换（currentLink.replace(localePath)）零配置可跳转。
+ * 1. 一级菜单保持精简，同类收进下拉分组；
+ * 2. 所有 link 均以 /en/ 开头，permalink 严格等于「/en」+ 中文页 permalink，
+ *    这样 vdoing 内建语言切换（currentLink.replace(localePath)）零配置可跳转；
+ * 3. 导航只放「入口页」，深层页面交给自动侧边栏（sidebar: structuring），避免下拉过长。
  */
 export default [
   {
@@ -17,11 +17,6 @@ export default [
         items: [
           { text: "10-minute quick start", link: "/en/pages/quickstart/" },
           { text: "Menu map & path cheat sheet", link: "/en/pages/menu-map/" },
-        ],
-      },
-      {
-        text: "Try it first",
-        items: [
           { text: "Online demo (no install)", link: "/en/pages/2e4ffc/" },
         ],
       },
@@ -43,29 +38,26 @@ export default [
     link: "/en/pages/install/",
     items: [
       {
-        text: "Install now",
+        text: "Install",
         items: [
-          { text: "One-click install", link: "/en/pages/fe28e9/" },
+          { text: "Installation overview", link: "/en/pages/install/" },
           { text: "Download & install", link: "/en/pages/db3065/" },
+          { text: "One-click install", link: "/en/pages/fe28e9/" },
           { text: "Container install", link: "/en/pages/820286/" },
+          { text: "Docker Compose", link: "/en/pages/a06a94/" },
           { text: "Install as a service", link: "/en/pages/929085/" },
-          { text: "Go agent (install / switch / upgrade)", link: "/en/pages/go-agent/install/" },
+          { text: "Build from source", link: "/en/pages/e6e8bf/" },
+          { text: "Auxiliary installer (JDK/Maven/Node)", link: "/en/pages/feb7c1/" },
         ],
       },
       {
-        text: "Major upgrades",
+        text: "Platforms & access",
         items: [
-          { text: "v2.10.X to v2.11.X", link: "/en/pages/upgrade/2.10.x-to-2.11.x/" },
-          { text: "v2.9.X to v2.10.X", link: "/en/pages/upgrade/2.9.x-to-2.10.x/" },
-          { text: "v2.8.X to v2.9.X", link: "/en/pages/upgrade/2.8.x-to-2.9.x/" },
-        ],
-      },
-      {
-        text: "Data migration",
-        items: [
-          { text: "Migrate to MySQL", link: "/en/pages/db/4cfb46/" },
-          { text: "Migrate to MariaDB", link: "/en/pages/db/5622b5/" },
-          { text: "Migrate to PostgreSQL", link: "/en/pages/db/e59f84/" },
+          { text: "Accessing the server", link: "/en/pages/892df7/" },
+          { text: "Initializing the server", link: "/en/pages/269bdc/" },
+          { text: "Windows installation", link: "/en/pages/a13d8d/" },
+          { text: "Baota installation", link: "/en/pages/40765e/" },
+          { text: "Nginx reverse proxy", link: "/en/pages/FQA/nginx-conf" },
         ],
       },
     ],
@@ -75,19 +67,37 @@ export default [
     link: "/en/pages/350118/",
     items: [
       {
-        text: "Machine assets",
+        text: "Machines",
         items: [
           { text: "Asset overview", link: "/en/pages/350118/" },
-          { text: "Machine assets", link: "/en/pages/350118/" },
-          { text: "SSH assets", link: "/en/pages/d2df49/" },
-          { text: "Script library", link: "/en/pages/b4b78d/" },
+          { text: "Machine assets", link: "/en/pages/3f268f/" },
+          { text: "Machine detail & monitoring", link: "/en/pages/89935f/" },
+          { text: "Machine cache & orphan data", link: "/en/pages/024be7/" },
+          { text: "Machine system config & logs", link: "/en/pages/fc93df/" },
+          { text: "Machine scripts", link: "/en/pages/d8a932/" },
         ],
       },
       {
-        text: "Other assets",
+        text: "SSH & FTP",
         items: [
-          { text: "Docker assets", link: "/en/pages/4d0c1b/" },
-          { text: "FTP assets", link: "/en/pages/ftp/add/" },
+          { text: "SSH assets", link: "/en/pages/d2df49/" },
+          { text: "SSH import, export & assignment", link: "/en/pages/52ac44/" },
+          { text: "SSH monitoring & logs", link: "/en/pages/703038/" },
+          { text: "SSH tunnels (asset side)", link: "/en/pages/9c4f2a/" },
+          { text: "Add an FTP asset", link: "/en/pages/ftp/add/" },
+          { text: "FTP grants & file management", link: "/en/pages/ftp/manage/" },
+        ],
+      },
+      {
+        text: "Docker & shared",
+        items: [
+          { text: "Add & remove Docker", link: "/en/pages/4d0c1b/" },
+          { text: "Docker console (asset side)", link: "/en/pages/81c6ca/" },
+          { text: "Docker Swarm management", link: "/en/pages/6af9e1/" },
+          { text: "Swarm console", link: "/en/pages/ccc0ae/" },
+          { text: "Assigning Docker", link: "/en/pages/bb772f/" },
+          { text: "Shared repository", link: "/en/pages/35dd81/" },
+          { text: "Script library", link: "/en/pages/b4b78d/" },
         ],
       },
     ],
@@ -100,8 +110,30 @@ export default [
         text: "Node management",
         items: [
           { text: "Nodes & projects", link: "/en/pages/b3e508/" },
+          { text: "Logical nodes", link: "/en/pages/285484/" },
+          { text: "Project console & logs", link: "/en/pages/node/console-log/" },
+          { text: "Project file management", link: "/en/pages/node/project-file/" },
+          { text: "Distribution file release", link: "/en/pages/node/dispatch-release/" },
+          { text: "Reverse tunnels", link: "/en/pages/reverse-tunnel/" },
+        ],
+      },
+      {
+        text: "Workspaces & clusters",
+        items: [
           { text: "Workspaces & clusters", link: "/en/pages/workspace/d3f985/" },
-          { text: "Users & permissions", link: "/en/pages/permissions/ca90a5/" },
+          { text: "Cluster management", link: "/en/pages/workspace/cluster/" },
+          { text: "Workspace environment variables", link: "/en/pages/workspace/env-var/" },
+          { text: "Workspace grants (read-only view)", link: "/en/pages/workspace/grant-readonly/" },
+        ],
+      },
+      {
+        text: "Users & permissions",
+        items: [
+          { text: "Permissions overview", link: "/en/pages/permissions/ca90a5/" },
+          { text: "Signing in and account lockout", link: "/en/pages/be7a7b/" },
+          { text: "Permission groups", link: "/en/pages/permissions/group-auth/" },
+          { text: "OAuth2 sign-in", link: "/en/pages/oauth/898d2e/" },
+          { text: "MFA two-step verification", link: "/en/pages/885659/" },
         ],
       },
       {
@@ -121,7 +153,7 @@ export default [
           { text: "Configuration directory (conf/)", link: "/en/pages/config-ext/" },
           { text: "Mail configuration (SMTP)", link: "/en/pages/config-mail/" },
           { text: "Authentication management (OAuth2)", link: "/en/pages/config-oauth/" },
-          { text: "Backup & upgrade", link: "/en/pages/2026d1/" },
+          { text: "AI Ops integration (MCP / skills)", link: "/en/pages/ai-ops-skill-mcp/" },
         ],
       },
       {
@@ -147,6 +179,10 @@ export default [
         text: "Online build",
         items: [
           { text: "Build guide", link: "/en/pages/build-guide/" },
+          { text: "Online build overview", link: "/en/pages/build/overview/" },
+          { text: "Build wizard (modes, flow, release)", link: "/en/pages/build/wizard-mode/" },
+          { text: "Build history & artifacts", link: "/en/pages/build/history/" },
+          { text: "Build failure troubleshooting", link: "/en/pages/build/troubleshooting/" },
           { text: "Build FAQ", link: "/en/pages/FQA/6a1f29/" },
         ],
       },
@@ -173,6 +209,7 @@ export default [
         items: [
           { text: "What DSL is and what it can do", link: "/en/pages/FQA/DSL/" },
           { text: "Configuration reference (YAML)", link: "/en/pages/dsl-config/" },
+          { text: "Project structure & field examples", link: "/en/pages/dsl-structure/" },
           { text: "Troubleshooting", link: "/en/pages/9c85bc/" },
         ],
       },
@@ -187,6 +224,45 @@ export default [
     ],
   },
   {
+    text: "🗄️ Backup & Upgrade",
+    link: "/en/pages/2026d1/",
+    items: [
+      {
+        text: "Upgrading",
+        items: [
+          { text: "Upgrading the version", link: "/en/pages/FQA/upgrade/" },
+          { text: "v2.10.X to v2.11.X", link: "/en/pages/upgrade/2.10.x-to-2.11.x/" },
+          { text: "v2.9.X to v2.10.X", link: "/en/pages/upgrade/2.9.x-to-2.10.x/" },
+          { text: "v2.8.X to v2.9.X", link: "/en/pages/upgrade/2.8.x-to-2.9.x/" },
+          { text: "v2.11.16 to v2.11.16.1", link: "/en/pages/upgrade/2.11.16-to-2.11.16.1/" },
+          { text: "v2.11.15 to v2.11.16", link: "/en/pages/upgrade/2.11.15-to-2.11.16/" },
+          { text: "v2.11.13 to v2.11.14", link: "/en/pages/upgrade/2.11.13-to-2.11.14/" },
+        ],
+      },
+      {
+        text: "Migration",
+        items: [
+          { text: "Choosing a migration method", link: "/en/pages/4d2ebc/" },
+          { text: "Full & partial migration", link: "/en/pages/dec2a1/" },
+          { text: "Container migration", link: "/en/pages/1ec490/" },
+          { text: "Migrate to MySQL", link: "/en/pages/db/4cfb46/" },
+          { text: "Migrate to MariaDB", link: "/en/pages/db/5622b5/" },
+          { text: "Migrate to PostgreSQL", link: "/en/pages/db/e59f84/" },
+          { text: "Migrate to Dameng", link: "/en/pages/db/e59f85/" },
+        ],
+      },
+      {
+        text: "Backup & restore",
+        items: [
+          { text: "Backing up data", link: "/en/pages/2026d1/" },
+          { text: "Restoring & importing data", link: "/en/pages/643951/" },
+          { text: "Database management", link: "/en/pages/db/672ad5/" },
+          { text: "Database backup & restore", link: "/en/pages/db-backup/" },
+        ],
+      },
+    ],
+  },
+  {
     text: "❓ FAQ",
     link: "/en/pages/FQA/",
     items: [
@@ -195,16 +271,30 @@ export default [
         items: [
           { text: "FAQ overview", link: "/en/pages/FQA/" },
           { text: "More questions", link: "/en/pages/FQA/fa9335/" },
+          { text: "Asking questions the smart way", link: "/en/pages/FQA/how-to-ask-questions-the-smart-way/" },
+          { text: "Glossary", link: "/en/pages/FQA/proper-noun/" },
         ],
       },
       {
-        text: "By topic",
+        text: "Troubleshooting",
         items: [
-          { text: "Glossary", link: "/en/pages/FQA/proper-noun/" },
-          { text: "Account", link: "/en/pages/FQA/839836/" },
-          { text: "Build", link: "/en/pages/FQA/6a1f29/" },
-          { text: "Workspace", link: "/en/pages/workspace/d3f985/" },
-          { text: "Permissions", link: "/en/pages/permissions/ca90a5/" },
+          { text: "Startup failures", link: "/en/pages/FQA/a1e454/" },
+          { text: "Cannot access the console", link: "/en/pages/FQA/ba6ff8/" },
+          { text: "Server-side errors", link: "/en/pages/FQA/d0b0c3/" },
+          { text: "Changing the configuration", link: "/en/pages/FQA/98500f/" },
+          { text: "Project file backup", link: "/en/pages/FQA/project-file-backup/" },
+          { text: "Maven private repositories", link: "/en/pages/FQA/maven-conf/" },
+          { text: "Account problems", link: "/en/pages/FQA/839836/" },
+        ],
+      },
+      {
+        text: "About the project",
+        items: [
+          { text: "About Jpom", link: "/en/pages/readme/" },
+          { text: "About the documentation", link: "/en/pages/ac6961/" },
+          { text: "Command reference", link: "/en/pages/0171cb/" },
+          { text: "Artifact directories", link: "/en/pages/d05224/" },
+          { text: "Reporting bugs effectively", link: "/en/pages/0facbd/" },
         ],
       },
     ],
@@ -217,6 +307,7 @@ export default [
         text: "Announcements",
         items: [
           { text: "🛡️ Security advisories", link: "/en/pages/security/" },
+          { text: "2.11.13 advisory", link: "/en/pages/security/2.11.13/" },
           { text: "📢 Project maintenance status", link: "/en/pages/project-suspended/" },
         ],
       },
@@ -225,6 +316,8 @@ export default [
         items: [
           { text: "Stable releases", link: "/en/pages/changelog/new/" },
           { text: "Beta releases", link: "/en/pages/changelog/new-beta/" },
+          { text: "2.10.x release notes", link: "/en/pages/9b918a/" },
+          { text: "2.10.x beta notes", link: "/en/pages/cc9ffc/" },
         ],
       },
       {
@@ -232,6 +325,7 @@ export default [
         items: [
           { text: "Stable downloads", link: "/en/pages/all-downloads/" },
           { text: "Beta downloads", link: "/en/pages/all-beta-downloads/" },
+          { text: "2.10.x stable downloads", link: "/en/pages/downloads/508e7f/" },
         ],
       },
     ],

@@ -1,195 +1,187 @@
 {
- "chapter": "文档/012.备份&升级",
- "doc": "文档/012.备份&升级",
- "images": [
-  {
-   "image": "/images-en/backup/list.png",
-   "zhImage": "/images/backup/list.png",
-   "kind": "ui",
-   "route": "/system/backup",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/backup，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/012.备份&升级/010.备份数据.md"
-  },
-  {
-   "image": "/images-en/upgrade/261a7e7fcd924989b4371c42f9bb167f.png",
-   "zhImage": "/images/upgrade/261a7e7fcd924989b4371c42f9bb167f.png",
-   "kind": "ui",
-   "route": "/system/upgrade",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/upgrade，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/012.备份&升级/08.升级版本.md"
-  },
-  {
-   "image": "/images-en/upgrade/4b5f730a6f01433c8a1b4b4ce5273b7a.png",
-   "zhImage": "/images/upgrade/4b5f730a6f01433c8a1b4b4ce5273b7a.png",
-   "kind": "ui",
-   "route": "/system/upgrade",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/upgrade，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/012.备份&升级/08.升级版本.md"
-  },
-  {
-   "image": "/images-en/upgrade/7adc360314964406ac5bdd1e38ba223f.png",
-   "zhImage": "/images/upgrade/7adc360314964406ac5bdd1e38ba223f.png",
-   "kind": "ui",
-   "route": "/system/upgrade",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/upgrade，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/012.备份&升级/08.升级版本.md"
-  },
-  {
-   "image": "/images-en/upgrade/beb74d540d1049c8be42ff11cc4733e3.png",
-   "zhImage": "/images/upgrade/beb74d540d1049c8be42ff11cc4733e3.png",
-   "kind": "ui",
-   "route": "/system/upgrade",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/upgrade，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/012.备份&升级/08.升级版本.md"
-  },
-  {
-   "image": "/images-en/upgrade/7a36bf5b33f547e3b952e80637d7ef16.png",
-   "zhImage": "/images/upgrade/7a36bf5b33f547e3b952e80637d7ef16.png",
-   "kind": "ui",
-   "route": "/system/upgrade",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/upgrade，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/012.备份&升级/08.升级版本.md"
-  },
-  {
-   "image": "/images-en/upgrade/b6c61603d8a24d4abadc687222f9565c.png",
-   "zhImage": "/images/upgrade/b6c61603d8a24d4abadc687222f9565c.png",
-   "kind": "ui",
-   "route": "/system/upgrade",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/upgrade，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/012.备份&升级/08.升级版本.md"
-  },
-  {
-   "image": "/images-en/upgrade/29a8469119534aaeb06b52594dc73d4c.png",
-   "zhImage": "/images/upgrade/29a8469119534aaeb06b52594dc73d4c.png",
-   "kind": "ui",
-   "route": "/system/upgrade",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/upgrade，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/012.备份&升级/08.升级版本.md"
-  },
-  {
-   "image": "/images-en/backup/upgrade.png",
-   "zhImage": "/images/backup/upgrade.png",
-   "kind": "ui",
-   "route": "/system/backup",
-   "dataset": "en-demo-basic",
-   "preconditions": [],
-   "steps": [
-    "TODO: 打开 /system/backup，指定要展示的面板/弹窗/状态"
-   ],
-   "viewport": {
-    "width": 1600,
-    "height": 1000
-   },
-   "clip": null,
-   "assert": [
-    "lang=en-US"
-   ],
-   "waitMs": 3000,
-   "sourceDoc": "docs/文档/012.备份&升级/08.升级版本.md"
-  }
- ]
+  "chapter": "文档/012.备份&升级",
+  "doc": "文档/012.备份&升级",
+  "images": [
+    {
+      "image": "/images-en/backup/list.png",
+      "zhImage": "/images/backup/list.png",
+      "kind": "ui",
+      "route": "/system/backup",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [
+        "wait:2500"
+      ],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/012.备份&升级/010.备份数据.md"
+    },
+    {
+      "image": "/images-en/upgrade/261a7e7fcd924989b4371c42f9bb167f.png",
+      "zhImage": "/images/upgrade/261a7e7fcd924989b4371c42f9bb167f.png",
+      "kind": "ui",
+      "route": "/system/upgrade",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/012.备份&升级/08.升级版本.md",
+      "blocked": "hash-named pasted screenshot from the Chinese page (no semantic name, no reproducible state); the English page already documents the steps as text"
+    },
+    {
+      "image": "/images-en/upgrade/4b5f730a6f01433c8a1b4b4ce5273b7a.png",
+      "zhImage": "/images/upgrade/4b5f730a6f01433c8a1b4b4ce5273b7a.png",
+      "kind": "ui",
+      "route": "/system/upgrade",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/012.备份&升级/08.升级版本.md",
+      "blocked": "hash-named pasted screenshot from the Chinese page (no semantic name, no reproducible state); the English page already documents the steps as text"
+    },
+    {
+      "image": "/images-en/upgrade/7adc360314964406ac5bdd1e38ba223f.png",
+      "zhImage": "/images/upgrade/7adc360314964406ac5bdd1e38ba223f.png",
+      "kind": "ui",
+      "route": "/system/upgrade",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/012.备份&升级/08.升级版本.md",
+      "blocked": "hash-named pasted screenshot from the Chinese page (no semantic name, no reproducible state); the English page already documents the steps as text"
+    },
+    {
+      "image": "/images-en/upgrade/beb74d540d1049c8be42ff11cc4733e3.png",
+      "zhImage": "/images/upgrade/beb74d540d1049c8be42ff11cc4733e3.png",
+      "kind": "ui",
+      "route": "/system/upgrade",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/012.备份&升级/08.升级版本.md",
+      "blocked": "hash-named pasted screenshot from the Chinese page (no semantic name, no reproducible state); the English page already documents the steps as text"
+    },
+    {
+      "image": "/images-en/upgrade/7a36bf5b33f547e3b952e80637d7ef16.png",
+      "zhImage": "/images/upgrade/7a36bf5b33f547e3b952e80637d7ef16.png",
+      "kind": "ui",
+      "route": "/system/upgrade",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/012.备份&升级/08.升级版本.md",
+      "blocked": "hash-named pasted screenshot from the Chinese page (no semantic name, no reproducible state); the English page already documents the steps as text"
+    },
+    {
+      "image": "/images-en/upgrade/b6c61603d8a24d4abadc687222f9565c.png",
+      "zhImage": "/images/upgrade/b6c61603d8a24d4abadc687222f9565c.png",
+      "kind": "ui",
+      "route": "/system/upgrade",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/012.备份&升级/08.升级版本.md",
+      "blocked": "hash-named pasted screenshot from the Chinese page (no semantic name, no reproducible state); the English page already documents the steps as text"
+    },
+    {
+      "image": "/images-en/upgrade/29a8469119534aaeb06b52594dc73d4c.png",
+      "zhImage": "/images/upgrade/29a8469119534aaeb06b52594dc73d4c.png",
+      "kind": "ui",
+      "route": "/system/upgrade",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/012.备份&升级/08.升级版本.md",
+      "blocked": "hash-named pasted screenshot from the Chinese page (no semantic name, no reproducible state); the English page already documents the steps as text"
+    },
+    {
+      "image": "/images-en/backup/upgrade.png",
+      "zhImage": "/images/backup/upgrade.png",
+      "kind": "ui",
+      "route": "/system/backup",
+      "dataset": "en-demo-basic",
+      "preconditions": [],
+      "steps": [],
+      "viewport": {
+        "width": 1600,
+        "height": 1000
+      },
+      "clip": null,
+      "assert": [
+        "lang=en-US"
+      ],
+      "waitMs": 3000,
+      "sourceDoc": "docs/文档/012.备份&升级/08.升级版本.md",
+      "blocked": "hash-named pasted screenshot from the Chinese page (no semantic name, no reproducible state); the English page already documents the steps as text"
+    }
+  ]
 }
