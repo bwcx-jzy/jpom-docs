@@ -36,8 +36,8 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
+          # 仓库 .gitignore 排除了 package-lock.json，不能启用 setup-node 的 npm 缓存
           node-version: '18'
-          cache: 'npm'
 
       - name: Setup Python
         uses: actions/setup-python@v5
