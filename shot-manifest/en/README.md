@@ -22,7 +22,7 @@ shot-manifest/en/
 | `zhImage` | 是 | 原中文图路径，用于人工中英比对 |
 | `kind` | 是 | `ui`（Jpom 界面，脚本重截）/ `thirdparty`（第三方控制台）/ `diagram`（架构流程图） |
 | `route` | ui 必填 | 前端路由，如 `/build/list`；完整 URL = `<baseUrl>/#<route>` |
-| `dataset` | ui 必填 | 数据种子名，对应 `dev-scripts/testdata/seed-*.mjs` 组合 |
+| `dataset` | ui 必填 | 演示数据集合名（由本地幂等种子脚本组合产出，种子脚本不随仓提交） |
 | `preconditions` | 是 | 进入截图前必须成立的状态（节点在线、项目运行中…） |
 | `steps` | 是 | 操作序列，纯文本，供执行器与人工共用 |
 | `viewport` | 是 | 截图视口，默认 `{"width":1600,"height":1000}` |
@@ -60,13 +60,13 @@ shot-manifest/en/
 | `en-demo-assets` | SSH（在线 / 离线各一）、Docker（本机 + 远程）、FTP（在线 / 协议错误） |
 | `en-demo-dsl` | 1 个 DSL 项目（`demo-nginx`），含启动 / 停止 / 状态脚本 |
 
-种子实现：`dev-scripts/testdata/seed-docs-shots.mjs`（组合调用既有 `seed-projects.mjs` 等，幂等）。
+种子实现：本地幂等演示数据脚本按上表组合调用（脚本不进公开仓），每套可重复执行，执行前会清理本套数据。
 
 ## 执行
 
 ```bash
-# 在 Jpom 仓库根执行（需要浏览器 E2E 依赖）
-node dev-scripts/e2e/scenarios/docs-shots.mjs --manifest docs/shot-manifest/en --out docs/docs/.vuepress/public/images-en
+# 用本地浏览器截图执行器（依赖 playwright-core，不随仓提交）按本目录 manifest 产出：
+#   <executor> --manifest shot-manifest/en --out docs/.vuepress/public/images-en
 ```
 
 ## 校验

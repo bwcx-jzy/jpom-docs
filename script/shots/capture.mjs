@@ -2,7 +2,7 @@
 /**
  * capture.mjs — 按 shot-manifest 批量截英文图（英文站截图执行器）
  *
- * 依赖：playwright-core（复用 dev-scripts/e2e 的安装）+ 本机 Chrome。
+ * 依赖：playwright-core（自行 npm i 或由 PLAYWRIGHT_MODULES 指定）+ 本机 Chrome。
  * 前提：script/shots/start-shots-server.sh 已经起好 JPOM_LANG=en-US 的实例，且已初始化管理员、灌好演示数据。
  *
  * 用法：
@@ -17,8 +17,9 @@ import path from 'node:path'
 import { createRequire } from 'node:module'
 
 const require = createRequire(import.meta.url)
-const E2E_MODULES = process.env.JPOM_E2E_MODULES || path.resolve(process.cwd(), '../dev-scripts/e2e/node_modules')
-const { chromium } = require(path.join(E2E_MODULES, 'playwright-core'))
+// playwright-core 不在站点依赖里：可用 PLAYWRIGHT_MODULES 指向任意已安装目录，否则按模块名解析
+const E2E_MODULES = process.env.PLAYWRIGHT_MODULES || ''
+const { chromium } = require(E2E_MODULES ? path.join(E2E_MODULES, 'playwright-core') : 'playwright-core')
 
 function arg(name, def) {
   const i = process.argv.indexOf('--' + name)

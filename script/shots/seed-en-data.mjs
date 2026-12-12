@@ -13,8 +13,9 @@ import path from 'node:path'
 import { createRequire } from 'node:module'
 
 const require = createRequire(import.meta.url)
-const E2E_MODULES = process.env.JPOM_E2E_MODULES || path.resolve(process.cwd(), '../dev-scripts/e2e/node_modules')
-const { chromium } = require(path.join(E2E_MODULES, 'playwright-core'))
+// playwright-core 不在站点依赖里：可用 PLAYWRIGHT_MODULES 指向任意已安装目录，否则按模块名解析
+const E2E_MODULES = process.env.PLAYWRIGHT_MODULES || ''
+const { chromium } = require(E2E_MODULES ? path.join(E2E_MODULES, 'playwright-core') : 'playwright-core')
 
 function arg(name, def) {
   const i = process.argv.indexOf('--' + name)
