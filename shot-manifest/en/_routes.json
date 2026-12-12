@@ -1,0 +1,471 @@
+[
+ {
+  "path": "/my-workspace",
+  "name": "my-workspace",
+  "component": "../pages/layout/my-workspace.vue",
+  "needsData": false,
+  "needsParam": false
+ },
+ {
+  "path": "/overview",
+  "name": "overview",
+  "component": "../pages/layout/overview.vue",
+  "needsData": false,
+  "needsParam": false
+ },
+ {
+  "path": "/node/list",
+  "name": "node-list",
+  "component": "../pages/node/list.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/docker/list",
+  "name": "docker-list",
+  "component": "../pages/docker/list.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/docker/swarm",
+  "name": "docker-swarm",
+  "component": "../pages/docker/swarm/list.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/node/search",
+  "name": "node-search",
+  "component": "../pages/node/search.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/node/script-all",
+  "name": "node-script-list-all",
+  "component": "../pages/node/script-list.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/script/script-list",
+  "name": "script-list-all",
+  "component": "../pages/script/script-list.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/script/script-log",
+  "name": "script-log",
+  "component": "../pages/script/script-log.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/ssh",
+  "name": "node-ssh",
+  "component": "../pages/ssh/ssh.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/pipeline/list",
+  "name": "pipeline-list",
+  "component": "../pages/pipeline/list.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/ssh-project",
+  "name": "ssh-project-list",
+  "component": "../pages/ssh-project/list.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/ssh-project/console",
+  "name": "ssh-project-console",
+  "component": "../pages/ssh-project/console.vue",
+  "needsData": false,
+  "needsParam": true
+ },
+ {
+  "path": "/ssh/command",
+  "name": "node-command",
+  "component": "../pages/ssh/command.vue",
+  "needsData": false,
+  "needsParam": false
+ },
+ {
+  "path": "/ssh/command-log",
+  "name": "node-command-log",
+  "component": "../pages/ssh/command-log.vue",
+  "needsData": false,
+  "needsParam": false
+ },
+ {
+  "path": "/ssh/session-list",
+  "name": "ssh-terminal-session",
+  "component": "../pages/ssh/session-list.vue",
+  "needsData": false,
+  "needsParam": false
+ },
+ {
+  "path": "/ssh/tunnel",
+  "name": "ssh-tunnel-list",
+  "component": "../pages/ssh/tunnel.vue",
+  "needsData": false,
+  "needsParam": false
+ },
+ {
+  "path": "/ftp",
+  "name": "node-ftp",
+  "component": "../pages/ftp/ftp.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/dispatch/list",
+  "name": "dispatch-list",
+  "component": "../pages/dispatch/list.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/dispatch/log",
+  "name": "dispatch-log",
+  "component": "../pages/dispatch/log.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/dispatch/log-read",
+  "name": "dispatch-log-read",
+  "component": "../pages/dispatch/logRead.vue",
+  "needsData": false,
+  "needsParam": true
+ },
+ {
+  "path": "/monitor/list",
+  "name": "monitor-list",
+  "component": "../pages/monitor/list.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/monitor/log",
+  "name": "monitor-log",
+  "component": "../pages/monitor/log.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/monitor/operate-log",
+  "name": "monitor-operate-log",
+  "component": "../pages/monitor/operate-log.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/repository/list",
+  "name": "repository-list",
+  "component": "../pages/repository/list.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/build/list-info",
+  "name": "build-list-info",
+  "component": "../pages/build/list-info.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/build/history",
+  "name": "build-history",
+  "component": "../pages/build/history.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/dispatch/white-list",
+  "name": "dispatch-white-list",
+  "component": "../pages/dispatch/white-list.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/script/env-list",
+  "name": "script-env-list",
+  "component": "../pages/script/env.vue",
+  "needsData": false,
+  "needsParam": false
+ },
+ {
+  "path": "/tools/cron",
+  "name": "cron-tools",
+  "component": "../pages/tools/cron.vue",
+  "needsData": false,
+  "needsParam": false
+ },
+ {
+  "path": "/tools/network",
+  "name": "network-tools",
+  "component": "../pages/tools/network.vue",
+  "needsData": false,
+  "needsParam": false
+ },
+ {
+  "path": "/file-manager/file-storage",
+  "name": "file-storage",
+  "component": "../pages/file-manager/fileStorage/list.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/file-manager/release-task",
+  "name": "file-storage-release-task",
+  "component": "../pages/file-manager/release-task/list.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/file-manager/static-file-storage",
+  "name": "static-file-storage",
+  "component": "../pages/file-manager/staticFileStorage/list.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/certificate/list",
+  "name": "/certificate-list",
+  "component": "../pages/certificate/list.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/system/overview",
+  "name": "system-overview",
+  "component": "../pages/system/overview.vue",
+  "needsData": false,
+  "needsParam": false
+ },
+ {
+  "path": "/system/assets/machine-list",
+  "name": "system-machine-list",
+  "component": "../pages/system/assets/machine/machine-list.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/system/assets/whitelist",
+  "name": "system-whitelist-manage",
+  "component": "../pages/system/assets/whitelist/whitelist-manage.vue",
+  "needsData": false,
+  "needsParam": false
+ },
+ {
+  "path": "/system/assets/ssh-list",
+  "name": "system-machine-ssh-list",
+  "component": "../pages/system/assets/ssh/ssh-list.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/system/assets/ftp-list",
+  "name": "system-machine-ftp-list",
+  "component": "../pages/system/assets/ftp/ftp-list.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/system/assets/docker-list",
+  "name": "system-machine-docker-list",
+  "component": "../pages/system/assets/docker/list.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/system/assets/repository-list",
+  "name": "system-global-repository",
+  "component": "../pages/repository/global-repository.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/system/assets/script-library",
+  "name": "system-script-library",
+  "component": "../pages/system/assets/script-library/script-library.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/user/permission-group",
+  "name": "permission-group",
+  "component": "../pages/user/permission-group.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/user/list",
+  "name": "user-list",
+  "component": "../pages/user/index.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/operation/log",
+  "name": "operation-log",
+  "component": "../pages/user/operation-log.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/user/login-log",
+  "name": "user-login-log",
+  "component": "../pages/user/user-login-log.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/system/workspace",
+  "name": "system-workspace",
+  "component": "../pages/system/workspace.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/system/global-env",
+  "name": "global-env",
+  "component": "../pages/system/global-env.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/system/mail",
+  "name": "system-mail",
+  "component": "../pages/system/mail.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/system/oauth-config",
+  "name": "oauth-config",
+  "component": "../pages/system/oauth-config.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/system/cache",
+  "name": "system-cache",
+  "component": "../pages/system/cache.vue",
+  "needsData": true,
+  "needsParam": false
+ },
+ {
+  "path": "/system/log",
+  "name": "system-log",
+  "component": "../pages/system/log.vue",
+  "needsData": false,
+  "needsParam": false
+ },
+ {
+  "path": "/system/upgrade",
+  "name": "system-upgrade",
+  "component": "../pages/system/upgrade.vue",
+  "needsData": false,
+  "needsParam": false
+ },
+ {
+  "path": "/system/config",
+  "name": "system-config",
+  "component": "../pages/system/config.vue",
+  "needsData": false,
+  "needsParam": false
+ },
+ {
+  "path": "/system/ext-config",
+  "name": "ext-config",
+  "component": "../pages/system/ext-config.vue",
+  "needsData": false,
+  "needsParam": false
+ },
+ {
+  "path": "/system/backup",
+  "name": "system-backup",
+  "component": "../pages/system/backup.vue",
+  "needsData": false,
+  "needsParam": false
+ },
+ {
+  "path": "/about",
+  "name": "about",
+  "component": "../pages/layout/about.vue",
+  "needsData": false,
+  "needsParam": false
+ },
+ {
+  "path": "/login",
+  "name": "login",
+  "component": "../pages/login/index.vue",
+  "needsData": false,
+  "needsParam": false
+ },
+ {
+  "path": "/",
+  "name": "home",
+  "component": "../pages/layout/loading.vue",
+  "needsData": false,
+  "needsParam": false
+ },
+ {
+  "path": "/management",
+  "name": "management",
+  "component": "../pages/layout/index.vue",
+  "needsData": false,
+  "needsParam": false
+ },
+ {
+  "path": "/install",
+  "name": "install",
+  "component": "../pages/login/install.vue",
+  "needsData": false,
+  "needsParam": false
+ },
+ {
+  "path": "/full-terminal",
+  "name": "full-terminal",
+  "component": "../pages/ssh/full-terminal.vue",
+  "needsData": false,
+  "needsParam": true
+ },
+ {
+  "path": "/ssh-tabs",
+  "name": "ssh-tabs",
+  "component": "../pages/ssh/ssh-tabs.vue",
+  "needsData": false,
+  "needsParam": true
+ },
+ {
+  "path": "/404",
+  "name": "404",
+  "component": "../pages/404/index.vue",
+  "needsData": false,
+  "needsParam": false
+ },
+ {
+  "path": "/prohibit-access",
+  "name": "ipAccess",
+  "component": "../pages/layout/ipAccess.vue",
+  "needsData": false,
+  "needsParam": false
+ },
+ {
+  "path": "/system/management",
+  "name": "sys-management",
+  "component": "../pages/layout/management.vue",
+  "needsData": false,
+  "needsParam": false
+ }
+]

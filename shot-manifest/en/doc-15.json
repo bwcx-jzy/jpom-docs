@@ -1,0 +1,1434 @@
+{
+ "chapter": "文档/035.资产管理",
+ "doc": "文档/035.资产管理",
+ "images": [
+  {
+   "image": "/images-en/assets/script-library/list.png",
+   "zhImage": "/images/assets/script-library/list.png",
+   "kind": "ui",
+   "route": "/system/assets/script-library",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /system/assets/script-library，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/60.脚本库.md"
+  },
+  {
+   "image": "/images-en/assets/script-library/edit.png",
+   "zhImage": "/images/assets/script-library/edit.png",
+   "kind": "ui",
+   "route": "/system/assets/script-library",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /system/assets/script-library，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/60.脚本库.md"
+  },
+  {
+   "image": "/images-en/assets/machine/free-script.png",
+   "zhImage": "/images/assets/machine/free-script.png",
+   "kind": "ui",
+   "route": "/system/assets/machine-list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /system/assets/machine-list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/18.机器自由脚本.md"
+  },
+  {
+   "image": "/images-en/assets/ssh/image-2.png",
+   "zhImage": "/images/assets/ssh/image-2.png",
+   "kind": "ui",
+   "route": "/ssh",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ssh，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/20.SSH资产.md"
+  },
+  {
+   "image": "/images-en/assets/ssh/image.png",
+   "zhImage": "/images/assets/ssh/image.png",
+   "kind": "ui",
+   "route": "/ssh",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ssh，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/20.SSH资产.md"
+  },
+  {
+   "image": "/images-en/assets/ssh/image-1.png",
+   "zhImage": "/images/assets/ssh/image-1.png",
+   "kind": "ui",
+   "route": "/ssh",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ssh，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/20.SSH资产.md"
+  },
+  {
+   "image": "/images-en/assets/ssh/edit.png",
+   "zhImage": "/images/assets/ssh/edit.png",
+   "kind": "ui",
+   "route": "/ssh",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ssh，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/20.SSH资产.md"
+  },
+  {
+   "image": "/images-en/error/b06b6e7c6679216b867554635b81355.jpg",
+   "zhImage": "/images/error/b06b6e7c6679216b867554635b81355.jpg",
+   "kind": "ui",
+   "route": "/system/log",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /system/log，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/20.SSH资产.md"
+  },
+  {
+   "image": "/images-en/assets/ssh/image-3.png",
+   "zhImage": "/images/assets/ssh/image-3.png",
+   "kind": "ui",
+   "route": "/ssh",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ssh，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/20.SSH资产.md"
+  },
+  {
+   "image": "/images-en/assets/ssh/image-4.png",
+   "zhImage": "/images/assets/ssh/image-4.png",
+   "kind": "ui",
+   "route": "/ssh",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ssh，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/20.SSH资产.md"
+  },
+  {
+   "image": "/images-en/assets/ssh/image-5.png",
+   "zhImage": "/images/assets/ssh/image-5.png",
+   "kind": "ui",
+   "route": "/ssh",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ssh，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/20.SSH资产.md"
+  },
+  {
+   "image": "/images-en/assets/ssh/image-6.png",
+   "zhImage": "/images/assets/ssh/image-6.png",
+   "kind": "ui",
+   "route": "/ssh",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ssh，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/20.SSH资产.md"
+  },
+  {
+   "image": "/images-en/assets/ssh/image-7.png",
+   "zhImage": "/images/assets/ssh/image-7.png",
+   "kind": "ui",
+   "route": "/ssh",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ssh，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/20.SSH资产.md"
+  },
+  {
+   "image": "/images-en/assets/ssh/image-8.png",
+   "zhImage": "/images/assets/ssh/image-8.png",
+   "kind": "ui",
+   "route": "/ssh",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ssh，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/20.SSH资产.md"
+  },
+  {
+   "image": "/images-en/assets/ssh/image-9.png",
+   "zhImage": "/images/assets/ssh/image-9.png",
+   "kind": "ui",
+   "route": "/ssh",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ssh，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/20.SSH资产.md"
+  },
+  {
+   "image": "/images-en/assets/ssh/image-10.png",
+   "zhImage": "/images/assets/ssh/image-10.png",
+   "kind": "ui",
+   "route": "/ssh",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ssh，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/20.SSH资产.md"
+  },
+  {
+   "image": "/images-en/assets/ssh/image-11.png",
+   "zhImage": "/images/assets/ssh/image-11.png",
+   "kind": "ui",
+   "route": "/ssh",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ssh，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/20.SSH资产.md"
+  },
+  {
+   "image": "/images-en/assets/whitelist/06-channels.png",
+   "zhImage": "/images/assets/whitelist/06-channels.png",
+   "kind": "ui",
+   "route": "/system/assets/whitelist",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /system/assets/whitelist，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/20.SSH资产.md"
+  },
+  {
+   "image": "/images-en/assets/ssh/image-14.png",
+   "zhImage": "/images/assets/ssh/image-14.png",
+   "kind": "ui",
+   "route": "/ssh",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ssh，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/20.SSH资产.md"
+  },
+  {
+   "image": "/images-en/assets/ssh/image-15.png",
+   "zhImage": "/images/assets/ssh/image-15.png",
+   "kind": "ui",
+   "route": "/ssh",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ssh，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/20.SSH资产.md"
+  },
+  {
+   "image": "/images-en/assets/ssh/image-16.png",
+   "zhImage": "/images/assets/ssh/image-16.png",
+   "kind": "ui",
+   "route": "/ssh",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ssh，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/20.SSH资产.md"
+  },
+  {
+   "image": "/images-en/assets/ssh/image-17.png",
+   "zhImage": "/images/assets/ssh/image-17.png",
+   "kind": "ui",
+   "route": "/ssh",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ssh，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/20.SSH资产.md"
+  },
+  {
+   "image": "/images-en/assets/ssh/image-18.png",
+   "zhImage": "/images/assets/ssh/image-18.png",
+   "kind": "ui",
+   "route": "/ssh",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ssh，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/20.SSH资产.md"
+  },
+  {
+   "image": "/images-en/assets/ssh/image2.png",
+   "zhImage": "/images/assets/ssh/image2.png",
+   "kind": "ui",
+   "route": "/ssh",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ssh，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/20.SSH资产.md"
+  },
+  {
+   "image": "/images-en/assets/ssh/image2-1.png",
+   "zhImage": "/images/assets/ssh/image2-1.png",
+   "kind": "ui",
+   "route": "/ssh",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ssh，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/20.SSH资产.md"
+  },
+  {
+   "image": "/images-en/assets/ssh/image2-2.png",
+   "zhImage": "/images/assets/ssh/image2-2.png",
+   "kind": "ui",
+   "route": "/ssh",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ssh，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/20.SSH资产.md"
+  },
+  {
+   "image": "/images-en/assets/ssh/image2-3.png",
+   "zhImage": "/images/assets/ssh/image2-3.png",
+   "kind": "ui",
+   "route": "/ssh",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ssh，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/20.SSH资产.md"
+  },
+  {
+   "image": "/images-en/assets/ssh/image2-4.png",
+   "zhImage": "/images/assets/ssh/image2-4.png",
+   "kind": "ui",
+   "route": "/ssh",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ssh，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/20.SSH资产.md"
+  },
+  {
+   "image": "/images-en/assets/ssh/image3.png",
+   "zhImage": "/images/assets/ssh/image3.png",
+   "kind": "ui",
+   "route": "/ssh",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ssh，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/20.SSH资产.md"
+  },
+  {
+   "image": "/images-en/assets/ssh/image-19.png",
+   "zhImage": "/images/assets/ssh/image-19.png",
+   "kind": "ui",
+   "route": "/ssh",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ssh，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/20.SSH资产.md"
+  },
+  {
+   "image": "/images-en/assets/ssh/monitor-status.png",
+   "zhImage": "/images/assets/ssh/monitor-status.png",
+   "kind": "ui",
+   "route": "/ssh",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ssh，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/24.SSH监控与操作日志.md"
+  },
+  {
+   "image": "/images-en/assets/ssh/operation-log.png",
+   "zhImage": "/images/assets/ssh/operation-log.png",
+   "kind": "ui",
+   "route": "/ssh",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ssh，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/24.SSH监控与操作日志.md"
+  },
+  {
+   "image": "/images-en/assets/machine/list.png",
+   "zhImage": "/images/assets/machine/list.png",
+   "kind": "ui",
+   "route": "/system/assets/machine-list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /system/assets/machine-list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/10.机器资产.md"
+  },
+  {
+   "image": "/images-en/assets/machine/edit.png",
+   "zhImage": "/images/assets/machine/edit.png",
+   "kind": "ui",
+   "route": "/system/assets/machine-list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /system/assets/machine-list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/10.机器资产.md"
+  },
+  {
+   "image": "/images-en/assets/machine/batch-menu.png",
+   "zhImage": "/images/assets/machine/batch-menu.png",
+   "kind": "ui",
+   "route": "/system/assets/machine-list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /system/assets/machine-list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/10.机器资产.md"
+  },
+  {
+   "image": "/images-en/assets/use/image.png",
+   "zhImage": "/images/assets/use/image.png",
+   "kind": "ui",
+   "route": "/node/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/10.机器资产.md"
+  },
+  {
+   "image": "/images-en/assets/use/image-2.png",
+   "zhImage": "/images/assets/use/image-2.png",
+   "kind": "ui",
+   "route": "/node/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/10.机器资产.md"
+  },
+  {
+   "image": "/images-en/assets/use/image-1.png",
+   "zhImage": "/images/assets/use/image-1.png",
+   "kind": "ui",
+   "route": "/node/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/10.机器资产.md"
+  },
+  {
+   "image": "/images-en/assets/use/image-3.png",
+   "zhImage": "/images/assets/use/image-3.png",
+   "kind": "ui",
+   "route": "/node/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/10.机器资产.md"
+  },
+  {
+   "image": "/images-en/assets/use/image-4.png",
+   "zhImage": "/images/assets/use/image-4.png",
+   "kind": "ui",
+   "route": "/node/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/10.机器资产.md"
+  },
+  {
+   "image": "/images-en/assets/use/image-5.png",
+   "zhImage": "/images/assets/use/image-5.png",
+   "kind": "ui",
+   "route": "/node/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/10.机器资产.md"
+  },
+  {
+   "image": "/images-en/assets/use/image-6.png",
+   "zhImage": "/images/assets/use/image-6.png",
+   "kind": "ui",
+   "route": "/node/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/10.机器资产.md"
+  },
+  {
+   "image": "/images-en/assets/use/image-7.png",
+   "zhImage": "/images/assets/use/image-7.png",
+   "kind": "ui",
+   "route": "/node/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/10.机器资产.md"
+  },
+  {
+   "image": "/images-en/assets/use/image-8.png",
+   "zhImage": "/images/assets/use/image-8.png",
+   "kind": "ui",
+   "route": "/node/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/10.机器资产.md"
+  },
+  {
+   "image": "/images-en/assets/use/image-9.png",
+   "zhImage": "/images/assets/use/image-9.png",
+   "kind": "ui",
+   "route": "/node/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/10.机器资产.md"
+  },
+  {
+   "image": "/images-en/assets/use/image-10.png",
+   "zhImage": "/images/assets/use/image-10.png",
+   "kind": "ui",
+   "route": "/node/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/10.机器资产.md"
+  },
+  {
+   "image": "/images-en/assets/use/image-11.png",
+   "zhImage": "/images/assets/use/image-11.png",
+   "kind": "ui",
+   "route": "/node/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/10.机器资产.md"
+  },
+  {
+   "image": "/images-en/assets/use/image-12.png",
+   "zhImage": "/images/assets/use/image-12.png",
+   "kind": "ui",
+   "route": "/node/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/10.机器资产.md"
+  },
+  {
+   "image": "/images-en/assets/use/image-13.png",
+   "zhImage": "/images/assets/use/image-13.png",
+   "kind": "ui",
+   "route": "/node/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/10.机器资产.md"
+  },
+  {
+   "image": "/images-en/assets/whitelist/07-machine-readonly.png",
+   "zhImage": "/images/assets/whitelist/07-machine-readonly.png",
+   "kind": "ui",
+   "route": "/system/assets/whitelist",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /system/assets/whitelist，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/10.机器资产.md"
+  },
+  {
+   "image": "/images-en/assets/use/image-15.png",
+   "zhImage": "/images/assets/use/image-15.png",
+   "kind": "ui",
+   "route": "/node/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/10.机器资产.md"
+  },
+  {
+   "image": "/images-en/assets/use/image-16.png",
+   "zhImage": "/images/assets/use/image-16.png",
+   "kind": "ui",
+   "route": "/node/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/10.机器资产.md"
+  },
+  {
+   "image": "/images-en/assets/use/image-17.png",
+   "zhImage": "/images/assets/use/image-17.png",
+   "kind": "ui",
+   "route": "/node/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/10.机器资产.md"
+  },
+  {
+   "image": "/images-en/assets/machine/menu.png",
+   "zhImage": "/images/assets/machine/menu.png",
+   "kind": "ui",
+   "route": "/system/assets/machine-list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /system/assets/machine-list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/00.资产说明.md"
+  },
+  {
+   "image": "/images-en/assets/ssh/list.png",
+   "zhImage": "/images/assets/ssh/list.png",
+   "kind": "ui",
+   "route": "/ssh",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ssh，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/22.SSH导入导出与批量分配.md"
+  },
+  {
+   "image": "/images-en/assets/ssh/import.png",
+   "zhImage": "/images/assets/ssh/import.png",
+   "kind": "ui",
+   "route": "/ssh",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ssh，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/22.SSH导入导出与批量分配.md"
+  },
+  {
+   "image": "/images-en/assets/ssh/batch-assign.png",
+   "zhImage": "/images/assets/ssh/batch-assign.png",
+   "kind": "ui",
+   "route": "/ssh",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ssh，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/22.SSH导入导出与批量分配.md"
+  },
+  {
+   "image": "/images-en/assets/machine/cache.png",
+   "zhImage": "/images/assets/machine/cache.png",
+   "kind": "ui",
+   "route": "/system/assets/machine-list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /system/assets/machine-list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/14.机器缓存监控与孤独数据.md"
+  },
+  {
+   "image": "/images-en/assets/machine/orphan.png",
+   "zhImage": "/images/assets/machine/orphan.png",
+   "kind": "ui",
+   "route": "/system/assets/machine-list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /system/assets/machine-list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/14.机器缓存监控与孤独数据.md"
+  },
+  {
+   "image": "/images-en/assets/repository/share.png",
+   "zhImage": "/images/assets/repository/share.png",
+   "kind": "ui",
+   "route": "/repository/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /repository/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/50.共享仓库.md"
+  },
+  {
+   "image": "/images-en/assets/repository/list.png",
+   "zhImage": "/images/assets/repository/list.png",
+   "kind": "ui",
+   "route": "/repository/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /repository/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/50.共享仓库.md"
+  },
+  {
+   "image": "/images-en/assets/repository/relation.png",
+   "zhImage": "/images/assets/repository/relation.png",
+   "kind": "ui",
+   "route": "/repository/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /repository/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/50.共享仓库.md"
+  },
+  {
+   "image": "/images-en/assets/machine/config.png",
+   "zhImage": "/images/assets/machine/config.png",
+   "kind": "ui",
+   "route": "/system/assets/machine-list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /system/assets/machine-list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/16.机器系统配置与系统日志.md"
+  },
+  {
+   "image": "/images-en/assets/machine/log.png",
+   "zhImage": "/images/assets/machine/log.png",
+   "kind": "ui",
+   "route": "/system/assets/machine-list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /system/assets/machine-list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/16.机器系统配置与系统日志.md"
+  },
+  {
+   "image": "/images-en/assets/machine/detail-basic.png",
+   "zhImage": "/images/assets/machine/detail-basic.png",
+   "kind": "ui",
+   "route": "/system/assets/machine-list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /system/assets/machine-list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/12.机器详情与监控.md"
+  },
+  {
+   "image": "/images-en/assets/machine/detail-trend.png",
+   "zhImage": "/images/assets/machine/detail-trend.png",
+   "kind": "ui",
+   "route": "/system/assets/machine-list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /system/assets/machine-list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/12.机器详情与监控.md"
+  },
+  {
+   "image": "/images-en/assets/machine/detail-process.png",
+   "zhImage": "/images/assets/machine/detail-process.png",
+   "kind": "ui",
+   "route": "/system/assets/machine-list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /system/assets/machine-list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/12.机器详情与监控.md"
+  },
+  {
+   "image": "/images-en/assets/machine/detail-disk.png",
+   "zhImage": "/images/assets/machine/detail-disk.png",
+   "kind": "ui",
+   "route": "/system/assets/machine-list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /system/assets/machine-list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/12.机器详情与监控.md"
+  }
+ ]
+}

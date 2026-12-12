@@ -1,0 +1,636 @@
+{
+ "chapter": "文档/020.用户&权限",
+ "doc": "文档/020.用户&权限",
+ "images": [
+  {
+   "image": "/images-en/user/5f9a8a4f664545e99ff708b3e1110e2c.png",
+   "zhImage": "/images/user/5f9a8a4f664545e99ff708b3e1110e2c.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/10.管理用户.md"
+  },
+  {
+   "image": "/images-en/user/3298035914b1488d863a0d5a7360dfa4.png",
+   "zhImage": "/images/user/3298035914b1488d863a0d5a7360dfa4.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/10.管理用户.md"
+  },
+  {
+   "image": "/images-en/user/5a1c876b887c402f90c14aa7d15ae04f.png",
+   "zhImage": "/images/user/5a1c876b887c402f90c14aa7d15ae04f.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/10.管理用户.md"
+  },
+  {
+   "image": "/images-en/user/permission-group.png",
+   "zhImage": "/images/user/permission-group.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/30.权限组与操作权限.md"
+  },
+  {
+   "image": "/images-en/user/permission-group-edit.png",
+   "zhImage": "/images/user/permission-group-edit.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/30.权限组与操作权限.md"
+  },
+  {
+   "image": "/images-en/user/permission-group-tree.png",
+   "zhImage": "/images/user/permission-group-tree.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/30.权限组与操作权限.md"
+  },
+  {
+   "image": "/images-en/user/fa8b789b336b4dfaaaea453a786a0c0f.png",
+   "zhImage": "/images/user/fa8b789b336b4dfaaaea453a786a0c0f.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/00.权限说明.md"
+  },
+  {
+   "image": "/images-en/user/system-notice.png",
+   "zhImage": "/images/user/system-notice.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/70.用户通知.md"
+  },
+  {
+   "image": "/images-en/user/system-notice-banner.png",
+   "zhImage": "/images/user/system-notice-banner.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/70.用户通知.md"
+  },
+  {
+   "image": "/images-en/user/user-list.png",
+   "zhImage": "/images/user/user-list.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/20.用户列表与账号管理.md"
+  },
+  {
+   "image": "/images-en/user/user-edit.png",
+   "zhImage": "/images/user/user-edit.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/20.用户列表与账号管理.md"
+  },
+  {
+   "image": "/images-en/user/user-list-more.png",
+   "zhImage": "/images/user/user-list-more.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/20.用户列表与账号管理.md"
+  },
+  {
+   "image": "/images-en/user/operation-log.png",
+   "zhImage": "/images/user/operation-log.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/40.操作日志与登录日志.md"
+  },
+  {
+   "image": "/images-en/user/login-log.png",
+   "zhImage": "/images/user/login-log.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/40.操作日志与登录日志.md"
+  },
+  {
+   "image": "/images-en/user/system-notice.png",
+   "zhImage": "/images/user/system-notice.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/50.个人中心与系统公告.md"
+  },
+  {
+   "image": "/images-en/user/b5e209f490534c949e550ce9508070d0.png",
+   "zhImage": "/images/user/b5e209f490534c949e550ce9508070d0.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/05.登录说明.md"
+  },
+  {
+   "image": "/images-en/user/c12c4b93c41f4b84ad068d4e8529c3b3.png",
+   "zhImage": "/images/user/c12c4b93c41f4b84ad068d4e8529c3b3.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/05.登录说明.md"
+  },
+  {
+   "image": "/images-en/user/b572790ea8564214a79280b37eae6aca.png",
+   "zhImage": "/images/user/b572790ea8564214a79280b37eae6aca.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/05.登录说明.md"
+  },
+  {
+   "image": "/images-en/user/83dc151a388e4848b5d763571dcb044e.png",
+   "zhImage": "/images/user/83dc151a388e4848b5d763571dcb044e.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/05.登录说明.md"
+  },
+  {
+   "image": "/images-en/user/0dcbcf30e4e24bea81810882e1271710.png",
+   "zhImage": "/images/user/0dcbcf30e4e24bea81810882e1271710.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/05.登录说明.md"
+  },
+  {
+   "image": "/images-en/user/99b6a9646a634b0aba02eeb050400d53.png",
+   "zhImage": "/images/user/99b6a9646a634b0aba02eeb050400d53.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/99.MFA两步验证.md"
+  },
+  {
+   "image": "/images-en/user/3f550608dab3409f9d20f3d8884b3c60.png",
+   "zhImage": "/images/user/3f550608dab3409f9d20f3d8884b3c60.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/99.MFA两步验证.md"
+  },
+  {
+   "image": "/images-en/user/f6227e31c05c4d10acddf0c0c6b72ded.png",
+   "zhImage": "/images/user/f6227e31c05c4d10acddf0c0c6b72ded.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/99.MFA两步验证.md"
+  },
+  {
+   "image": "/images-en/user/4e1cc51bbd8247b992905fa0240eea39.png",
+   "zhImage": "/images/user/4e1cc51bbd8247b992905fa0240eea39.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/99.MFA两步验证.md"
+  },
+  {
+   "image": "/images-en/user/1509a55858254496b46ee4a89b5cbd92.png",
+   "zhImage": "/images/user/1509a55858254496b46ee4a89b5cbd92.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/99.MFA两步验证.md"
+  },
+  {
+   "image": "/images-en/user/aabac9f9b29c40dead7584496a5cdbc6.png",
+   "zhImage": "/images/user/aabac9f9b29c40dead7584496a5cdbc6.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/98.用户日志.md"
+  },
+  {
+   "image": "/images-en/user/0a1072ef8a7d4b49bbd6405eb5f1de73.png",
+   "zhImage": "/images/user/0a1072ef8a7d4b49bbd6405eb5f1de73.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/98.用户日志.md"
+  },
+  {
+   "image": "/images-en/user/9347c0b2945a4edf927178228cdb3e4d.png",
+   "zhImage": "/images/user/9347c0b2945a4edf927178228cdb3e4d.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/98.用户日志.md"
+  },
+  {
+   "image": "/images-en/user/4c381eef954047f691fbc194263a8bed.png",
+   "zhImage": "/images/user/4c381eef954047f691fbc194263a8bed.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/98.用户日志.md"
+  },
+  {
+   "image": "/images-en/user/oauth-config.png",
+   "zhImage": "/images/user/oauth-config.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/60.Oauth2认证配置与渠道对照.md"
+  }
+ ]
+}

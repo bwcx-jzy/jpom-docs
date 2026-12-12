@@ -1,0 +1,27 @@
+{
+ "chapter": "文档/01.安装使用",
+ "doc": "文档/01.安装使用",
+ "images": [
+  {
+   "image": "/images-en/error/9fcb029728d52fec72789612659aeac750fd802e.png",
+   "zhImage": "/images/error/9fcb029728d52fec72789612659aeac750fd802e.png",
+   "kind": "ui",
+   "route": "/system/log",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /system/log，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/01.安装使用/20.安装服务.md"
+  }
+ ]
+}

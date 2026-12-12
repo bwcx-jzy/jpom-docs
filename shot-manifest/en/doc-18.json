@@ -1,0 +1,294 @@
+{
+ "chapter": "文档/040.节点&项目",
+ "doc": "文档/040.节点&项目",
+ "images": [
+  {
+   "image": "/images-en/node-project/08-project-file.png",
+   "zhImage": "/images/node-project/08-project-file.png",
+   "kind": "ui",
+   "route": "/node/search",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "clickNth:button:has-text(\"File\")#0",
+    "wait:2500"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/040.节点&项目/035.项目文件管理.md"
+  },
+  {
+   "image": "/images-en/node-project/07-project-console.png",
+   "zhImage": "/images/node-project/07-project-console.png",
+   "kind": "ui",
+   "route": "/node/search",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "clickNth:button:has-text(\"console\")#0",
+    "wait:2500"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/040.节点&项目/025.项目控制台与日志.md"
+  },
+  {
+   "image": "/images-en/node-project/09-project-log.png",
+   "zhImage": "/images/node-project/09-project-log.png",
+   "kind": "ui",
+   "route": "/node/search",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "clickNth:button:has-text(\"console\")#0",
+    "wait:3000"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/040.节点&项目/025.项目控制台与日志.md"
+  },
+  {
+   "image": "/images-en/node-project/11-dispatch-list.png",
+   "zhImage": "/images/node-project/11-dispatch-list.png",
+   "kind": "ui",
+   "route": "/dispatch/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/040.节点&项目/040.节点分发.md"
+  },
+  {
+   "image": "/images-en/node-project/16-dispatch-log.png",
+   "zhImage": "/images/node-project/16-dispatch-log.png",
+   "kind": "ui",
+   "route": "/dispatch/log",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/040.节点&项目/040.节点分发.md"
+  },
+  {
+   "image": "/images-en/node-project/12-dispatch-start.png",
+   "zhImage": "/images/node-project/12-dispatch-start.png",
+   "kind": "ui",
+   "route": "/dispatch/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "clickText:new",
+    "wait:1500"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/040.节点&项目/045.分发文件发布.md"
+  },
+  {
+   "image": "/images-en/node-project/04-project-list.png",
+   "zhImage": "/images/node-project/04-project-list.png",
+   "kind": "ui",
+   "route": "/node/search",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/040.节点&项目/020.节点项目.md"
+  },
+  {
+   "image": "/images-en/node-project/04b-more-menu.png",
+   "zhImage": "/images/node-project/04b-more-menu.png",
+   "kind": "ui",
+   "route": "/node/search",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "clickText:more"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/040.节点&项目/020.节点项目.md"
+  },
+  {
+   "image": "/images-en/node-project/05-project-add.png",
+   "zhImage": "/images/node-project/05-project-add.png",
+   "kind": "ui",
+   "route": "/node/search",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/040.节点&项目/020.节点项目.md",
+   "blocked": "项目列表页的 + new 打开的是「分发新增」弹窗；项目新增入口待确认（疑在节点 manage 内）"
+  },
+  {
+   "image": "/images-en/node-project/06-project-add-dsl.png",
+   "zhImage": "/images/node-project/06-project-add-dsl.png",
+   "kind": "ui",
+   "route": "/node/search",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/040.节点&项目/020.节点项目.md",
+   "blocked": "项目列表页的 + new 打开的是「分发新增」弹窗；项目新增入口待确认（疑在节点 manage 内）"
+  },
+  {
+   "image": "/images-en/node-project/01-node-list.png",
+   "zhImage": "/images/node-project/01-node-list.png",
+   "kind": "ui",
+   "route": "/node/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/040.节点&项目/010.逻辑节点.md"
+  },
+  {
+   "image": "/images-en/node-project/02-fast-install.png",
+   "zhImage": "/images/node-project/02-fast-install.png",
+   "kind": "ui",
+   "route": "/node/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "clickText:Quick installation",
+    "wait:1500"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/040.节点&项目/010.逻辑节点.md"
+  },
+  {
+   "image": "/images-en/node-project/03-node-manage.png",
+   "zhImage": "/images/node-project/03-node-manage.png",
+   "kind": "ui",
+   "route": "/node/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "clickText:manage",
+    "wait:1500"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/040.节点&项目/010.逻辑节点.md"
+  },
+  {
+   "image": "/images-en/node-project/10-node-script-list.png",
+   "zhImage": "/images/node-project/10-node-script-list.png",
+   "kind": "ui",
+   "route": "/node/script-all",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/040.节点&项目/030.节点脚本.md"
+  }
+ ]
+}

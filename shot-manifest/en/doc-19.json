@@ -1,0 +1,211 @@
+{
+ "chapter": "文档/045.配置管理",
+ "doc": "文档/045.配置管理",
+ "images": [
+  {
+   "image": "/images-en/config/system.png",
+   "zhImage": "/images/config/system.png",
+   "kind": "ui",
+   "route": "/system/config",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/045.配置管理/01.服务端系统配置.md"
+  },
+  {
+   "image": "/images-en/config/ext-config.png",
+   "zhImage": "/images/config/ext-config.png",
+   "kind": "ui",
+   "route": "/system/ext-config",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/045.配置管理/02.系统配置目录.md"
+  },
+  {
+   "image": "/images-en/assets/whitelist/01-menu.png",
+   "zhImage": "/images/assets/whitelist/01-menu.png",
+   "kind": "ui",
+   "route": "/system/assets/whitelist",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "clickText:Configuration Management"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/045.配置管理/10.授权管理.md"
+  },
+  {
+   "image": "/images-en/assets/whitelist/02-machine-view.png",
+   "zhImage": "/images/assets/whitelist/02-machine-view.png",
+   "kind": "ui",
+   "route": "/system/assets/whitelist",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "click:.ant-tabs-nav .ant-tabs-tab-btn:has-text(\"Machines\")"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/045.配置管理/10.授权管理.md"
+  },
+  {
+   "image": "/images-en/assets/whitelist/03-diff.png",
+   "zhImage": "/images/assets/whitelist/03-diff.png",
+   "kind": "ui",
+   "route": "/system/assets/whitelist",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "click:.ant-tabs-nav .ant-tabs-tab-btn:has-text(\"Machines\")",
+    "wait:800",
+    "clickText:Diff"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/045.配置管理/10.授权管理.md"
+  },
+  {
+   "image": "/images-en/assets/whitelist/05-add-entry.png",
+   "zhImage": "/images/assets/whitelist/05-add-entry.png",
+   "kind": "ui",
+   "route": "/system/assets/whitelist",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/045.配置管理/10.授权管理.md",
+   "blocked": "Grants 页签的新增按钮文案未确认（点 new 超时），待探测后补 steps"
+  },
+  {
+   "image": "/images-en/assets/whitelist/04-entries.png",
+   "zhImage": "/images/assets/whitelist/04-entries.png",
+   "kind": "ui",
+   "route": "/system/assets/whitelist",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "click:.ant-tabs-nav .ant-tabs-tab-btn:has-text(\"Grants\")",
+    "wait:1200"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/045.配置管理/10.授权管理.md"
+  },
+  {
+   "image": "/images-en/assets/whitelist/06-channels.png",
+   "zhImage": "/images/assets/whitelist/06-channels.png",
+   "kind": "ui",
+   "route": "/system/assets/whitelist",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "click:.ant-tabs-nav .ant-tabs-tab-btn:has-text(\"SSH/FTP channels\")",
+    "wait:1200"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/045.配置管理/10.授权管理.md"
+  },
+  {
+   "image": "/images-en/config/mail.png",
+   "zhImage": "/images/config/mail.png",
+   "kind": "ui",
+   "route": "/system/mail",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/045.配置管理/03.邮箱配置.md"
+  },
+  {
+   "image": "/images-en/config/oauth.png",
+   "zhImage": "/images/config/oauth.png",
+   "kind": "ui",
+   "route": "/system/oauth-config",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/045.配置管理/04.认证配置.md"
+  }
+ ]
+}

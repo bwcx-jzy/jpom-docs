@@ -1,0 +1,394 @@
+{
+ "chapter": "文档/060.在线构建",
+ "doc": "文档/060.在线构建",
+ "images": [
+  {
+   "image": "/images-en/build-docs/02-wizard-mode.png",
+   "zhImage": "/images/build-docs/02-wizard-mode.png",
+   "kind": "ui",
+   "route": "/build/list-info",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "clickText:new",
+    "waitText:build method"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/060.在线构建/030.构建方式与基础信息.md"
+  },
+  {
+   "image": "/images-en/build-docs/03-wizard-container.png",
+   "zhImage": "/images/build-docs/03-wizard-container.png",
+   "kind": "ui",
+   "route": "/build/list-info",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "clickText:new",
+    "waitText:build method",
+    "clickText:Container Construction"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/060.在线构建/030.构建方式与基础信息.md"
+  },
+  {
+   "image": "/images-en/build-docs/17-machine-build-node.png",
+   "zhImage": "/images/build-docs/17-machine-build-node.png",
+   "kind": "ui",
+   "route": "/system/assets/machine-list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "waitText:demo-node-01",
+    "clickText:edit"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/060.在线构建/030.构建方式与基础信息.md"
+  },
+  {
+   "image": "/images-en/build-docs/04-wizard-basic.png",
+   "zhImage": "/images/build-docs/04-wizard-basic.png",
+   "kind": "ui",
+   "route": "/build/list-info",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "clickText:new",
+    "waitText:build method",
+    "stepTo:basic information"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/060.在线构建/030.构建方式与基础信息.md"
+  },
+  {
+   "image": "/images-en/build-docs/11-history-list.png",
+   "zhImage": "/images/build-docs/11-history-list.png",
+   "kind": "ui",
+   "route": "/build/history",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/060.在线构建/070.构建历史与产物.md"
+  },
+  {
+   "image": "/images-en/build-docs/12-build-log.png",
+   "zhImage": "/images/build-docs/12-build-log.png",
+   "kind": "ui",
+   "route": "/build/history",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 4500,
+   "sourceDoc": "docs/文档/060.在线构建/070.构建历史与产物.md",
+   "blocked": "点 log 后 hover tooltip 遮挡、未进入日志面板；需先 blur 或用 dispatchEvent 触发 click"
+  },
+  {
+   "image": "/images-en/build-docs/13-history-more.png",
+   "zhImage": "/images/build-docs/13-history-more.png",
+   "kind": "ui",
+   "route": "/build/history",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "clickText:more"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/060.在线构建/070.构建历史与产物.md"
+  },
+  {
+   "image": "/images-en/build-docs/14-quick-rollback.png",
+   "zhImage": "/images/build-docs/14-quick-rollback.png",
+   "kind": "ui",
+   "route": "/build/list-info",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/060.在线构建/070.构建历史与产物.md",
+   "blocked": "需要带版本快照的构建记录"
+  },
+  {
+   "image": "/images-en/build-docs/16-build-details.png",
+   "zhImage": "/images/build-docs/16-build-details.png",
+   "kind": "ui",
+   "route": "/build/history",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "clickText:product"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/060.在线构建/070.构建历史与产物.md"
+  },
+  {
+   "image": "/images-en/build-docs/01-build-list.png",
+   "zhImage": "/images/build-docs/01-build-list.png",
+   "kind": "ui",
+   "route": "/build/list-info",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/060.在线构建/010.在线构建总览.md"
+  },
+  {
+   "image": "/images-en/build-docs/01-build-list.png",
+   "zhImage": "/images/build-docs/01-build-list.png",
+   "kind": "ui",
+   "route": "/build/list-info",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/060.在线构建/020.构建列表与批量操作.md"
+  },
+  {
+   "image": "/images-en/build-docs/15-batch-disabled.png",
+   "zhImage": "/images/build-docs/15-batch-disabled.png",
+   "kind": "ui",
+   "route": "/build/history",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "click:.ant-table-tbody .ant-checkbox-input"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/060.在线构建/020.构建列表与批量操作.md"
+  },
+  {
+   "image": "/images-en/build-docs/06-wizard-release-methods.png",
+   "zhImage": "/images/build-docs/06-wizard-release-methods.png",
+   "kind": "ui",
+   "route": "/build/list-info",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "clickText:new",
+    "waitText:build method",
+    "stepTo:publish action"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/060.在线构建/050.发布方式与发布字段.md"
+  },
+  {
+   "image": "/images-en/build-docs/07-wizard-release-project.png",
+   "zhImage": "/images/build-docs/07-wizard-release-project.png",
+   "kind": "ui",
+   "route": "/build/list-info",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "clickText:new",
+    "waitText:build method",
+    "stepTo:publish action",
+    "clickText:Project"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/060.在线构建/050.发布方式与发布字段.md"
+  },
+  {
+   "image": "/images-en/build-docs/08-wizard-release-docker.png",
+   "zhImage": "/images/build-docs/08-wizard-release-docker.png",
+   "kind": "ui",
+   "route": "/build/list-info",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "clickText:new",
+    "waitText:build method",
+    "stepTo:publish action",
+    "clickText:Docker"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/060.在线构建/050.发布方式与发布字段.md"
+  },
+  {
+   "image": "/images-en/build-docs/13-build-log-error.png",
+   "zhImage": "/images/build-docs/13-build-log-error.png",
+   "kind": "ui",
+   "route": "/build/list-info",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/060.在线构建/080.构建失败排查.md",
+   "blocked": "需要一条失败的构建记录"
+  },
+  {
+   "image": "/images-en/build-docs/09-wizard-extra.png",
+   "zhImage": "/images/build-docs/09-wizard-extra.png",
+   "kind": "ui",
+   "route": "/build/list-info",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "clickText:new",
+    "waitText:build method",
+    "stepTo:Other configurations"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/060.在线构建/060.其他配置与开关语义.md"
+  },
+  {
+   "image": "/images-en/build-docs/10-wizard-diff-paths.png",
+   "zhImage": "/images/build-docs/10-wizard-diff-paths.png",
+   "kind": "ui",
+   "route": "/build/list-info",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "clickText:new",
+    "waitText:build method",
+    "stepTo:Other configurations",
+    "scroll:400"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/060.在线构建/060.其他配置与开关语义.md"
+  }
+ ]
+}

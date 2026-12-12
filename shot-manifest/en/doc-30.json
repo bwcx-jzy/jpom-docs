@@ -1,0 +1,111 @@
+{
+ "chapter": "文档/200.常见问题",
+ "doc": "文档/200.常见问题",
+ "images": [
+  {
+   "image": "/images-en/error/32bit.jpg",
+   "zhImage": "/images/error/32bit.jpg",
+   "kind": "ui",
+   "route": "/system/log",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /system/log，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/200.常见问题/199.更多问题.md"
+  },
+  {
+   "image": "/images-en/error/can't-open-socket-file.jpg",
+   "zhImage": "/images/error/can't-open-socket-file.jpg",
+   "kind": "ui",
+   "route": "/system/log",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /system/log，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/200.常见问题/199.更多问题.md"
+  },
+  {
+   "image": "/images-en/error/jdk-ssl-err.png",
+   "zhImage": "/images/error/jdk-ssl-err.png",
+   "kind": "ui",
+   "route": "/system/log",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /system/log，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/200.常见问题/199.更多问题.md"
+  },
+  {
+   "image": "/images-en/error/b06b6e7c6679216b867554635b81355.jpg",
+   "zhImage": "/images/error/b06b6e7c6679216b867554635b81355.jpg",
+   "kind": "ui",
+   "route": "/system/log",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /system/log，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/200.常见问题/199.更多问题.md"
+  },
+  {
+   "image": "/images-en/error/img.png",
+   "zhImage": "/images/error/img.png",
+   "kind": "ui",
+   "route": "/system/log",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /system/log，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/200.常见问题/104.系统报错.md"
+  }
+ ]
+}

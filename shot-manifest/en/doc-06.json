@@ -1,0 +1,27 @@
+{
+ "chapter": "文档/01.安装使用/30.开始使用",
+ "doc": "文档/01.安装使用/30.开始使用",
+ "images": [
+  {
+   "image": "/images-en/install/01-login.png",
+   "zhImage": "/images/install/01-login.png",
+   "kind": "ui",
+   "route": "/install",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /install，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/01.安装使用/30.开始使用/001.如何访问.md"
+  }
+ ]
+}

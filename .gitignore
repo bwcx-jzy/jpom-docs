@@ -71,3 +71,6 @@ urls.txt
 
 .ossutil_checkpoint/
 ossutil_output/
+
+# 英文站截图本地实例运行目录（不入库）
+.shots/

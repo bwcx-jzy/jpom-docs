@@ -1,0 +1,153 @@
+{
+ "chapter": "文档/035.资产管理/40.FTP资产",
+ "doc": "文档/035.资产管理/40.FTP资产",
+ "images": [
+  {
+   "image": "/images-en/guide/34-ftp-list.png",
+   "zhImage": "/images/guide/34-ftp-list.png",
+   "kind": "ui",
+   "route": "/overview",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /overview，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/40.FTP资产/00.新增FTP.md"
+  },
+  {
+   "image": "/images-en/guide/35-ftp-add.png",
+   "zhImage": "/images/guide/35-ftp-add.png",
+   "kind": "ui",
+   "route": "/overview",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /overview，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/40.FTP资产/00.新增FTP.md"
+  },
+  {
+   "image": "/images-en/assets/ftp/add.png",
+   "zhImage": "/images/assets/ftp/add.png",
+   "kind": "ui",
+   "route": "/ftp",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ftp，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/40.FTP资产/00.新增FTP.md"
+  },
+  {
+   "image": "/images-en/guide/36-ftp-workspace.png",
+   "zhImage": "/images/guide/36-ftp-workspace.png",
+   "kind": "ui",
+   "route": "/overview",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /overview，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/40.FTP资产/00.新增FTP.md"
+  },
+  {
+   "image": "/images-en/assets/ftp/list.png",
+   "zhImage": "/images/assets/ftp/list.png",
+   "kind": "ui",
+   "route": "/ftp",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ftp，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/40.FTP资产/00.新增FTP.md"
+  },
+  {
+   "image": "/images-en/guide/36-ftp-workspace.png",
+   "zhImage": "/images/guide/36-ftp-workspace.png",
+   "kind": "ui",
+   "route": "/overview",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /overview，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/40.FTP资产/10.授权与文件管理.md"
+  },
+  {
+   "image": "/images-en/assets/ftp/file-manage.png",
+   "zhImage": "/images/assets/ftp/file-manage.png",
+   "kind": "ui",
+   "route": "/ftp",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /ftp，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/035.资产管理/40.FTP资产/10.授权与文件管理.md"
+  }
+ ]
+}

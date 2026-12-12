@@ -1,0 +1,384 @@
+{
+ "chapter": "文档/050.文件中心",
+ "doc": "文档/050.文件中心",
+ "images": [
+  {
+   "image": "/images-en/file-center/12-static-config-dir.png",
+   "zhImage": "/images/file-center/12-static-config-dir.png",
+   "kind": "ui",
+   "route": "/file-manager/file-storage",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /file-manager/file-storage，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/050.文件中心/050.静态文件目录.md"
+  },
+  {
+   "image": "/images-en/file-center/11-static-list.png",
+   "zhImage": "/images/file-center/11-static-list.png",
+   "kind": "ui",
+   "route": "/file-manager/file-storage",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /file-manager/file-storage，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/050.文件中心/050.静态文件目录.md"
+  },
+  {
+   "image": "/images-en/file-center/13-static-download.png",
+   "zhImage": "/images/file-center/13-static-download.png",
+   "kind": "ui",
+   "route": "/file-manager/file-storage",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /file-manager/file-storage，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/050.文件中心/050.静态文件目录.md"
+  },
+  {
+   "image": "/images-en/file-center/02-upload.png",
+   "zhImage": "/images/file-center/02-upload.png",
+   "kind": "ui",
+   "route": "/file-manager/file-storage",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /file-manager/file-storage，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/050.文件中心/020.文件浏览与上传下载.md"
+  },
+  {
+   "image": "/images-en/file-center/07-remote-download.png",
+   "zhImage": "/images/file-center/07-remote-download.png",
+   "kind": "ui",
+   "route": "/file-manager/file-storage",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /file-manager/file-storage，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/050.文件中心/020.文件浏览与上传下载.md"
+  },
+  {
+   "image": "/images-en/file-center/07b-remote-downloading.png",
+   "zhImage": "/images/file-center/07b-remote-downloading.png",
+   "kind": "ui",
+   "route": "/file-manager/file-storage",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /file-manager/file-storage，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/050.文件中心/020.文件浏览与上传下载.md"
+  },
+  {
+   "image": "/images-en/file-center/03-download-url.png",
+   "zhImage": "/images/file-center/03-download-url.png",
+   "kind": "ui",
+   "route": "/file-manager/file-storage",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /file-manager/file-storage，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/050.文件中心/020.文件浏览与上传下载.md"
+  },
+  {
+   "image": "/images-en/file-center/06-alias-download.png",
+   "zhImage": "/images/file-center/06-alias-download.png",
+   "kind": "ui",
+   "route": "/file-manager/file-storage",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /file-manager/file-storage，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/050.文件中心/020.文件浏览与上传下载.md"
+  },
+  {
+   "image": "/images-en/file-center/09-delete-confirm.png",
+   "zhImage": "/images/file-center/09-delete-confirm.png",
+   "kind": "ui",
+   "route": "/file-manager/file-storage",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /file-manager/file-storage，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/050.文件中心/040.删除与批量操作.md"
+  },
+  {
+   "image": "/images-en/file-center/10-batch-delete.png",
+   "zhImage": "/images/file-center/10-batch-delete.png",
+   "kind": "ui",
+   "route": "/file-manager/file-storage",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /file-manager/file-storage，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/050.文件中心/040.删除与批量操作.md"
+  },
+  {
+   "image": "/images-en/file-center/04-edit.png",
+   "zhImage": "/images/file-center/04-edit.png",
+   "kind": "ui",
+   "route": "/file-manager/file-storage",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /file-manager/file-storage，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/050.文件中心/030.文件信息编辑与别名码.md"
+  },
+  {
+   "image": "/images-en/file-center/08-expire-days.png",
+   "zhImage": "/images/file-center/08-expire-days.png",
+   "kind": "ui",
+   "route": "/file-manager/file-storage",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /file-manager/file-storage，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/050.文件中心/030.文件信息编辑与别名码.md"
+  },
+  {
+   "image": "/images-en/file-center/01-file-list.png",
+   "zhImage": "/images/file-center/01-file-list.png",
+   "kind": "ui",
+   "route": "/file-manager/file-storage",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /file-manager/file-storage，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/050.文件中心/010.文件中心总览.md"
+  },
+  {
+   "image": "/images-en/file-center/05-release-task-list.png",
+   "zhImage": "/images/file-center/05-release-task-list.png",
+   "kind": "ui",
+   "route": "/file-manager/file-storage",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /file-manager/file-storage，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/050.文件中心/010.文件中心总览.md"
+  },
+  {
+   "image": "/images-en/file-center/14-release-form.png",
+   "zhImage": "/images/file-center/14-release-form.png",
+   "kind": "ui",
+   "route": "/file-manager/file-storage",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /file-manager/file-storage，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/050.文件中心/060.发布任务.md"
+  },
+  {
+   "image": "/images-en/file-center/05-release-task-list.png",
+   "zhImage": "/images/file-center/05-release-task-list.png",
+   "kind": "ui",
+   "route": "/file-manager/file-storage",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /file-manager/file-storage，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/050.文件中心/060.发布任务.md"
+  },
+  {
+   "image": "/images-en/file-center/15-release-detail.png",
+   "zhImage": "/images/file-center/15-release-detail.png",
+   "kind": "ui",
+   "route": "/file-manager/file-storage",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /file-manager/file-storage，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/050.文件中心/060.发布任务.md"
+  },
+  {
+   "image": "/images-en/file-center/16-release-template.png",
+   "zhImage": "/images/file-center/16-release-template.png",
+   "kind": "ui",
+   "route": "/file-manager/file-storage",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /file-manager/file-storage，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/050.文件中心/060.发布任务.md"
+  }
+ ]
+}

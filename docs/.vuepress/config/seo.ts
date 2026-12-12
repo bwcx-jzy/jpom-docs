@@ -11,6 +11,7 @@
 
 const HOST = "https://jpom.top";
 const SITE_TITLE = "Jpom项目运维";
+const SITE_TITLE_EN = "Jpom Documentation";
 const OG_IMAGE = `${HOST}/images/seo/og-cover.png`;
 const OG_IMAGE_WIDTH = "1200";
 const OG_IMAGE_HEIGHT = "630";
@@ -61,7 +62,7 @@ function cut(text: string, max = 110): string {
 }
 
 /** 由正文首段推导 description；取不到正文时回退到「标题 + 站点定位」 */
-function deriveDescription(page: any): string {
+function deriveDescription(page: any, isEn = false): string {
   const raw: string = page._strippedContent || "";
   const blocks = raw
     .replace(/```[\s\S]*?```/g, "\n\n") // 代码块
@@ -103,7 +104,9 @@ function deriveDescription(page: any): string {
 
   desc = tidy(desc);
   if (desc.length < 20 && page.title) {
-    desc = `${page.title}：Jpom 项目运维管理系统的安装、配置与使用说明。`;
+    desc = isEn
+      ? `${page.title} — Jpom documentation: installation, configuration and day-to-day operations.`
+      : `${page.title}：Jpom 项目运维管理系统的安装、配置与使用说明。`;
   }
   return cut(desc);
 }
@@ -120,21 +123,36 @@ function toIso(value: any): string | undefined {
   return isNaN(date.getTime()) ? undefined : date.toISOString();
 }
 
+/**
+ * 英文站判定与对外 URL 计算
+ *
+ * 英文页的 frontmatter.permalink 写的是「locale 相对路径」（如 /pages/install/），
+ * VuePress 构建时再拼上 /en 前缀。extendPageData 阶段 permalink 仍是相对值，
+ * 所以这里必须自己补前缀，否则英文页的 canonical / og:url 会指向中文页。
+ */
+function resolveLocale($page: any, fm: any) {
+  const regular: string = $page.regularPath || "";
+  const isEn = /^\/en(\/|$)/.test(regular) || /(^|\/)en\//.test(regular);
+  const permalink: string = fm.permalink || regular.replace(/\.html$/, "/");
+  let path = permalink.startsWith("/") ? permalink : `/${permalink}`;
+  if (isEn && !path.startsWith("/en/") && path !== "/en") {
+    path = path === "/" ? "/en/" : `/en${path}`;
+  }
+  return { isEn, path };
+}
+
 export default {
   name: "seo-enhance",
   extendPageData($page: any) {
     const fm = $page.frontmatter = $page.frontmatter || {};
-    // 注意：extendPageData 阶段 page.path 还是源文件路径（可能是中文 .html），
-    // 必须用 permalink / regularPath 计算真实的对外 URL
-    const rawPath: string = fm.permalink || $page.regularPath || $page.path || "/";
-    const path = rawPath.startsWith("/") ? rawPath : `/${rawPath}`;
+    const { isEn, path } = resolveLocale($page, fm);
     const url = HOST + path;
     const isHome = fm.home === true;
     const meta: any[] = Array.isArray(fm.meta) ? fm.meta.slice() : [];
 
     // 1. 唯一 description
     if (!fm.description) {
-      const desc = deriveDescription($page);
+      const desc = deriveDescription($page, isEn);
       if (desc) fm.description = desc;
     }
 
@@ -142,7 +160,10 @@ export default {
     if (!fm.canonicalUrl) fm.canonicalUrl = url;
 
     // 3. Open Graph / Twitter Card
-    const title = fm.metaTitle || (isHome || !$page.title ? SITE_TITLE : `${$page.title} | ${SITE_TITLE}`);
+    const siteTitle = isEn ? SITE_TITLE_EN : SITE_TITLE;
+    const title =
+      fm.metaTitle ||
+      (isHome || !$page.title ? siteTitle : `${$page.title} | ${siteTitle}`);
     const description = fm.description || "";
 
     const push = (tag: any) => {
@@ -153,13 +174,14 @@ export default {
     push({ property: "og:type", content: isHome ? "website" : "article" });
     push({ property: "og:title", content: title });
     push({ property: "og:url", content: url });
-    push({ property: "og:site_name", content: SITE_TITLE });
+    push({ property: "og:site_name", content: siteTitle });
     if (description) push({ property: "og:description", content: description });
     push({ property: "og:image", content: OG_IMAGE });
     push({ property: "og:image:width", content: OG_IMAGE_WIDTH });
     push({ property: "og:image:height", content: OG_IMAGE_HEIGHT });
     push({ property: "og:image:alt", content: "Jpom 项目运维管理系统" });
-    push({ property: "og:locale", content: "zh_CN" });
+    push({ property: "og:locale", content: isEn ? "en_US" : "zh_CN" });
+    if (isEn) push({ property: "og:locale:alternate", content: "zh_CN" });
 
     push({ name: "twitter:card", content: "summary_large_image" });
     push({ name: "twitter:title", content: title });

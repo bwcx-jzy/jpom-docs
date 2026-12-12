@@ -1,0 +1,69 @@
+{
+ "chapter": "文档/020.用户&权限/90.Oauth2登录",
+ "doc": "文档/020.用户&权限/90.Oauth2登录",
+ "images": [
+  {
+   "image": "/images-en/user/ae038ba1d92848e6ae885e2eb2653e83.png",
+   "zhImage": "/images/user/ae038ba1d92848e6ae885e2eb2653e83.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/90.Oauth2登录/00.Oauth2说明.md"
+  },
+  {
+   "image": "/images-en/user/e4b6498d11ef42dab8158ad35526b404.png",
+   "zhImage": "/images/user/e4b6498d11ef42dab8158ad35526b404.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/90.Oauth2登录/00.Oauth2说明.md"
+  },
+  {
+   "image": "/images-en/user/639ada3b038f41dfafb2f21e3972d0b3.png",
+   "zhImage": "/images/user/639ada3b038f41dfafb2f21e3972d0b3.png",
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /user/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/020.用户&权限/90.Oauth2登录/00.Oauth2说明.md"
+  }
+ ]
+}

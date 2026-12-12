@@ -1,0 +1,174 @@
+{
+ "chapter": "文档/014.Go插件端",
+ "doc": "文档/014.Go插件端",
+ "images": [
+  {
+   "image": "/images-en/go-agent/06-machine-list-type.png",
+   "zhImage": "/images/go-agent/06-machine-list-type.png",
+   "kind": "ui",
+   "route": "/node/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/014.Go插件端/090.常见问题.md"
+  },
+  {
+   "image": "/images-en/go-agent/01-machine-edit.png",
+   "zhImage": "/images/go-agent/01-machine-edit.png",
+   "kind": "ui",
+   "route": "/node/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/014.Go插件端/010.安装与部署.md"
+  },
+  {
+   "image": "/images-en/go-agent/02-machine-other-config.png",
+   "zhImage": "/images/go-agent/02-machine-other-config.png",
+   "kind": "ui",
+   "route": "/node/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/014.Go插件端/010.安装与部署.md"
+  },
+  {
+   "image": "/images-en/go-agent/06-machine-list-type.png",
+   "zhImage": "/images/go-agent/06-machine-list-type.png",
+   "kind": "ui",
+   "route": "/node/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/014.Go插件端/010.安装与部署.md"
+  },
+  {
+   "image": "/images-en/go-agent/03-node-list.png",
+   "zhImage": "/images/go-agent/03-node-list.png",
+   "kind": "ui",
+   "route": "/node/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/014.Go插件端/010.安装与部署.md"
+  },
+  {
+   "image": "/images-en/go-agent/05-machine-config.png",
+   "zhImage": "/images/go-agent/05-machine-config.png",
+   "kind": "ui",
+   "route": "/node/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/014.Go插件端/020.配置说明.md"
+  },
+  {
+   "image": "/images-en/go-agent/03-node-list.png",
+   "zhImage": "/images/go-agent/03-node-list.png",
+   "kind": "ui",
+   "route": "/node/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/014.Go插件端/030.Java与Go平滑切换.md"
+  },
+  {
+   "image": "/images-en/go-agent/04-upgrade-nodes.png",
+   "zhImage": "/images/go-agent/04-upgrade-nodes.png",
+   "kind": "ui",
+   "route": "/node/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /node/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/014.Go插件端/040.在线升级.md"
+  }
+ ]
+}

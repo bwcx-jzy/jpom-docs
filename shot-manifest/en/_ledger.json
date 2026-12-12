@@ -1,0 +1,4807 @@
+[
+ {
+  "doc": "docs/文档/095.SSH运维/060.SSH项目.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/095.SSH运维/060.SSH项目.md",
+    "zhImage": "/images/ssh-ops/ssh-project-list.png",
+    "image": "/images-en/ssh-ops/ssh-project-list.png",
+    "dir": "ssh-ops",
+    "route": "/ssh",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/095.SSH运维/060.SSH项目.md",
+    "zhImage": "/images/ssh-ops/ssh-project-edit.png",
+    "image": "/images-en/ssh-ops/ssh-project-edit.png",
+    "dir": "ssh-ops",
+    "route": "/ssh",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/095.SSH运维/060.SSH项目.md",
+    "zhImage": "/images/ssh-ops/ssh-project-console.png",
+    "image": "/images-en/ssh-ops/ssh-project-console.png",
+    "dir": "ssh-ops",
+    "route": "/ssh",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/095.SSH运维/030.命令执行记录.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/095.SSH运维/030.命令执行记录.md",
+    "zhImage": "/images/ssh-ops/command-log.png",
+    "image": "/images-en/ssh-ops/command-log.png",
+    "dir": "ssh-ops",
+    "route": "/ssh",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/095.SSH运维/070.SSH隧道.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/095.SSH运维/070.SSH隧道.md",
+    "zhImage": "/images/ssh-ops/tunnel-list.png",
+    "image": "/images-en/ssh-ops/tunnel-list.png",
+    "dir": "ssh-ops",
+    "route": "/ssh",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/095.SSH运维/070.SSH隧道.md",
+    "zhImage": "/images/ssh-ops/tunnel-edit.png",
+    "image": "/images-en/ssh-ops/tunnel-edit.png",
+    "dir": "ssh-ops",
+    "route": "/ssh",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/095.SSH运维/040.会话回看.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/095.SSH运维/040.会话回看.md",
+    "zhImage": "/images/ssh-ops/session-list.png",
+    "image": "/images-en/ssh-ops/session-list.png",
+    "dir": "ssh-ops",
+    "route": "/ssh",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/095.SSH运维/040.会话回看.md",
+    "zhImage": "/images/ssh-ops/session-replay.png",
+    "image": "/images-en/ssh-ops/session-replay.png",
+    "dir": "ssh-ops",
+    "route": "/ssh",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/095.SSH运维/010.SSH运维业务侧总览与SSH列表.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/095.SSH运维/010.SSH运维业务侧总览与SSH列表.md",
+    "zhImage": "/images/ssh-ops/ssh-list.png",
+    "image": "/images-en/ssh-ops/ssh-list.png",
+    "dir": "ssh-ops",
+    "route": "/ssh",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/095.SSH运维/050.SSH文件管理.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/095.SSH运维/050.SSH文件管理.md",
+    "zhImage": "/images/ssh-ops/ssh-file.png",
+    "image": "/images-en/ssh-ops/ssh-file.png",
+    "dir": "ssh-ops",
+    "route": "/ssh",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/095.SSH运维/020.命令管理与执行.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/095.SSH运维/020.命令管理与执行.md",
+    "zhImage": "/images/ssh-ops/command-list.png",
+    "image": "/images-en/ssh-ops/command-list.png",
+    "dir": "ssh-ops",
+    "route": "/ssh",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/095.SSH运维/020.命令管理与执行.md",
+    "zhImage": "/images/ssh-ops/command-exec.png",
+    "image": "/images-en/ssh-ops/command-exec.png",
+    "dir": "ssh-ops",
+    "route": "/ssh",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/00.自述序言/02.了解Jpom.md",
+  "items": [
+   {
+    "confidence": "none",
+    "doc": "docs/文档/00.自述序言/02.了解Jpom.md",
+    "zhImage": "/images/time-line.png",
+    "image": "/images-en/time-line.png",
+    "dir": "time-line.png",
+    "route": null,
+    "width": 2324,
+    "status": "needs-human"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/060.在线构建/030.构建方式与基础信息.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/060.在线构建/030.构建方式与基础信息.md",
+    "zhImage": "/images/build-docs/02-wizard-mode.png",
+    "image": "/images-en/build-docs/02-wizard-mode.png",
+    "dir": "build-docs",
+    "route": "/build/list-info",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/060.在线构建/030.构建方式与基础信息.md",
+    "zhImage": "/images/build-docs/03-wizard-container.png",
+    "image": "/images-en/build-docs/03-wizard-container.png",
+    "dir": "build-docs",
+    "route": "/build/list-info",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/060.在线构建/030.构建方式与基础信息.md",
+    "zhImage": "/images/build-docs/17-machine-build-node.png",
+    "image": "/images-en/build-docs/17-machine-build-node.png",
+    "dir": "build-docs",
+    "route": "/build/list-info",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/060.在线构建/030.构建方式与基础信息.md",
+    "zhImage": "/images/build-docs/04-wizard-basic.png",
+    "image": "/images-en/build-docs/04-wizard-basic.png",
+    "dir": "build-docs",
+    "route": "/build/list-info",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/060.在线构建/070.构建历史与产物.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/060.在线构建/070.构建历史与产物.md",
+    "zhImage": "/images/build-docs/11-history-list.png",
+    "image": "/images-en/build-docs/11-history-list.png",
+    "dir": "build-docs",
+    "route": "/build/list-info",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/060.在线构建/070.构建历史与产物.md",
+    "zhImage": "/images/build-docs/12-build-log.png",
+    "image": "/images-en/build-docs/12-build-log.png",
+    "dir": "build-docs",
+    "route": "/build/list-info",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/060.在线构建/070.构建历史与产物.md",
+    "zhImage": "/images/build-docs/13-history-more.png",
+    "image": "/images-en/build-docs/13-history-more.png",
+    "dir": "build-docs",
+    "route": "/build/list-info",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/060.在线构建/070.构建历史与产物.md",
+    "zhImage": "/images/build-docs/14-quick-rollback.png",
+    "image": "/images-en/build-docs/14-quick-rollback.png",
+    "dir": "build-docs",
+    "route": "/build/list-info",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/060.在线构建/070.构建历史与产物.md",
+    "zhImage": "/images/build-docs/16-build-details.png",
+    "image": "/images-en/build-docs/16-build-details.png",
+    "dir": "build-docs",
+    "route": "/build/list-info",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/060.在线构建/010.在线构建总览.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/060.在线构建/010.在线构建总览.md",
+    "zhImage": "/images/build-docs/01-build-list.png",
+    "image": "/images-en/build-docs/01-build-list.png",
+    "dir": "build-docs",
+    "route": "/build/list-info",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/060.在线构建/020.构建列表与批量操作.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/060.在线构建/020.构建列表与批量操作.md",
+    "zhImage": "/images/build-docs/01-build-list.png",
+    "image": "/images-en/build-docs/01-build-list.png",
+    "dir": "build-docs",
+    "route": "/build/list-info",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/060.在线构建/020.构建列表与批量操作.md",
+    "zhImage": "/images/build-docs/15-batch-disabled.png",
+    "image": "/images-en/build-docs/15-batch-disabled.png",
+    "dir": "build-docs",
+    "route": "/build/list-info",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/060.在线构建/050.发布方式与发布字段.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/060.在线构建/050.发布方式与发布字段.md",
+    "zhImage": "/images/build-docs/06-wizard-release-methods.png",
+    "image": "/images-en/build-docs/06-wizard-release-methods.png",
+    "dir": "build-docs",
+    "route": "/build/list-info",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/060.在线构建/050.发布方式与发布字段.md",
+    "zhImage": "/images/build-docs/07-wizard-release-project.png",
+    "image": "/images-en/build-docs/07-wizard-release-project.png",
+    "dir": "build-docs",
+    "route": "/build/list-info",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/060.在线构建/050.发布方式与发布字段.md",
+    "zhImage": "/images/build-docs/08-wizard-release-docker.png",
+    "image": "/images-en/build-docs/08-wizard-release-docker.png",
+    "dir": "build-docs",
+    "route": "/build/list-info",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/060.在线构建/080.构建失败排查.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/060.在线构建/080.构建失败排查.md",
+    "zhImage": "/images/build-docs/13-build-log-error.png",
+    "image": "/images-en/build-docs/13-build-log-error.png",
+    "dir": "build-docs",
+    "route": "/build/list-info",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/060.在线构建/060.其他配置与开关语义.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/060.在线构建/060.其他配置与开关语义.md",
+    "zhImage": "/images/build-docs/09-wizard-extra.png",
+    "image": "/images-en/build-docs/09-wizard-extra.png",
+    "dir": "build-docs",
+    "route": "/build/list-info",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/060.在线构建/060.其他配置与开关语义.md",
+    "zhImage": "/images/build-docs/10-wizard-diff-paths.png",
+    "image": "/images-en/build-docs/10-wizard-diff-paths.png",
+    "dir": "build-docs",
+    "route": "/build/list-info",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/096.Docker运维/010.Docker运维业务侧总览与Docker列表.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/096.Docker运维/010.Docker运维业务侧总览与Docker列表.md",
+    "zhImage": "/images/docker-ops/docker-list.png",
+    "image": "/images-en/docker-ops/docker-list.png",
+    "dir": "docker-ops",
+    "route": "/docker/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/096.Docker运维/030.镜像与拉取日志.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/096.Docker运维/030.镜像与拉取日志.md",
+    "zhImage": "/images/docker-ops/images.png",
+    "image": "/images-en/docker-ops/images.png",
+    "dir": "docker-ops",
+    "route": "/docker/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/096.Docker运维/040.创建与重建容器字段.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/096.Docker运维/040.创建与重建容器字段.md",
+    "zhImage": "/images/docker-ops/build-container.png",
+    "image": "/images-en/docker-ops/build-container.png",
+    "dir": "docker-ops",
+    "route": "/docker/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/096.Docker运维/020.容器操作与日志终端.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/096.Docker运维/020.容器操作与日志终端.md",
+    "zhImage": "/images/docker-ops/container-list.png",
+    "image": "/images-en/docker-ops/container-list.png",
+    "dir": "docker-ops",
+    "route": "/docker/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/096.Docker运维/020.容器操作与日志终端.md",
+    "zhImage": "/images/docker-ops/container-terminal.png",
+    "image": "/images-en/docker-ops/container-terminal.png",
+    "dir": "docker-ops",
+    "route": "/docker/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/096.Docker运维/050.Swarm服务与任务.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/096.Docker运维/050.Swarm服务与任务.md",
+    "zhImage": "/images/docker-ops/swarm-service-log.png",
+    "image": "/images-en/docker-ops/swarm-service-log.png",
+    "dir": "docker-ops",
+    "route": "/docker/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/096.Docker运维/050.Swarm服务与任务.md",
+    "zhImage": "/images/docker-ops/swarm-list.png",
+    "image": "/images-en/docker-ops/swarm-list.png",
+    "dir": "docker-ops",
+    "route": "/docker/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/096.Docker运维/050.Swarm服务与任务.md",
+    "zhImage": "/images/docker-ops/swarm-service.png",
+    "image": "/images-en/docker-ops/swarm-service.png",
+    "dir": "docker-ops",
+    "route": "/docker/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/096.Docker运维/050.Swarm服务与任务.md",
+    "zhImage": "/images/docker-ops/swarm-task.png",
+    "image": "/images-en/docker-ops/swarm-task.png",
+    "dir": "docker-ops",
+    "route": "/docker/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/096.Docker运维/050.Swarm服务与任务.md",
+    "zhImage": "/images/docker-ops/swarm-node.png",
+    "image": "/images-en/docker-ops/swarm-node.png",
+    "dir": "docker-ops",
+    "route": "/docker/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/085.监控/040.操作监控.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/085.监控/040.操作监控.md",
+    "zhImage": "/images/monitor/operate-list.png",
+    "image": "/images-en/monitor/operate-list.png",
+    "dir": "monitor",
+    "route": "/monitor/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/085.监控/040.操作监控.md",
+    "zhImage": "/images/monitor/operate-edit.png",
+    "image": "/images-en/monitor/operate-edit.png",
+    "dir": "monitor",
+    "route": "/monitor/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/085.监控/020.项目监控与报警规则.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/085.监控/020.项目监控与报警规则.md",
+    "zhImage": "/images/monitor/edit.png",
+    "image": "/images-en/monitor/edit.png",
+    "dir": "monitor",
+    "route": "/monitor/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/085.监控/030.监控日志与通知排查.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/085.监控/030.监控日志与通知排查.md",
+    "zhImage": "/images/monitor/log.png",
+    "image": "/images-en/monitor/log.png",
+    "dir": "monitor",
+    "route": "/monitor/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/085.监控/010.监控能力总览.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/085.监控/010.监控能力总览.md",
+    "zhImage": "/images/monitor/list.png",
+    "image": "/images-en/monitor/list.png",
+    "dir": "monitor",
+    "route": "/monitor/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/097.FTP运维/010.FTP运维业务侧与FTP列表.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/097.FTP运维/010.FTP运维业务侧与FTP列表.md",
+    "zhImage": "/images/ftp-ops/ftp-list.png",
+    "image": "/images-en/ftp-ops/ftp-list.png",
+    "dir": "ftp-ops",
+    "route": "/ftp",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/097.FTP运维/030.FTP后缀与目录限制.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/097.FTP运维/030.FTP后缀与目录限制.md",
+    "zhImage": "/images/ftp-ops/ftp-list.png",
+    "image": "/images-en/ftp-ops/ftp-list.png",
+    "dir": "ftp-ops",
+    "route": "/ftp",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/097.FTP运维/030.FTP后缀与目录限制.md",
+    "zhImage": "/images/ftp-ops/ftp-file.png",
+    "image": "/images-en/ftp-ops/ftp-file.png",
+    "dir": "ftp-ops",
+    "route": "/ftp",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/097.FTP运维/020.FTP文件管理.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/097.FTP运维/020.FTP文件管理.md",
+    "zhImage": "/images/ftp-ops/ftp-file.png",
+    "image": "/images-en/ftp-ops/ftp-file.png",
+    "dir": "ftp-ops",
+    "route": "/ftp",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/030.工作空间&集群/000.集群管理.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/030.工作空间&集群/000.集群管理.md",
+    "zhImage": "/images/databases/847801ba8e85efda498c4a0ca26c33ce.png",
+    "image": "/images-en/databases/847801ba8e85efda498c4a0ca26c33ce.png",
+    "dir": "databases",
+    "route": "/system/backup",
+    "width": 2928,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/030.工作空间&集群/000.集群管理.md",
+    "zhImage": "/images/cluster/6a89d7af8e69908538962eda70151af2.png",
+    "image": "/images-en/cluster/6a89d7af8e69908538962eda70151af2.png",
+    "dir": "cluster",
+    "route": "/system/workspace",
+    "width": 2934,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/030.工作空间&集群/000.集群管理.md",
+    "zhImage": "/images/cluster/98bdeee98d70e918658a82e1f962aa0b.png",
+    "image": "/images-en/cluster/98bdeee98d70e918658a82e1f962aa0b.png",
+    "dir": "cluster",
+    "route": "/system/workspace",
+    "width": 2942,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/030.工作空间&集群/000.集群管理.md",
+    "zhImage": "/images/cluster/2aa65dc93c74a7944a92dc70bbb9a142.png",
+    "image": "/images-en/cluster/2aa65dc93c74a7944a92dc70bbb9a142.png",
+    "dir": "cluster",
+    "route": "/system/workspace",
+    "width": 2928,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/030.工作空间&集群/000.集群管理.md",
+    "zhImage": "/images/cluster/a6cfd04f4bdf7356f6bc94c4ebb75954.png",
+    "image": "/images-en/cluster/a6cfd04f4bdf7356f6bc94c4ebb75954.png",
+    "dir": "cluster",
+    "route": "/system/workspace",
+    "width": 2926,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/030.工作空间&集群/000.集群管理.md",
+    "zhImage": "/images/cluster/ed64da307fd296738380b3d7bb63daf7.png",
+    "image": "/images-en/cluster/ed64da307fd296738380b3d7bb63daf7.png",
+    "dir": "cluster",
+    "route": "/system/workspace",
+    "width": 2936,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/030.工作空间&集群/000.集群管理.md",
+    "zhImage": "/images/cluster/057e74f1ffeca162e0c0151fc903390d.png",
+    "image": "/images-en/cluster/057e74f1ffeca162e0c0151fc903390d.png",
+    "dir": "cluster",
+    "route": "/system/workspace",
+    "width": 2934,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/030.工作空间&集群/000.集群管理.md",
+    "zhImage": "/images/cluster/3cea7b54a228c319207d3fce6734afe0.png",
+    "image": "/images-en/cluster/3cea7b54a228c319207d3fce6734afe0.png",
+    "dir": "cluster",
+    "route": "/system/workspace",
+    "width": 2932,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/030.工作空间&集群/000.集群管理.md",
+    "zhImage": "/images/cluster/190c77c9475e3ed370442ae3904c1681.png",
+    "image": "/images-en/cluster/190c77c9475e3ed370442ae3904c1681.png",
+    "dir": "cluster",
+    "route": "/system/workspace",
+    "width": 2924,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/030.工作空间&集群/020.工作空间列表与菜单配置.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/030.工作空间&集群/020.工作空间列表与菜单配置.md",
+    "zhImage": "/images/workspace/workspace-list.png",
+    "image": "/images-en/workspace/workspace-list.png",
+    "dir": "workspace",
+    "route": "/system/workspace",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/030.工作空间&集群/020.工作空间列表与菜单配置.md",
+    "zhImage": "/images/workspace/workspace-edit.png",
+    "image": "/images-en/workspace/workspace-edit.png",
+    "dir": "workspace",
+    "route": "/system/workspace",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/030.工作空间&集群/020.工作空间列表与菜单配置.md",
+    "zhImage": "/images/workspace/workspace-menu.png",
+    "image": "/images-en/workspace/workspace-menu.png",
+    "dir": "workspace",
+    "route": "/system/workspace",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/030.工作空间&集群/010.工作空间.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/030.工作空间&集群/010.工作空间.md",
+    "zhImage": "/images/guide/26-my-workspace.png",
+    "image": "/images-en/guide/26-my-workspace.png",
+    "dir": "guide",
+    "route": "/overview",
+    "width": 1440,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/030.工作空间&集群/010.工作空间.md",
+    "zhImage": "/images/guide/29-workspace-cluster.png",
+    "image": "/images-en/guide/29-workspace-cluster.png",
+    "dir": "guide",
+    "route": "/overview",
+    "width": 1440,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/030.工作空间&集群/010.工作空间.md",
+    "zhImage": "/images/guide/06-machine-assign.png",
+    "image": "/images-en/guide/06-machine-assign.png",
+    "dir": "guide",
+    "route": "/overview",
+    "width": 1440,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/030.工作空间&集群/010.工作空间.md",
+    "zhImage": "/images/guide/28-permission-group.png",
+    "image": "/images-en/guide/28-permission-group.png",
+    "dir": "guide",
+    "route": "/overview",
+    "width": 1440,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/030.工作空间&集群/050.空间授权只读视图.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/030.工作空间&集群/050.空间授权只读视图.md",
+    "zhImage": "/images/workspace/workspace-grant.png",
+    "image": "/images-en/workspace/workspace-grant.png",
+    "dir": "workspace",
+    "route": "/system/workspace",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/030.工作空间&集群/050.空间授权只读视图.md",
+    "zhImage": "/images/workspace/space-grant-readonly.png",
+    "image": "/images-en/workspace/space-grant-readonly.png",
+    "dir": "workspace",
+    "route": "/system/workspace",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/030.工作空间&集群/060.集群条目与分组绑定.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/030.工作空间&集群/060.集群条目与分组绑定.md",
+    "zhImage": "/images/workspace/cluster-list.png",
+    "image": "/images-en/workspace/cluster-list.png",
+    "dir": "workspace",
+    "route": "/system/workspace",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/030.工作空间&集群/060.集群条目与分组绑定.md",
+    "zhImage": "/images/workspace/cluster-edit.png",
+    "image": "/images-en/workspace/cluster-edit.png",
+    "dir": "workspace",
+    "route": "/system/workspace",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/030.工作空间&集群/030.工作空间环境变量.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/030.工作空间&集群/030.工作空间环境变量.md",
+    "zhImage": "/images/workspace/env-page.png",
+    "image": "/images-en/workspace/env-page.png",
+    "dir": "workspace",
+    "route": "/system/workspace",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/030.工作空间&集群/030.工作空间环境变量.md",
+    "zhImage": "/images/workspace/env-edit.png",
+    "image": "/images-en/workspace/env-edit.png",
+    "dir": "workspace",
+    "route": "/system/workspace",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/030.工作空间&集群/040.我的工作空间.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/030.工作空间&集群/040.我的工作空间.md",
+    "zhImage": "/images/workspace/my-workspace.png",
+    "image": "/images-en/workspace/my-workspace.png",
+    "dir": "workspace",
+    "route": "/system/workspace",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/014.Go插件端/090.常见问题.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/014.Go插件端/090.常见问题.md",
+    "zhImage": "/images/go-agent/06-machine-list-type.png",
+    "image": "/images-en/go-agent/06-machine-list-type.png",
+    "dir": "go-agent",
+    "route": "/node/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/014.Go插件端/010.安装与部署.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/014.Go插件端/010.安装与部署.md",
+    "zhImage": "/images/go-agent/01-machine-edit.png",
+    "image": "/images-en/go-agent/01-machine-edit.png",
+    "dir": "go-agent",
+    "route": "/node/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/014.Go插件端/010.安装与部署.md",
+    "zhImage": "/images/go-agent/02-machine-other-config.png",
+    "image": "/images-en/go-agent/02-machine-other-config.png",
+    "dir": "go-agent",
+    "route": "/node/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/014.Go插件端/010.安装与部署.md",
+    "zhImage": "/images/go-agent/06-machine-list-type.png",
+    "image": "/images-en/go-agent/06-machine-list-type.png",
+    "dir": "go-agent",
+    "route": "/node/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/014.Go插件端/010.安装与部署.md",
+    "zhImage": "/images/go-agent/03-node-list.png",
+    "image": "/images-en/go-agent/03-node-list.png",
+    "dir": "go-agent",
+    "route": "/node/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/014.Go插件端/020.配置说明.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/014.Go插件端/020.配置说明.md",
+    "zhImage": "/images/go-agent/05-machine-config.png",
+    "image": "/images-en/go-agent/05-machine-config.png",
+    "dir": "go-agent",
+    "route": "/node/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/014.Go插件端/030.Java与Go平滑切换.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/014.Go插件端/030.Java与Go平滑切换.md",
+    "zhImage": "/images/go-agent/03-node-list.png",
+    "image": "/images-en/go-agent/03-node-list.png",
+    "dir": "go-agent",
+    "route": "/node/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/014.Go插件端/040.在线升级.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/014.Go插件端/040.在线升级.md",
+    "zhImage": "/images/go-agent/04-upgrade-nodes.png",
+    "image": "/images-en/go-agent/04-upgrade-nodes.png",
+    "dir": "go-agent",
+    "route": "/node/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/015.快速上手/020.菜单地图.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/015.快速上手/020.菜单地图.md",
+    "zhImage": "/images/guide/03-overview-system.png",
+    "image": "/images-en/guide/03-overview-system.png",
+    "dir": "guide",
+    "route": "/overview",
+    "width": 1440,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/015.快速上手/020.菜单地图.md",
+    "zhImage": "/images/guide/29-workspace-cluster.png",
+    "image": "/images-en/guide/29-workspace-cluster.png",
+    "dir": "guide",
+    "route": "/overview",
+    "width": 1440,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/015.快速上手/035.流水线.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/015.快速上手/035.流水线.md",
+    "zhImage": "/images/pipeline/02-edit-source.png",
+    "image": "/images-en/pipeline/02-edit-source.png",
+    "dir": "pipeline",
+    "route": "/pipeline/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/015.快速上手/035.流水线.md",
+    "zhImage": "/images/pipeline/03-edit-stages.png",
+    "image": "/images-en/pipeline/03-edit-stages.png",
+    "dir": "pipeline",
+    "route": "/pipeline/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/015.快速上手/035.流水线.md",
+    "zhImage": "/images/pipeline/06-yaml-view.png",
+    "image": "/images-en/pipeline/06-yaml-view.png",
+    "dir": "pipeline",
+    "route": "/pipeline/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/015.快速上手/035.流水线.md",
+    "zhImage": "/images/pipeline/07-stage-release.png",
+    "image": "/images-en/pipeline/07-stage-release.png",
+    "dir": "pipeline",
+    "route": "/pipeline/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/015.快速上手/035.流水线.md",
+    "zhImage": "/images/pipeline/08-stage-release-target.png",
+    "image": "/images-en/pipeline/08-stage-release-target.png",
+    "dir": "pipeline",
+    "route": "/pipeline/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/015.快速上手/035.流水线.md",
+    "zhImage": "/images/pipeline/04-edit-options.png",
+    "image": "/images-en/pipeline/04-edit-options.png",
+    "dir": "pipeline",
+    "route": "/pipeline/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/015.快速上手/035.流水线.md",
+    "zhImage": "/images/pipeline/01-pipeline-list.png",
+    "image": "/images-en/pipeline/01-pipeline-list.png",
+    "dir": "pipeline",
+    "route": "/pipeline/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/015.快速上手/035.流水线.md",
+    "zhImage": "/images/pipeline/09-run-list.png",
+    "image": "/images-en/pipeline/09-run-list.png",
+    "dir": "pipeline",
+    "route": "/pipeline/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/015.快速上手/035.流水线.md",
+    "zhImage": "/images/pipeline/10-run-log.png",
+    "image": "/images-en/pipeline/10-run-log.png",
+    "dir": "pipeline",
+    "route": "/pipeline/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/015.快速上手/035.流水线.md",
+    "zhImage": "/images/pipeline/11-events.png",
+    "image": "/images-en/pipeline/11-events.png",
+    "dir": "pipeline",
+    "route": "/pipeline/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/015.快速上手/035.流水线.md",
+    "zhImage": "/images/pipeline/05-edit-hooks.png",
+    "image": "/images-en/pipeline/05-edit-hooks.png",
+    "dir": "pipeline",
+    "route": "/pipeline/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/015.快速上手/030.在线构建.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/015.快速上手/030.在线构建.md",
+    "zhImage": "/images/guide/15-build-list.png",
+    "image": "/images-en/guide/15-build-list.png",
+    "dir": "guide",
+    "route": "/overview",
+    "width": 1440,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/015.快速上手/030.在线构建.md",
+    "zhImage": "/images/guide/14-repository-add.png",
+    "image": "/images-en/guide/14-repository-add.png",
+    "dir": "guide",
+    "route": "/overview",
+    "width": 1440,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/015.快速上手/030.在线构建.md",
+    "zhImage": "/images/guide/13-repository-list.png",
+    "image": "/images-en/guide/13-repository-list.png",
+    "dir": "guide",
+    "route": "/overview",
+    "width": 1440,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/015.快速上手/030.在线构建.md",
+    "zhImage": "/images/guide/16-build-wizard-step1.png",
+    "image": "/images-en/guide/16-build-wizard-step1.png",
+    "dir": "guide",
+    "route": "/overview",
+    "width": 1440,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/015.快速上手/030.在线构建.md",
+    "zhImage": "/images/guide/17-build-wizard-step2.png",
+    "image": "/images-en/guide/17-build-wizard-step2.png",
+    "dir": "guide",
+    "route": "/overview",
+    "width": 1440,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/015.快速上手/010.十分钟上手.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/015.快速上手/010.十分钟上手.md",
+    "zhImage": "/images/guide/01-login.png",
+    "image": "/images-en/guide/01-login.png",
+    "dir": "guide",
+    "route": "/overview",
+    "width": 1440,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/015.快速上手/010.十分钟上手.md",
+    "zhImage": "/images/guide/02-overview-workspace.png",
+    "image": "/images-en/guide/02-overview-workspace.png",
+    "dir": "guide",
+    "route": "/overview",
+    "width": 1440,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/015.快速上手/010.十分钟上手.md",
+    "zhImage": "/images/guide/07-node-quick-install.png",
+    "image": "/images-en/guide/07-node-quick-install.png",
+    "dir": "guide",
+    "route": "/overview",
+    "width": 1440,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/015.快速上手/010.十分钟上手.md",
+    "zhImage": "/images/guide/04-machine-list.png",
+    "image": "/images-en/guide/04-machine-list.png",
+    "dir": "guide",
+    "route": "/overview",
+    "width": 1440,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/015.快速上手/010.十分钟上手.md",
+    "zhImage": "/images/guide/06-machine-assign.png",
+    "image": "/images-en/guide/06-machine-assign.png",
+    "dir": "guide",
+    "route": "/overview",
+    "width": 1440,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/015.快速上手/010.十分钟上手.md",
+    "zhImage": "/images/guide/12-whitelist.png",
+    "image": "/images-en/guide/12-whitelist.png",
+    "dir": "guide",
+    "route": "/overview",
+    "width": 1440,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/015.快速上手/010.十分钟上手.md",
+    "zhImage": "/images/guide/09-project-add.png",
+    "image": "/images-en/guide/09-project-add.png",
+    "dir": "guide",
+    "route": "/overview",
+    "width": 1440,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/015.快速上手/010.十分钟上手.md",
+    "zhImage": "/images/guide/10-project-form.png",
+    "image": "/images-en/guide/10-project-form.png",
+    "dir": "guide",
+    "route": "/overview",
+    "width": 1440,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/015.快速上手/010.十分钟上手.md",
+    "zhImage": "/images/guide/11-project-file.png",
+    "image": "/images-en/guide/11-project-file.png",
+    "dir": "guide",
+    "route": "/overview",
+    "width": 1440,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/015.快速上手/040.监控与告警.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/015.快速上手/040.监控与告警.md",
+    "zhImage": "/images/guide/23-monitor-list.png",
+    "image": "/images-en/guide/23-monitor-list.png",
+    "dir": "guide",
+    "route": "/overview",
+    "width": 1440,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/015.快速上手/040.监控与告警.md",
+    "zhImage": "/images/guide/31-mail-config.png",
+    "image": "/images-en/guide/31-mail-config.png",
+    "dir": "guide",
+    "route": "/overview",
+    "width": 1440,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/015.快速上手/040.监控与告警.md",
+    "zhImage": "/images/guide/24-monitor-add.png",
+    "image": "/images-en/guide/24-monitor-add.png",
+    "dir": "guide",
+    "route": "/overview",
+    "width": 1440,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/080.工具与排障/010.Cron表达式工具.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/080.工具与排障/010.Cron表达式工具.md",
+    "zhImage": "/images/tools/cron-check.png",
+    "image": "/images-en/tools/cron-check.png",
+    "dir": "tools",
+    "route": "/tools/cron",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/080.工具与排障/020.网络工具.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/080.工具与排障/020.网络工具.md",
+    "zhImage": "/images/tools/network-check.png",
+    "image": "/images-en/tools/network-check.png",
+    "dir": "tools",
+    "route": "/tools/cron",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/080.工具与排障/030.关于系统.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/080.工具与排障/030.关于系统.md",
+    "zhImage": "/images/tools/about-system.png",
+    "image": "/images-en/tools/about-system.png",
+    "dir": "tools",
+    "route": "/tools/cron",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/080.工具与排障/040.概括总览与资产总览.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/080.工具与排障/040.概括总览与资产总览.md",
+    "zhImage": "/images/tools/overview.png",
+    "image": "/images-en/tools/overview.png",
+    "dir": "tools",
+    "route": "/tools/cron",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/080.工具与排障/040.概括总览与资产总览.md",
+    "zhImage": "/images/tools/system-overview.png",
+    "image": "/images-en/tools/system-overview.png",
+    "dir": "tools",
+    "route": "/tools/cron",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/045.配置管理/01.服务端系统配置.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/045.配置管理/01.服务端系统配置.md",
+    "zhImage": "/images/config/system.png",
+    "image": "/images-en/config/system.png",
+    "dir": "config",
+    "route": "/system/config",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/045.配置管理/02.系统配置目录.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/045.配置管理/02.系统配置目录.md",
+    "zhImage": "/images/config/ext-config.png",
+    "image": "/images-en/config/ext-config.png",
+    "dir": "config",
+    "route": "/system/config",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/045.配置管理/10.授权管理.md",
+  "items": [
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/045.配置管理/10.授权管理.md",
+    "zhImage": "/images/assets/whitelist/01-menu.png",
+    "image": "/images-en/assets/whitelist/01-menu.png",
+    "dir": "assets",
+    "route": "/system/assets/whitelist",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/045.配置管理/10.授权管理.md",
+    "zhImage": "/images/assets/whitelist/02-machine-view.png",
+    "image": "/images-en/assets/whitelist/02-machine-view.png",
+    "dir": "assets",
+    "route": "/system/assets/whitelist",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/045.配置管理/10.授权管理.md",
+    "zhImage": "/images/assets/whitelist/03-diff.png",
+    "image": "/images-en/assets/whitelist/03-diff.png",
+    "dir": "assets",
+    "route": "/system/assets/whitelist",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/045.配置管理/10.授权管理.md",
+    "zhImage": "/images/assets/whitelist/05-add-entry.png",
+    "image": "/images-en/assets/whitelist/05-add-entry.png",
+    "dir": "assets",
+    "route": "/system/assets/whitelist",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/045.配置管理/10.授权管理.md",
+    "zhImage": "/images/assets/whitelist/04-entries.png",
+    "image": "/images-en/assets/whitelist/04-entries.png",
+    "dir": "assets",
+    "route": "/system/assets/whitelist",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/045.配置管理/10.授权管理.md",
+    "zhImage": "/images/assets/whitelist/06-channels.png",
+    "image": "/images-en/assets/whitelist/06-channels.png",
+    "dir": "assets",
+    "route": "/system/assets/whitelist",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/045.配置管理/03.邮箱配置.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/045.配置管理/03.邮箱配置.md",
+    "zhImage": "/images/config/mail.png",
+    "image": "/images-en/config/mail.png",
+    "dir": "config",
+    "route": "/system/config",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/045.配置管理/04.认证配置.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/045.配置管理/04.认证配置.md",
+    "zhImage": "/images/config/oauth.png",
+    "image": "/images-en/config/oauth.png",
+    "dir": "config",
+    "route": "/system/config",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/013.迁移数据/030.数据还原&导入.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/013.迁移数据/030.数据还原&导入.md",
+    "zhImage": "/images/databases/364e0401d8da54077fef10076831fe5f.png",
+    "image": "/images-en/databases/364e0401d8da54077fef10076831fe5f.png",
+    "dir": "databases",
+    "route": "/system/backup",
+    "width": 2932,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/013.迁移数据/030.数据还原&导入.md",
+    "zhImage": "/images/databases/5c0b6789e677af64511984a0b0a97993.png",
+    "image": "/images-en/databases/5c0b6789e677af64511984a0b0a97993.png",
+    "dir": "databases",
+    "route": "/system/backup",
+    "width": 2924,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/013.迁移数据/030.数据还原&导入.md",
+    "zhImage": "/images/migrate/03-backup-list.png",
+    "image": "/images-en/migrate/03-backup-list.png",
+    "dir": "migrate",
+    "route": "/system/backup",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/013.迁移数据/030.数据还原&导入.md",
+    "zhImage": "/images/migrate/05-backup-create.png",
+    "image": "/images-en/migrate/05-backup-create.png",
+    "dir": "migrate",
+    "route": "/system/backup",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/013.迁移数据/030.数据还原&导入.md",
+    "zhImage": "/images/migrate/04-backup-import.png",
+    "image": "/images-en/migrate/04-backup-import.png",
+    "dir": "migrate",
+    "route": "/system/backup",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/013.迁移数据/030.数据还原&导入.md",
+    "zhImage": "/images/databases/6a7922ee33e44bacecf65bad562e94e5.png",
+    "image": "/images-en/databases/6a7922ee33e44bacecf65bad562e94e5.png",
+    "dir": "databases",
+    "route": "/system/backup",
+    "width": 2938,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/013.迁移数据/030.数据还原&导入.md",
+    "zhImage": "/images/databases/54d6de04ec767ad414cb2fa8bcbcb5ac.png",
+    "image": "/images-en/databases/54d6de04ec767ad414cb2fa8bcbcb5ac.png",
+    "dir": "databases",
+    "route": "/system/backup",
+    "width": 2924,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/013.迁移数据/030.数据还原&导入.md",
+    "zhImage": "/images/databases/847801ba8e85efda498c4a0ca26c33ce.png",
+    "image": "/images-en/databases/847801ba8e85efda498c4a0ca26c33ce.png",
+    "dir": "databases",
+    "route": "/system/backup",
+    "width": 2928,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/013.迁移数据/030.数据还原&导入.md",
+    "zhImage": "/images/databases/5e64fe04bfd8363b6c74ea86f5c867f1.png",
+    "image": "/images-en/databases/5e64fe04bfd8363b6c74ea86f5c867f1.png",
+    "dir": "databases",
+    "route": "/system/backup",
+    "width": 1186,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/013.迁移数据/020.完整&部分迁移.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/013.迁移数据/020.完整&部分迁移.md",
+    "zhImage": "/images/migrate/02-cluster-manage.png",
+    "image": "/images-en/migrate/02-cluster-manage.png",
+    "dir": "migrate",
+    "route": "/system/backup",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/013.迁移数据/040.容器迁移.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/013.迁移数据/040.容器迁移.md",
+    "zhImage": "/images/databases/847801ba8e85efda498c4a0ca26c33ce.png",
+    "image": "/images-en/databases/847801ba8e85efda498c4a0ca26c33ce.png",
+    "dir": "databases",
+    "route": "/system/backup",
+    "width": 2928,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/020.用户&权限/10.管理用户.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/10.管理用户.md",
+    "zhImage": "/images/user/5f9a8a4f664545e99ff708b3e1110e2c.png",
+    "image": "/images-en/user/5f9a8a4f664545e99ff708b3e1110e2c.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 2855,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/10.管理用户.md",
+    "zhImage": "/images/user/3298035914b1488d863a0d5a7360dfa4.png",
+    "image": "/images-en/user/3298035914b1488d863a0d5a7360dfa4.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 2848,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/10.管理用户.md",
+    "zhImage": "/images/user/5a1c876b887c402f90c14aa7d15ae04f.png",
+    "image": "/images-en/user/5a1c876b887c402f90c14aa7d15ae04f.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 2875,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/020.用户&权限/30.权限组与操作权限.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/30.权限组与操作权限.md",
+    "zhImage": "/images/user/permission-group.png",
+    "image": "/images-en/user/permission-group.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/30.权限组与操作权限.md",
+    "zhImage": "/images/user/permission-group-edit.png",
+    "image": "/images-en/user/permission-group-edit.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/30.权限组与操作权限.md",
+    "zhImage": "/images/user/permission-group-tree.png",
+    "image": "/images-en/user/permission-group-tree.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/020.用户&权限/00.权限说明.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/00.权限说明.md",
+    "zhImage": "/images/user/fa8b789b336b4dfaaaea453a786a0c0f.png",
+    "image": "/images-en/user/fa8b789b336b4dfaaaea453a786a0c0f.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 2885,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/020.用户&权限/70.用户通知.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/70.用户通知.md",
+    "zhImage": "/images/user/system-notice.png",
+    "image": "/images-en/user/system-notice.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/70.用户通知.md",
+    "zhImage": "/images/user/system-notice-banner.png",
+    "image": "/images-en/user/system-notice-banner.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/020.用户&权限/20.用户列表与账号管理.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/20.用户列表与账号管理.md",
+    "zhImage": "/images/user/user-list.png",
+    "image": "/images-en/user/user-list.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/20.用户列表与账号管理.md",
+    "zhImage": "/images/user/user-edit.png",
+    "image": "/images-en/user/user-edit.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/20.用户列表与账号管理.md",
+    "zhImage": "/images/user/user-list-more.png",
+    "image": "/images-en/user/user-list-more.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/020.用户&权限/40.操作日志与登录日志.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/40.操作日志与登录日志.md",
+    "zhImage": "/images/user/operation-log.png",
+    "image": "/images-en/user/operation-log.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/40.操作日志与登录日志.md",
+    "zhImage": "/images/user/login-log.png",
+    "image": "/images-en/user/login-log.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/020.用户&权限/50.个人中心与系统公告.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/50.个人中心与系统公告.md",
+    "zhImage": "/images/user/system-notice.png",
+    "image": "/images-en/user/system-notice.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/020.用户&权限/05.登录说明.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/05.登录说明.md",
+    "zhImage": "/images/user/b5e209f490534c949e550ce9508070d0.png",
+    "image": "/images-en/user/b5e209f490534c949e550ce9508070d0.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 2887,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/05.登录说明.md",
+    "zhImage": "/images/user/c12c4b93c41f4b84ad068d4e8529c3b3.png",
+    "image": "/images-en/user/c12c4b93c41f4b84ad068d4e8529c3b3.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 2854,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/05.登录说明.md",
+    "zhImage": "/images/user/b572790ea8564214a79280b37eae6aca.png",
+    "image": "/images-en/user/b572790ea8564214a79280b37eae6aca.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 2894,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/05.登录说明.md",
+    "zhImage": "/images/user/83dc151a388e4848b5d763571dcb044e.png",
+    "image": "/images-en/user/83dc151a388e4848b5d763571dcb044e.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 2882,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/05.登录说明.md",
+    "zhImage": "/images/user/0dcbcf30e4e24bea81810882e1271710.png",
+    "image": "/images-en/user/0dcbcf30e4e24bea81810882e1271710.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 2886,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/020.用户&权限/99.MFA两步验证.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/99.MFA两步验证.md",
+    "zhImage": "/images/user/99b6a9646a634b0aba02eeb050400d53.png",
+    "image": "/images-en/user/99b6a9646a634b0aba02eeb050400d53.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 2884,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/99.MFA两步验证.md",
+    "zhImage": "/images/user/3f550608dab3409f9d20f3d8884b3c60.png",
+    "image": "/images-en/user/3f550608dab3409f9d20f3d8884b3c60.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 2879,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/99.MFA两步验证.md",
+    "zhImage": "/images/user/f6227e31c05c4d10acddf0c0c6b72ded.png",
+    "image": "/images-en/user/f6227e31c05c4d10acddf0c0c6b72ded.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 2877,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/99.MFA两步验证.md",
+    "zhImage": "/images/user/4e1cc51bbd8247b992905fa0240eea39.png",
+    "image": "/images-en/user/4e1cc51bbd8247b992905fa0240eea39.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 2888,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/99.MFA两步验证.md",
+    "zhImage": "/images/user/1509a55858254496b46ee4a89b5cbd92.png",
+    "image": "/images-en/user/1509a55858254496b46ee4a89b5cbd92.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 2852,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/020.用户&权限/98.用户日志.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/98.用户日志.md",
+    "zhImage": "/images/user/aabac9f9b29c40dead7584496a5cdbc6.png",
+    "image": "/images-en/user/aabac9f9b29c40dead7584496a5cdbc6.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 2869,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/98.用户日志.md",
+    "zhImage": "/images/user/0a1072ef8a7d4b49bbd6405eb5f1de73.png",
+    "image": "/images-en/user/0a1072ef8a7d4b49bbd6405eb5f1de73.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 2890,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/98.用户日志.md",
+    "zhImage": "/images/user/9347c0b2945a4edf927178228cdb3e4d.png",
+    "image": "/images-en/user/9347c0b2945a4edf927178228cdb3e4d.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 2892,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/98.用户日志.md",
+    "zhImage": "/images/user/4c381eef954047f691fbc194263a8bed.png",
+    "image": "/images-en/user/4c381eef954047f691fbc194263a8bed.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 2878,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/020.用户&权限/60.Oauth2认证配置与渠道对照.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/60.Oauth2认证配置与渠道对照.md",
+    "zhImage": "/images/user/oauth-config.png",
+    "image": "/images-en/user/oauth-config.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/020.用户&权限/90.Oauth2登录/00.Oauth2说明.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/90.Oauth2登录/00.Oauth2说明.md",
+    "zhImage": "/images/user/ae038ba1d92848e6ae885e2eb2653e83.png",
+    "image": "/images-en/user/ae038ba1d92848e6ae885e2eb2653e83.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 2764,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/90.Oauth2登录/00.Oauth2说明.md",
+    "zhImage": "/images/user/e4b6498d11ef42dab8158ad35526b404.png",
+    "image": "/images-en/user/e4b6498d11ef42dab8158ad35526b404.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 3815,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/020.用户&权限/90.Oauth2登录/00.Oauth2说明.md",
+    "zhImage": "/images/user/639ada3b038f41dfafb2f21e3972d0b3.png",
+    "image": "/images-en/user/639ada3b038f41dfafb2f21e3972d0b3.png",
+    "dir": "user",
+    "route": "/user/list",
+    "width": 2868,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/050.文件中心/050.静态文件目录.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/050.文件中心/050.静态文件目录.md",
+    "zhImage": "/images/file-center/12-static-config-dir.png",
+    "image": "/images-en/file-center/12-static-config-dir.png",
+    "dir": "file-center",
+    "route": "/file-manager/file-storage",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/050.文件中心/050.静态文件目录.md",
+    "zhImage": "/images/file-center/11-static-list.png",
+    "image": "/images-en/file-center/11-static-list.png",
+    "dir": "file-center",
+    "route": "/file-manager/file-storage",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/050.文件中心/050.静态文件目录.md",
+    "zhImage": "/images/file-center/13-static-download.png",
+    "image": "/images-en/file-center/13-static-download.png",
+    "dir": "file-center",
+    "route": "/file-manager/file-storage",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/050.文件中心/020.文件浏览与上传下载.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/050.文件中心/020.文件浏览与上传下载.md",
+    "zhImage": "/images/file-center/02-upload.png",
+    "image": "/images-en/file-center/02-upload.png",
+    "dir": "file-center",
+    "route": "/file-manager/file-storage",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/050.文件中心/020.文件浏览与上传下载.md",
+    "zhImage": "/images/file-center/07-remote-download.png",
+    "image": "/images-en/file-center/07-remote-download.png",
+    "dir": "file-center",
+    "route": "/file-manager/file-storage",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/050.文件中心/020.文件浏览与上传下载.md",
+    "zhImage": "/images/file-center/07b-remote-downloading.png",
+    "image": "/images-en/file-center/07b-remote-downloading.png",
+    "dir": "file-center",
+    "route": "/file-manager/file-storage",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/050.文件中心/020.文件浏览与上传下载.md",
+    "zhImage": "/images/file-center/03-download-url.png",
+    "image": "/images-en/file-center/03-download-url.png",
+    "dir": "file-center",
+    "route": "/file-manager/file-storage",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/050.文件中心/020.文件浏览与上传下载.md",
+    "zhImage": "/images/file-center/06-alias-download.png",
+    "image": "/images-en/file-center/06-alias-download.png",
+    "dir": "file-center",
+    "route": "/file-manager/file-storage",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/050.文件中心/040.删除与批量操作.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/050.文件中心/040.删除与批量操作.md",
+    "zhImage": "/images/file-center/09-delete-confirm.png",
+    "image": "/images-en/file-center/09-delete-confirm.png",
+    "dir": "file-center",
+    "route": "/file-manager/file-storage",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/050.文件中心/040.删除与批量操作.md",
+    "zhImage": "/images/file-center/10-batch-delete.png",
+    "image": "/images-en/file-center/10-batch-delete.png",
+    "dir": "file-center",
+    "route": "/file-manager/file-storage",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/050.文件中心/030.文件信息编辑与别名码.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/050.文件中心/030.文件信息编辑与别名码.md",
+    "zhImage": "/images/file-center/04-edit.png",
+    "image": "/images-en/file-center/04-edit.png",
+    "dir": "file-center",
+    "route": "/file-manager/file-storage",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/050.文件中心/030.文件信息编辑与别名码.md",
+    "zhImage": "/images/file-center/08-expire-days.png",
+    "image": "/images-en/file-center/08-expire-days.png",
+    "dir": "file-center",
+    "route": "/file-manager/file-storage",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/050.文件中心/010.文件中心总览.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/050.文件中心/010.文件中心总览.md",
+    "zhImage": "/images/file-center/01-file-list.png",
+    "image": "/images-en/file-center/01-file-list.png",
+    "dir": "file-center",
+    "route": "/file-manager/file-storage",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/050.文件中心/010.文件中心总览.md",
+    "zhImage": "/images/file-center/05-release-task-list.png",
+    "image": "/images-en/file-center/05-release-task-list.png",
+    "dir": "file-center",
+    "route": "/file-manager/file-storage",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/050.文件中心/060.发布任务.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/050.文件中心/060.发布任务.md",
+    "zhImage": "/images/file-center/14-release-form.png",
+    "image": "/images-en/file-center/14-release-form.png",
+    "dir": "file-center",
+    "route": "/file-manager/file-storage",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/050.文件中心/060.发布任务.md",
+    "zhImage": "/images/file-center/05-release-task-list.png",
+    "image": "/images-en/file-center/05-release-task-list.png",
+    "dir": "file-center",
+    "route": "/file-manager/file-storage",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/050.文件中心/060.发布任务.md",
+    "zhImage": "/images/file-center/15-release-detail.png",
+    "image": "/images-en/file-center/15-release-detail.png",
+    "dir": "file-center",
+    "route": "/file-manager/file-storage",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/050.文件中心/060.发布任务.md",
+    "zhImage": "/images/file-center/16-release-template.png",
+    "image": "/images-en/file-center/16-release-template.png",
+    "dir": "file-center",
+    "route": "/file-manager/file-storage",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/035.资产管理/60.脚本库.md",
+  "items": [
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/60.脚本库.md",
+    "zhImage": "/images/assets/script-library/list.png",
+    "image": "/images-en/assets/script-library/list.png",
+    "dir": "assets",
+    "route": "/system/assets/script-library",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/60.脚本库.md",
+    "zhImage": "/images/assets/script-library/edit.png",
+    "image": "/images-en/assets/script-library/edit.png",
+    "dir": "assets",
+    "route": "/system/assets/script-library",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/035.资产管理/18.机器自由脚本.md",
+  "items": [
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/18.机器自由脚本.md",
+    "zhImage": "/images/assets/machine/free-script.png",
+    "image": "/images-en/assets/machine/free-script.png",
+    "dir": "assets",
+    "route": "/system/assets/machine-list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/035.资产管理/20.SSH资产.md",
+  "items": [
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/20.SSH资产.md",
+    "zhImage": "/images/assets/ssh/image-2.png",
+    "image": "/images-en/assets/ssh/image-2.png",
+    "dir": "assets",
+    "route": "/ssh",
+    "width": 2920,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/20.SSH资产.md",
+    "zhImage": "/images/assets/ssh/image.png",
+    "image": "/images-en/assets/ssh/image.png",
+    "dir": "assets",
+    "route": "/ssh",
+    "width": 2924,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/20.SSH资产.md",
+    "zhImage": "/images/assets/ssh/image-1.png",
+    "image": "/images-en/assets/ssh/image-1.png",
+    "dir": "assets",
+    "route": "/ssh",
+    "width": 2900,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/20.SSH资产.md",
+    "zhImage": "/images/assets/ssh/edit.png",
+    "image": "/images-en/assets/ssh/edit.png",
+    "dir": "assets",
+    "route": "/ssh",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/035.资产管理/20.SSH资产.md",
+    "zhImage": "/images/error/b06b6e7c6679216b867554635b81355.jpg",
+    "image": "/images-en/error/b06b6e7c6679216b867554635b81355.jpg",
+    "dir": "error",
+    "route": "/system/log",
+    "width": 814,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/20.SSH资产.md",
+    "zhImage": "/images/assets/ssh/image-3.png",
+    "image": "/images-en/assets/ssh/image-3.png",
+    "dir": "assets",
+    "route": "/ssh",
+    "width": 2908,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/20.SSH资产.md",
+    "zhImage": "/images/assets/ssh/image-4.png",
+    "image": "/images-en/assets/ssh/image-4.png",
+    "dir": "assets",
+    "route": "/ssh",
+    "width": 2904,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/20.SSH资产.md",
+    "zhImage": "/images/assets/ssh/image-5.png",
+    "image": "/images-en/assets/ssh/image-5.png",
+    "dir": "assets",
+    "route": "/ssh",
+    "width": 2920,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/20.SSH资产.md",
+    "zhImage": "/images/assets/ssh/image-6.png",
+    "image": "/images-en/assets/ssh/image-6.png",
+    "dir": "assets",
+    "route": "/ssh",
+    "width": 2918,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/20.SSH资产.md",
+    "zhImage": "/images/assets/ssh/image-7.png",
+    "image": "/images-en/assets/ssh/image-7.png",
+    "dir": "assets",
+    "route": "/ssh",
+    "width": 2906,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/20.SSH资产.md",
+    "zhImage": "/images/assets/ssh/image-8.png",
+    "image": "/images-en/assets/ssh/image-8.png",
+    "dir": "assets",
+    "route": "/ssh",
+    "width": 2922,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/20.SSH资产.md",
+    "zhImage": "/images/assets/ssh/image-9.png",
+    "image": "/images-en/assets/ssh/image-9.png",
+    "dir": "assets",
+    "route": "/ssh",
+    "width": 2924,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/20.SSH资产.md",
+    "zhImage": "/images/assets/ssh/image-10.png",
+    "image": "/images-en/assets/ssh/image-10.png",
+    "dir": "assets",
+    "route": "/ssh",
+    "width": 2918,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/20.SSH资产.md",
+    "zhImage": "/images/assets/ssh/image-11.png",
+    "image": "/images-en/assets/ssh/image-11.png",
+    "dir": "assets",
+    "route": "/ssh",
+    "width": 2920,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/20.SSH资产.md",
+    "zhImage": "/images/assets/whitelist/06-channels.png",
+    "image": "/images-en/assets/whitelist/06-channels.png",
+    "dir": "assets",
+    "route": "/system/assets/whitelist",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/20.SSH资产.md",
+    "zhImage": "/images/assets/ssh/image-14.png",
+    "image": "/images-en/assets/ssh/image-14.png",
+    "dir": "assets",
+    "route": "/ssh",
+    "width": 2938,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/20.SSH资产.md",
+    "zhImage": "/images/assets/ssh/image-15.png",
+    "image": "/images-en/assets/ssh/image-15.png",
+    "dir": "assets",
+    "route": "/ssh",
+    "width": 2932,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/20.SSH资产.md",
+    "zhImage": "/images/assets/ssh/image-16.png",
+    "image": "/images-en/assets/ssh/image-16.png",
+    "dir": "assets",
+    "route": "/ssh",
+    "width": 2916,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/20.SSH资产.md",
+    "zhImage": "/images/assets/ssh/image-17.png",
+    "image": "/images-en/assets/ssh/image-17.png",
+    "dir": "assets",
+    "route": "/ssh",
+    "width": 2926,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/20.SSH资产.md",
+    "zhImage": "/images/assets/ssh/image-18.png",
+    "image": "/images-en/assets/ssh/image-18.png",
+    "dir": "assets",
+    "route": "/ssh",
+    "width": 1884,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/20.SSH资产.md",
+    "zhImage": "/images/assets/ssh/image2.png",
+    "image": "/images-en/assets/ssh/image2.png",
+    "dir": "assets",
+    "route": "/ssh",
+    "width": 2940,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/20.SSH资产.md",
+    "zhImage": "/images/assets/ssh/image2-1.png",
+    "image": "/images-en/assets/ssh/image2-1.png",
+    "dir": "assets",
+    "route": "/ssh",
+    "width": 2944,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/20.SSH资产.md",
+    "zhImage": "/images/assets/ssh/image2-2.png",
+    "image": "/images-en/assets/ssh/image2-2.png",
+    "dir": "assets",
+    "route": "/ssh",
+    "width": 2928,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/20.SSH资产.md",
+    "zhImage": "/images/assets/ssh/image2-3.png",
+    "image": "/images-en/assets/ssh/image2-3.png",
+    "dir": "assets",
+    "route": "/ssh",
+    "width": 2924,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/20.SSH资产.md",
+    "zhImage": "/images/assets/ssh/image2-4.png",
+    "image": "/images-en/assets/ssh/image2-4.png",
+    "dir": "assets",
+    "route": "/ssh",
+    "width": 2912,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/20.SSH资产.md",
+    "zhImage": "/images/assets/ssh/image3.png",
+    "image": "/images-en/assets/ssh/image3.png",
+    "dir": "assets",
+    "route": "/ssh",
+    "width": 2934,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/20.SSH资产.md",
+    "zhImage": "/images/assets/ssh/image-19.png",
+    "image": "/images-en/assets/ssh/image-19.png",
+    "dir": "assets",
+    "route": "/ssh",
+    "width": 2924,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/035.资产管理/24.SSH监控与操作日志.md",
+  "items": [
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/24.SSH监控与操作日志.md",
+    "zhImage": "/images/assets/ssh/monitor-status.png",
+    "image": "/images-en/assets/ssh/monitor-status.png",
+    "dir": "assets",
+    "route": "/ssh",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/24.SSH监控与操作日志.md",
+    "zhImage": "/images/assets/ssh/operation-log.png",
+    "image": "/images-en/assets/ssh/operation-log.png",
+    "dir": "assets",
+    "route": "/ssh",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/035.资产管理/10.机器资产.md",
+  "items": [
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/10.机器资产.md",
+    "zhImage": "/images/assets/machine/list.png",
+    "image": "/images-en/assets/machine/list.png",
+    "dir": "assets",
+    "route": "/system/assets/machine-list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/10.机器资产.md",
+    "zhImage": "/images/assets/machine/edit.png",
+    "image": "/images-en/assets/machine/edit.png",
+    "dir": "assets",
+    "route": "/system/assets/machine-list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/10.机器资产.md",
+    "zhImage": "/images/assets/machine/batch-menu.png",
+    "image": "/images-en/assets/machine/batch-menu.png",
+    "dir": "assets",
+    "route": "/system/assets/machine-list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/10.机器资产.md",
+    "zhImage": "/images/assets/use/image.png",
+    "image": "/images-en/assets/use/image.png",
+    "dir": "assets",
+    "route": "/node/list",
+    "width": 2888,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/10.机器资产.md",
+    "zhImage": "/images/assets/use/image-2.png",
+    "image": "/images-en/assets/use/image-2.png",
+    "dir": "assets",
+    "route": "/node/list",
+    "width": 2916,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/10.机器资产.md",
+    "zhImage": "/images/assets/use/image-1.png",
+    "image": "/images-en/assets/use/image-1.png",
+    "dir": "assets",
+    "route": "/node/list",
+    "width": 2944,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/10.机器资产.md",
+    "zhImage": "/images/assets/use/image-3.png",
+    "image": "/images-en/assets/use/image-3.png",
+    "dir": "assets",
+    "route": "/node/list",
+    "width": 2938,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/10.机器资产.md",
+    "zhImage": "/images/assets/use/image-4.png",
+    "image": "/images-en/assets/use/image-4.png",
+    "dir": "assets",
+    "route": "/node/list",
+    "width": 2924,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/10.机器资产.md",
+    "zhImage": "/images/assets/use/image-5.png",
+    "image": "/images-en/assets/use/image-5.png",
+    "dir": "assets",
+    "route": "/node/list",
+    "width": 2942,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/10.机器资产.md",
+    "zhImage": "/images/assets/use/image-6.png",
+    "image": "/images-en/assets/use/image-6.png",
+    "dir": "assets",
+    "route": "/node/list",
+    "width": 2916,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/10.机器资产.md",
+    "zhImage": "/images/assets/use/image-7.png",
+    "image": "/images-en/assets/use/image-7.png",
+    "dir": "assets",
+    "route": "/node/list",
+    "width": 2932,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/10.机器资产.md",
+    "zhImage": "/images/assets/use/image-8.png",
+    "image": "/images-en/assets/use/image-8.png",
+    "dir": "assets",
+    "route": "/node/list",
+    "width": 2932,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/10.机器资产.md",
+    "zhImage": "/images/assets/use/image-9.png",
+    "image": "/images-en/assets/use/image-9.png",
+    "dir": "assets",
+    "route": "/node/list",
+    "width": 2934,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/10.机器资产.md",
+    "zhImage": "/images/assets/use/image-10.png",
+    "image": "/images-en/assets/use/image-10.png",
+    "dir": "assets",
+    "route": "/node/list",
+    "width": 2934,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/10.机器资产.md",
+    "zhImage": "/images/assets/use/image-11.png",
+    "image": "/images-en/assets/use/image-11.png",
+    "dir": "assets",
+    "route": "/node/list",
+    "width": 2938,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/10.机器资产.md",
+    "zhImage": "/images/assets/use/image-12.png",
+    "image": "/images-en/assets/use/image-12.png",
+    "dir": "assets",
+    "route": "/node/list",
+    "width": 2934,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/10.机器资产.md",
+    "zhImage": "/images/assets/use/image-13.png",
+    "image": "/images-en/assets/use/image-13.png",
+    "dir": "assets",
+    "route": "/node/list",
+    "width": 2932,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/10.机器资产.md",
+    "zhImage": "/images/assets/whitelist/07-machine-readonly.png",
+    "image": "/images-en/assets/whitelist/07-machine-readonly.png",
+    "dir": "assets",
+    "route": "/system/assets/whitelist",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/10.机器资产.md",
+    "zhImage": "/images/assets/use/image-15.png",
+    "image": "/images-en/assets/use/image-15.png",
+    "dir": "assets",
+    "route": "/node/list",
+    "width": 2938,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/10.机器资产.md",
+    "zhImage": "/images/assets/use/image-16.png",
+    "image": "/images-en/assets/use/image-16.png",
+    "dir": "assets",
+    "route": "/node/list",
+    "width": 2934,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/10.机器资产.md",
+    "zhImage": "/images/assets/use/image-17.png",
+    "image": "/images-en/assets/use/image-17.png",
+    "dir": "assets",
+    "route": "/node/list",
+    "width": 2928,
+    "status": "route-guess"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/035.资产管理/00.资产说明.md",
+  "items": [
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/00.资产说明.md",
+    "zhImage": "/images/assets/machine/menu.png",
+    "image": "/images-en/assets/machine/menu.png",
+    "dir": "assets",
+    "route": "/system/assets/machine-list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/035.资产管理/22.SSH导入导出与批量分配.md",
+  "items": [
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/22.SSH导入导出与批量分配.md",
+    "zhImage": "/images/assets/ssh/list.png",
+    "image": "/images-en/assets/ssh/list.png",
+    "dir": "assets",
+    "route": "/ssh",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/22.SSH导入导出与批量分配.md",
+    "zhImage": "/images/assets/ssh/import.png",
+    "image": "/images-en/assets/ssh/import.png",
+    "dir": "assets",
+    "route": "/ssh",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/22.SSH导入导出与批量分配.md",
+    "zhImage": "/images/assets/ssh/batch-assign.png",
+    "image": "/images-en/assets/ssh/batch-assign.png",
+    "dir": "assets",
+    "route": "/ssh",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/035.资产管理/14.机器缓存监控与孤独数据.md",
+  "items": [
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/14.机器缓存监控与孤独数据.md",
+    "zhImage": "/images/assets/machine/cache.png",
+    "image": "/images-en/assets/machine/cache.png",
+    "dir": "assets",
+    "route": "/system/assets/machine-list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/14.机器缓存监控与孤独数据.md",
+    "zhImage": "/images/assets/machine/orphan.png",
+    "image": "/images-en/assets/machine/orphan.png",
+    "dir": "assets",
+    "route": "/system/assets/machine-list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/035.资产管理/50.共享仓库.md",
+  "items": [
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/50.共享仓库.md",
+    "zhImage": "/images/assets/repository/share.png",
+    "image": "/images-en/assets/repository/share.png",
+    "dir": "assets",
+    "route": "/repository/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/50.共享仓库.md",
+    "zhImage": "/images/assets/repository/list.png",
+    "image": "/images-en/assets/repository/list.png",
+    "dir": "assets",
+    "route": "/repository/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/50.共享仓库.md",
+    "zhImage": "/images/assets/repository/relation.png",
+    "image": "/images-en/assets/repository/relation.png",
+    "dir": "assets",
+    "route": "/repository/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/035.资产管理/16.机器系统配置与系统日志.md",
+  "items": [
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/16.机器系统配置与系统日志.md",
+    "zhImage": "/images/assets/machine/config.png",
+    "image": "/images-en/assets/machine/config.png",
+    "dir": "assets",
+    "route": "/system/assets/machine-list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/16.机器系统配置与系统日志.md",
+    "zhImage": "/images/assets/machine/log.png",
+    "image": "/images-en/assets/machine/log.png",
+    "dir": "assets",
+    "route": "/system/assets/machine-list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/035.资产管理/12.机器详情与监控.md",
+  "items": [
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/12.机器详情与监控.md",
+    "zhImage": "/images/assets/machine/detail-basic.png",
+    "image": "/images-en/assets/machine/detail-basic.png",
+    "dir": "assets",
+    "route": "/system/assets/machine-list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/12.机器详情与监控.md",
+    "zhImage": "/images/assets/machine/detail-trend.png",
+    "image": "/images-en/assets/machine/detail-trend.png",
+    "dir": "assets",
+    "route": "/system/assets/machine-list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/12.机器详情与监控.md",
+    "zhImage": "/images/assets/machine/detail-process.png",
+    "image": "/images-en/assets/machine/detail-process.png",
+    "dir": "assets",
+    "route": "/system/assets/machine-list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/12.机器详情与监控.md",
+    "zhImage": "/images/assets/machine/detail-disk.png",
+    "image": "/images-en/assets/machine/detail-disk.png",
+    "dir": "assets",
+    "route": "/system/assets/machine-list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/035.资产管理/40.FTP资产/00.新增FTP.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/035.资产管理/40.FTP资产/00.新增FTP.md",
+    "zhImage": "/images/guide/34-ftp-list.png",
+    "image": "/images-en/guide/34-ftp-list.png",
+    "dir": "guide",
+    "route": "/overview",
+    "width": 1440,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/035.资产管理/40.FTP资产/00.新增FTP.md",
+    "zhImage": "/images/guide/35-ftp-add.png",
+    "image": "/images-en/guide/35-ftp-add.png",
+    "dir": "guide",
+    "route": "/overview",
+    "width": 1440,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/40.FTP资产/00.新增FTP.md",
+    "zhImage": "/images/assets/ftp/add.png",
+    "image": "/images-en/assets/ftp/add.png",
+    "dir": "assets",
+    "route": "/ftp",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/035.资产管理/40.FTP资产/00.新增FTP.md",
+    "zhImage": "/images/guide/36-ftp-workspace.png",
+    "image": "/images-en/guide/36-ftp-workspace.png",
+    "dir": "guide",
+    "route": "/overview",
+    "width": 1440,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/40.FTP资产/00.新增FTP.md",
+    "zhImage": "/images/assets/ftp/list.png",
+    "image": "/images-en/assets/ftp/list.png",
+    "dir": "assets",
+    "route": "/ftp",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/035.资产管理/40.FTP资产/10.授权与文件管理.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/035.资产管理/40.FTP资产/10.授权与文件管理.md",
+    "zhImage": "/images/guide/36-ftp-workspace.png",
+    "image": "/images-en/guide/36-ftp-workspace.png",
+    "dir": "guide",
+    "route": "/overview",
+    "width": 1440,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/40.FTP资产/10.授权与文件管理.md",
+    "zhImage": "/images/assets/ftp/file-manage.png",
+    "image": "/images-en/assets/ftp/file-manage.png",
+    "dir": "assets",
+    "route": "/ftp",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md",
+  "items": [
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md",
+    "zhImage": "/images/assets/docker/swarm-m/image.png",
+    "image": "/images-en/assets/docker/swarm-m/image.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2956,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md",
+    "zhImage": "/images/assets/docker/swarm-m/image-1.png",
+    "image": "/images-en/assets/docker/swarm-m/image-1.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2936,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md",
+    "zhImage": "/images/assets/docker/swarm-m/image-2.png",
+    "image": "/images-en/assets/docker/swarm-m/image-2.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2946,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md",
+    "zhImage": "/images/assets/docker/swarm-m/image-3.png",
+    "image": "/images-en/assets/docker/swarm-m/image-3.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2930,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md",
+    "zhImage": "/images/assets/docker/swarm-m/image-4.png",
+    "image": "/images-en/assets/docker/swarm-m/image-4.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2934,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md",
+    "zhImage": "/images/assets/docker/swarm-m/image-5.png",
+    "image": "/images-en/assets/docker/swarm-m/image-5.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2932,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md",
+    "zhImage": "/images/assets/docker/swarm-m/image-6.png",
+    "image": "/images-en/assets/docker/swarm-m/image-6.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2936,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md",
+    "zhImage": "/images/assets/docker/swarm-m/image-7.png",
+    "image": "/images-en/assets/docker/swarm-m/image-7.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2940,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md",
+    "zhImage": "/images/assets/docker/swarm-m/image-8.png",
+    "image": "/images-en/assets/docker/swarm-m/image-8.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2936,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md",
+    "zhImage": "/images/assets/docker/swarm-m/image-9.png",
+    "image": "/images-en/assets/docker/swarm-m/image-9.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2940,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md",
+    "zhImage": "/images/assets/docker/swarm-m/image-10.png",
+    "image": "/images-en/assets/docker/swarm-m/image-10.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2938,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/10.Swarm管理.md",
+    "zhImage": "/images/assets/docker/swarm-m/image-11.png",
+    "image": "/images-en/assets/docker/swarm-m/image-11.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2942,
+    "status": "route-guess"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+  "items": [
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+    "zhImage": "/images/assets/docker/image.png",
+    "image": "/images-en/assets/docker/image.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2928,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+    "zhImage": "/images/assets/docker/image-4.png",
+    "image": "/images-en/assets/docker/image-4.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2926,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+    "zhImage": "/images/assets/docker/image-1.png",
+    "image": "/images-en/assets/docker/image-1.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2936,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+    "zhImage": "/images/assets/docker/image-2.png",
+    "image": "/images-en/assets/docker/image-2.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2934,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+    "zhImage": "/images/assets/docker/image-3.png",
+    "image": "/images-en/assets/docker/image-3.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2952,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+    "zhImage": "/images/assets/docker/image-5.png",
+    "image": "/images-en/assets/docker/image-5.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2938,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+    "zhImage": "/images/assets/docker/image-6.png",
+    "image": "/images-en/assets/docker/image-6.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2906,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+    "zhImage": "/images/assets/docker/image-7.png",
+    "image": "/images-en/assets/docker/image-7.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2930,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+    "zhImage": "/images/assets/docker/image-8.png",
+    "image": "/images-en/assets/docker/image-8.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2922,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+    "zhImage": "/images/assets/docker/image-9.png",
+    "image": "/images-en/assets/docker/image-9.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2936,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+    "zhImage": "/images/assets/docker/image-10.png",
+    "image": "/images-en/assets/docker/image-10.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2928,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+    "zhImage": "/images/assets/docker/image-11.png",
+    "image": "/images-en/assets/docker/image-11.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2924,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+    "zhImage": "/images/assets/ssh/image2-2.png",
+    "image": "/images-en/assets/ssh/image2-2.png",
+    "dir": "assets",
+    "route": "/ssh",
+    "width": 2928,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+    "zhImage": "/images/assets/docker/image-12.png",
+    "image": "/images-en/assets/docker/image-12.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2904,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+    "zhImage": "/images/assets/docker/image-13.png",
+    "image": "/images-en/assets/docker/image-13.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2926,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+    "zhImage": "/images/assets/docker/console/image-14.png",
+    "image": "/images-en/assets/docker/console/image-14.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2916,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+    "zhImage": "/images/assets/docker/image4.png",
+    "image": "/images-en/assets/docker/image4.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2930,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/00.新增Docker.md",
+    "zhImage": "/images/assets/docker/image4-1.png",
+    "image": "/images-en/assets/docker/image4-1.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2946,
+    "status": "route-guess"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md",
+  "items": [
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md",
+    "zhImage": "/images/assets/docker/swarm-console/image.png",
+    "image": "/images-en/assets/docker/swarm-console/image.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2932,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md",
+    "zhImage": "/images/assets/docker/swarm-console/image-1.png",
+    "image": "/images-en/assets/docker/swarm-console/image-1.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2944,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md",
+    "zhImage": "/images/assets/docker/swarm-console/image-2.png",
+    "image": "/images-en/assets/docker/swarm-console/image-2.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2938,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md",
+    "zhImage": "/images/assets/docker/swarm-console/image-3.png",
+    "image": "/images-en/assets/docker/swarm-console/image-3.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2956,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md",
+    "zhImage": "/images/assets/docker/swarm-console/image-4.png",
+    "image": "/images-en/assets/docker/swarm-console/image-4.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2938,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md",
+    "zhImage": "/images/assets/docker/swarm-console/image-5.png",
+    "image": "/images-en/assets/docker/swarm-console/image-5.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2946,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md",
+    "zhImage": "/images/assets/docker/swarm-console/image-6.png",
+    "image": "/images-en/assets/docker/swarm-console/image-6.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2934,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md",
+    "zhImage": "/images/assets/docker/swarm-services.png",
+    "image": "/images-en/assets/docker/swarm-services.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 1600,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md",
+    "zhImage": "/images/assets/docker/swarm-service-edit.png",
+    "image": "/images-en/assets/docker/swarm-service-edit.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 1600,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md",
+    "zhImage": "/images/assets/docker/swarm-console/image-7.png",
+    "image": "/images-en/assets/docker/swarm-console/image-7.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2950,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md",
+    "zhImage": "/images/assets/docker/swarm-console/image-8.png",
+    "image": "/images-en/assets/docker/swarm-console/image-8.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2934,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md",
+    "zhImage": "/images/assets/docker/swarm-console/image-9.png",
+    "image": "/images-en/assets/docker/swarm-console/image-9.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2928,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md",
+    "zhImage": "/images/assets/docker/swarm-console/image-10.png",
+    "image": "/images-en/assets/docker/swarm-console/image-10.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2944,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md",
+    "zhImage": "/images/assets/docker/swarm-tasks.png",
+    "image": "/images-en/assets/docker/swarm-tasks.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 1600,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md",
+    "zhImage": "/images/assets/docker/swarm-console/image-11.png",
+    "image": "/images-en/assets/docker/swarm-console/image-11.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2908,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/14.Swarm控制台.md",
+    "zhImage": "/images/assets/docker/swarm-console/image-12.png",
+    "image": "/images-en/assets/docker/swarm-console/image-12.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2942,
+    "status": "route-guess"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/035.资产管理/30.Docker资产/20.分配Docker.md",
+  "items": [
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/20.分配Docker.md",
+    "zhImage": "/images/assets/docker/list.png",
+    "image": "/images-en/assets/docker/list.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 1600,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/20.分配Docker.md",
+    "zhImage": "/images/assets/docker/batch-assign.png",
+    "image": "/images-en/assets/docker/batch-assign.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 1600,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/20.分配Docker.md",
+    "zhImage": "/images/assets/docker/delete-confirm.png",
+    "image": "/images-en/assets/docker/delete-confirm.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 1600,
+    "status": "route-guess"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+  "items": [
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+    "zhImage": "/images/assets/docker/console/image.png",
+    "image": "/images-en/assets/docker/console/image.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2924,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+    "zhImage": "/images/assets/docker/console/image-1.png",
+    "image": "/images-en/assets/docker/console/image-1.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2944,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+    "zhImage": "/images/assets/docker/console/image-2.png",
+    "image": "/images-en/assets/docker/console/image-2.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2946,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+    "zhImage": "/images/assets/docker/console/image-3.png",
+    "image": "/images-en/assets/docker/console/image-3.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2932,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+    "zhImage": "/images/assets/docker/console/image-4.png",
+    "image": "/images-en/assets/docker/console/image-4.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2934,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+    "zhImage": "/images/assets/docker/console/image-5.png",
+    "image": "/images-en/assets/docker/console/image-5.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2934,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+    "zhImage": "/images/assets/docker/console/image-6.png",
+    "image": "/images-en/assets/docker/console/image-6.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2906,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+    "zhImage": "/images/assets/docker/console/image-7.png",
+    "image": "/images-en/assets/docker/console/image-7.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2940,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+    "zhImage": "/images/assets/docker/console/image-8.png",
+    "image": "/images-en/assets/docker/console/image-8.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2938,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+    "zhImage": "/images/assets/docker/console/image-9.png",
+    "image": "/images-en/assets/docker/console/image-9.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2934,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+    "zhImage": "/images/assets/docker/console/image-10.png",
+    "image": "/images-en/assets/docker/console/image-10.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2938,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+    "zhImage": "/images/assets/docker/console/image-11.png",
+    "image": "/images-en/assets/docker/console/image-11.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2940,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+    "zhImage": "/images/assets/docker/console/image-12.png",
+    "image": "/images-en/assets/docker/console/image-12.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2934,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+    "zhImage": "/images/assets/docker/console/image-13.png",
+    "image": "/images-en/assets/docker/console/image-13.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2944,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+    "zhImage": "/images/assets/docker/console/image-15.png",
+    "image": "/images-en/assets/docker/console/image-15.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2934,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+    "zhImage": "/images/assets/docker/console/image-16.png",
+    "image": "/images-en/assets/docker/console/image-16.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2942,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+    "zhImage": "/images/assets/docker/console/image-17.png",
+    "image": "/images-en/assets/docker/console/image-17.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2940,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+    "zhImage": "/images/assets/docker/console/image-18.png",
+    "image": "/images-en/assets/docker/console/image-18.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2930,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+    "zhImage": "/images/assets/docker/console/image-19.png",
+    "image": "/images-en/assets/docker/console/image-19.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2934,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+    "zhImage": "/images/assets/docker/console/image-20.png",
+    "image": "/images-en/assets/docker/console/image-20.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2938,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+    "zhImage": "/images/assets/docker/console/image-21.png",
+    "image": "/images-en/assets/docker/console/image-21.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2936,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+    "zhImage": "/images/assets/docker/console/image-22.png",
+    "image": "/images-en/assets/docker/console/image-22.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2934,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+    "zhImage": "/images/assets/docker/console/image-23.png",
+    "image": "/images-en/assets/docker/console/image-23.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2938,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+    "zhImage": "/images/assets/docker/console/image-24.png",
+    "image": "/images-en/assets/docker/console/image-24.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2940,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+    "zhImage": "/images/assets/docker/console/image-25.png",
+    "image": "/images-en/assets/docker/console/image-25.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2948,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+    "zhImage": "/images/assets/docker/console/image-26.png",
+    "image": "/images-en/assets/docker/console/image-26.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2928,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+    "zhImage": "/images/assets/docker/console/image-27.png",
+    "image": "/images-en/assets/docker/console/image-27.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2744,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+    "zhImage": "/images/assets/docker/console/image-28.png",
+    "image": "/images-en/assets/docker/console/image-28.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2942,
+    "status": "route-guess"
+   },
+   {
+    "confidence": "asset-sub-loose",
+    "doc": "docs/文档/035.资产管理/30.Docker资产/05.Docker控制台.md",
+    "zhImage": "/images/assets/docker/console/image-29.png",
+    "image": "/images-en/assets/docker/console/image-29.png",
+    "dir": "assets",
+    "route": "/docker/list",
+    "width": 2928,
+    "status": "route-guess"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/100.DSL说明/10.常见问题.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/100.DSL说明/10.常见问题.md",
+    "zhImage": "/images/dsl/10-dsl-form-config.png",
+    "image": "/images-en/dsl/10-dsl-form-config.png",
+    "dir": "dsl",
+    "route": "/node/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/100.DSL说明/00.介绍.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/100.DSL说明/00.介绍.md",
+    "zhImage": "/images/guide/37-dsl-project-form.png",
+    "image": "/images-en/guide/37-dsl-project-form.png",
+    "dir": "guide",
+    "route": "/overview",
+    "width": 1440,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/100.DSL说明/00.介绍.md",
+    "zhImage": "/images/guide/38-dsl-example-tab.png",
+    "image": "/images-en/guide/38-dsl-example-tab.png",
+    "dir": "guide",
+    "route": "/overview",
+    "width": 1440,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/100.DSL说明/15.DSL项目结构与示例字段对照.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/100.DSL说明/15.DSL项目结构与示例字段对照.md",
+    "zhImage": "/images/dsl/project.png",
+    "image": "/images-en/dsl/project.png",
+    "dir": "dsl",
+    "route": "/node/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/100.DSL说明/10.配置示例/03.DOCKER_DSL.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/100.DSL说明/10.配置示例/03.DOCKER_DSL.md",
+    "zhImage": "/images/build-docs/03-wizard-container.png",
+    "image": "/images-en/build-docs/03-wizard-container.png",
+    "dir": "build-docs",
+    "route": "/build/list-info",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/100.DSL说明/10.配置示例/02.DSL-python.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/100.DSL说明/10.配置示例/02.DSL-python.md",
+    "zhImage": "/images/dsl/11-dsl-example-tab.png",
+    "image": "/images-en/dsl/11-dsl-example-tab.png",
+    "dir": "dsl",
+    "route": "/node/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/100.DSL说明/10.配置示例/01.DSL-java.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/100.DSL说明/10.配置示例/01.DSL-java.md",
+    "zhImage": "/images/dsl/11-dsl-example-tab.png",
+    "image": "/images-en/dsl/11-dsl-example-tab.png",
+    "dir": "dsl",
+    "route": "/node/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/012.备份&升级/010.备份数据.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/012.备份&升级/010.备份数据.md",
+    "zhImage": "/images/backup/list.png",
+    "image": "/images-en/backup/list.png",
+    "dir": "backup",
+    "route": "/system/backup",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/012.备份&升级/08.升级版本.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/012.备份&升级/08.升级版本.md",
+    "zhImage": "/images/upgrade/261a7e7fcd924989b4371c42f9bb167f.png",
+    "image": "/images-en/upgrade/261a7e7fcd924989b4371c42f9bb167f.png",
+    "dir": "upgrade",
+    "route": "/system/upgrade",
+    "width": 2345,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/012.备份&升级/08.升级版本.md",
+    "zhImage": "/images/upgrade/4b5f730a6f01433c8a1b4b4ce5273b7a.png",
+    "image": "/images-en/upgrade/4b5f730a6f01433c8a1b4b4ce5273b7a.png",
+    "dir": "upgrade",
+    "route": "/system/upgrade",
+    "width": 2337,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/012.备份&升级/08.升级版本.md",
+    "zhImage": "/images/upgrade/7adc360314964406ac5bdd1e38ba223f.png",
+    "image": "/images-en/upgrade/7adc360314964406ac5bdd1e38ba223f.png",
+    "dir": "upgrade",
+    "route": "/system/upgrade",
+    "width": 2341,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/012.备份&升级/08.升级版本.md",
+    "zhImage": "/images/upgrade/beb74d540d1049c8be42ff11cc4733e3.png",
+    "image": "/images-en/upgrade/beb74d540d1049c8be42ff11cc4733e3.png",
+    "dir": "upgrade",
+    "route": "/system/upgrade",
+    "width": 2894,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/012.备份&升级/08.升级版本.md",
+    "zhImage": "/images/upgrade/7a36bf5b33f547e3b952e80637d7ef16.png",
+    "image": "/images-en/upgrade/7a36bf5b33f547e3b952e80637d7ef16.png",
+    "dir": "upgrade",
+    "route": "/system/upgrade",
+    "width": 2886,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/012.备份&升级/08.升级版本.md",
+    "zhImage": "/images/upgrade/b6c61603d8a24d4abadc687222f9565c.png",
+    "image": "/images-en/upgrade/b6c61603d8a24d4abadc687222f9565c.png",
+    "dir": "upgrade",
+    "route": "/system/upgrade",
+    "width": 2890,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/012.备份&升级/08.升级版本.md",
+    "zhImage": "/images/upgrade/29a8469119534aaeb06b52594dc73d4c.png",
+    "image": "/images-en/upgrade/29a8469119534aaeb06b52594dc73d4c.png",
+    "dir": "upgrade",
+    "route": "/system/upgrade",
+    "width": 2881,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/012.备份&升级/08.升级版本.md",
+    "zhImage": "/images/backup/upgrade.png",
+    "image": "/images-en/backup/upgrade.png",
+    "dir": "backup",
+    "route": "/system/backup",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/012.备份&升级/020.数据库管理/030.数据库备份与还原.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/012.备份&升级/020.数据库管理/030.数据库备份与还原.md",
+    "zhImage": "/images/backup/list.png",
+    "image": "/images-en/backup/list.png",
+    "dir": "backup",
+    "route": "/system/backup",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/012.备份&升级/020.数据库管理/030.数据库备份与还原.md",
+    "zhImage": "/images/backup/create.png",
+    "image": "/images-en/backup/create.png",
+    "dir": "backup",
+    "route": "/system/backup",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/012.备份&升级/020.数据库管理/020.数据库管理.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/012.备份&升级/020.数据库管理/020.数据库管理.md",
+    "zhImage": "/images/databases/25069897d46ff5c3651174fa515126ee.png",
+    "image": "/images-en/databases/25069897d46ff5c3651174fa515126ee.png",
+    "dir": "databases",
+    "route": "/system/backup",
+    "width": 1465,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/012.备份&升级/020.数据库管理/020.数据库管理.md",
+    "zhImage": "/images/databases/d0c1a7cee889df14ae49cc4657f55346.png",
+    "image": "/images-en/databases/d0c1a7cee889df14ae49cc4657f55346.png",
+    "dir": "databases",
+    "route": "/system/backup",
+    "width": 2942,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/012.备份&升级/020.数据库管理/020.数据库管理.md",
+    "zhImage": "/images/databases/8c2168f4e7e3c0b01fa875a941a81610.png",
+    "image": "/images-en/databases/8c2168f4e7e3c0b01fa875a941a81610.png",
+    "dir": "databases",
+    "route": "/system/backup",
+    "width": 2918,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/012.备份&升级/020.数据库管理/020.数据库管理.md",
+    "zhImage": "/images/databases/54d6de04ec767ad414cb2fa8bcbcb5ac.png",
+    "image": "/images-en/databases/54d6de04ec767ad414cb2fa8bcbcb5ac.png",
+    "dir": "databases",
+    "route": "/system/backup",
+    "width": 2924,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/070.触发器与开放接口/040.开放接口-脚本与命令.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/070.触发器与开放接口/040.开放接口-脚本与命令.md",
+    "zhImage": "/images/openapi/script-trigger-dialog.png",
+    "image": "/images-en/openapi/script-trigger-dialog.png",
+    "dir": "openapi",
+    "route": "/system/config",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/070.触发器与开放接口/050.开放接口-项目与SSH项目.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/070.触发器与开放接口/050.开放接口-项目与SSH项目.md",
+    "zhImage": "/images/openapi/build-trigger-dialog.png",
+    "image": "/images-en/openapi/build-trigger-dialog.png",
+    "dir": "openapi",
+    "route": "/system/config",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/070.触发器与开放接口/010.触发器与开放接口总览.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/070.触发器与开放接口/010.触发器与开放接口总览.md",
+    "zhImage": "/images/openapi/trigger-manage.png",
+    "image": "/images-en/openapi/trigger-manage.png",
+    "dir": "openapi",
+    "route": "/system/config",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/070.触发器与开放接口/030.开放接口-构建与流水线.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/070.触发器与开放接口/030.开放接口-构建与流水线.md",
+    "zhImage": "/images/openapi/build-trigger-dialog.png",
+    "image": "/images-en/openapi/build-trigger-dialog.png",
+    "dir": "openapi",
+    "route": "/system/config",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/070.触发器与开放接口/070.开放接口错误码与排查.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/070.触发器与开放接口/070.开放接口错误码与排查.md",
+    "zhImage": "/images/openapi/trigger-manage.png",
+    "image": "/images-en/openapi/trigger-manage.png",
+    "dir": "openapi",
+    "route": "/system/config",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/070.触发器与开放接口/060.开放接口-变量备份与文件下载.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/070.触发器与开放接口/060.开放接口-变量备份与文件下载.md",
+    "zhImage": "/images/openapi/build-trigger-dialog.png",
+    "image": "/images-en/openapi/build-trigger-dialog.png",
+    "dir": "openapi",
+    "route": "/system/config",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/070.触发器与开放接口/020.触发器地址与Token管理.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/070.触发器与开放接口/020.触发器地址与Token管理.md",
+    "zhImage": "/images/openapi/trigger-manage.png",
+    "image": "/images-en/openapi/trigger-manage.png",
+    "dir": "openapi",
+    "route": "/system/config",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/200.常见问题/199.更多问题.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/200.常见问题/199.更多问题.md",
+    "zhImage": "/images/error/32bit.jpg",
+    "image": "/images-en/error/32bit.jpg",
+    "dir": "error",
+    "route": "/system/log",
+    "width": 988,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/200.常见问题/199.更多问题.md",
+    "zhImage": "/images/error/can't-open-socket-file.jpg",
+    "image": "/images-en/error/can't-open-socket-file.jpg",
+    "dir": "error",
+    "route": "/system/log",
+    "width": 1295,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/200.常见问题/199.更多问题.md",
+    "zhImage": "/images/error/jdk-ssl-err.png",
+    "image": "/images-en/error/jdk-ssl-err.png",
+    "dir": "error",
+    "route": "/system/log",
+    "width": 933,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/200.常见问题/199.更多问题.md",
+    "zhImage": "/images/error/b06b6e7c6679216b867554635b81355.jpg",
+    "image": "/images-en/error/b06b6e7c6679216b867554635b81355.jpg",
+    "dir": "error",
+    "route": "/system/log",
+    "width": 814,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/200.常见问题/104.系统报错.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/200.常见问题/104.系统报错.md",
+    "zhImage": "/images/error/img.png",
+    "image": "/images-en/error/img.png",
+    "dir": "error",
+    "route": "/system/log",
+    "width": 821,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/01.安装使用/20.安装服务.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/01.安装使用/20.安装服务.md",
+    "zhImage": "/images/error/9fcb029728d52fec72789612659aeac750fd802e.png",
+    "image": "/images-en/error/9fcb029728d52fec72789612659aeac750fd802e.png",
+    "dir": "error",
+    "route": "/system/log",
+    "width": 2918,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/01.安装使用/30.开始使用/001.如何访问.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/01.安装使用/30.开始使用/001.如何访问.md",
+    "zhImage": "/images/install/01-login.png",
+    "image": "/images-en/install/01-login.png",
+    "dir": "install",
+    "route": "/install",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/040.节点&项目/035.项目文件管理.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/040.节点&项目/035.项目文件管理.md",
+    "zhImage": "/images/node-project/08-project-file.png",
+    "image": "/images-en/node-project/08-project-file.png",
+    "dir": "node-project",
+    "route": "/node/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/040.节点&项目/025.项目控制台与日志.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/040.节点&项目/025.项目控制台与日志.md",
+    "zhImage": "/images/node-project/07-project-console.png",
+    "image": "/images-en/node-project/07-project-console.png",
+    "dir": "node-project",
+    "route": "/node/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/040.节点&项目/025.项目控制台与日志.md",
+    "zhImage": "/images/node-project/09-project-log.png",
+    "image": "/images-en/node-project/09-project-log.png",
+    "dir": "node-project",
+    "route": "/node/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/040.节点&项目/040.节点分发.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/040.节点&项目/040.节点分发.md",
+    "zhImage": "/images/node-project/11-dispatch-list.png",
+    "image": "/images-en/node-project/11-dispatch-list.png",
+    "dir": "node-project",
+    "route": "/node/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/040.节点&项目/040.节点分发.md",
+    "zhImage": "/images/node-project/16-dispatch-log.png",
+    "image": "/images-en/node-project/16-dispatch-log.png",
+    "dir": "node-project",
+    "route": "/node/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/040.节点&项目/045.分发文件发布.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/040.节点&项目/045.分发文件发布.md",
+    "zhImage": "/images/node-project/12-dispatch-start.png",
+    "image": "/images-en/node-project/12-dispatch-start.png",
+    "dir": "node-project",
+    "route": "/node/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/040.节点&项目/020.节点项目.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/040.节点&项目/020.节点项目.md",
+    "zhImage": "/images/node-project/04-project-list.png",
+    "image": "/images-en/node-project/04-project-list.png",
+    "dir": "node-project",
+    "route": "/node/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/040.节点&项目/020.节点项目.md",
+    "zhImage": "/images/node-project/04b-more-menu.png",
+    "image": "/images-en/node-project/04b-more-menu.png",
+    "dir": "node-project",
+    "route": "/node/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/040.节点&项目/020.节点项目.md",
+    "zhImage": "/images/node-project/05-project-add.png",
+    "image": "/images-en/node-project/05-project-add.png",
+    "dir": "node-project",
+    "route": "/node/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/040.节点&项目/020.节点项目.md",
+    "zhImage": "/images/node-project/06-project-add-dsl.png",
+    "image": "/images-en/node-project/06-project-add-dsl.png",
+    "dir": "node-project",
+    "route": "/node/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/040.节点&项目/010.逻辑节点.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/040.节点&项目/010.逻辑节点.md",
+    "zhImage": "/images/node-project/01-node-list.png",
+    "image": "/images-en/node-project/01-node-list.png",
+    "dir": "node-project",
+    "route": "/node/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/040.节点&项目/010.逻辑节点.md",
+    "zhImage": "/images/node-project/02-fast-install.png",
+    "image": "/images-en/node-project/02-fast-install.png",
+    "dir": "node-project",
+    "route": "/node/list",
+    "width": 1600,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/040.节点&项目/010.逻辑节点.md",
+    "zhImage": "/images/node-project/03-node-manage.png",
+    "image": "/images-en/node-project/03-node-manage.png",
+    "dir": "node-project",
+    "route": "/node/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/文档/040.节点&项目/030.节点脚本.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/文档/040.节点&项目/030.节点脚本.md",
+    "zhImage": "/images/node-project/10-node-script-list.png",
+    "image": "/images-en/node-project/10-node-script-list.png",
+    "dir": "node-project",
+    "route": "/node/list",
+    "width": 1600,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/实践案例/010.在线构建/9997.V2.9.X/0211.通过私人令牌导入仓库.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/实践案例/010.在线构建/9997.V2.9.X/0211.通过私人令牌导入仓库.md",
+    "zhImage": "/images/build/import.png",
+    "image": "/images-en/build/import.png",
+    "dir": "build",
+    "route": "/build/list-info",
+    "width": 1480,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/实践案例/010.在线构建/9997.V2.9.X/0211.通过私人令牌导入仓库.md",
+    "zhImage": "/images/build/import2.png",
+    "image": "/images-en/build/import2.png",
+    "dir": "build",
+    "route": "/build/list-info",
+    "width": 1504,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/实践案例/010.在线构建/9997.V2.9.X/0211.通过私人令牌导入仓库.md",
+    "zhImage": "/images/build/import3.png",
+    "image": "/images-en/build/import3.png",
+    "dir": "build",
+    "route": "/build/list-info",
+    "width": 1492,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/实践案例/010.在线构建/9997.V2.9.X/0211.通过私人令牌导入仓库.md",
+    "zhImage": "/images/build/create-token-gitee.png",
+    "image": "/images-en/build/create-token-gitee.png",
+    "dir": "build",
+    "route": "/build/list-info",
+    "width": 1220,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/实践案例/010.在线构建/9997.V2.9.X/0211.通过私人令牌导入仓库.md",
+    "zhImage": "/images/build/create-token-gitee2.png",
+    "image": "/images-en/build/create-token-gitee2.png",
+    "dir": "build",
+    "route": "/build/list-info",
+    "width": 972,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/实践案例/010.在线构建/9997.V2.9.X/0211.通过私人令牌导入仓库.md",
+    "zhImage": "/images/build/create-token-github3.png",
+    "image": "/images-en/build/create-token-github3.png",
+    "dir": "build",
+    "route": "/build/list-info",
+    "width": 1143,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/实践案例/010.在线构建/9997.V2.9.X/0211.通过私人令牌导入仓库.md",
+    "zhImage": "/images/build/create-token-gitlab.png",
+    "image": "/images-en/build/create-token-gitlab.png",
+    "dir": "build",
+    "route": "/build/list-info",
+    "width": 1903,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+    "zhImage": "/images/simple-solution-01/pic/image-20220614224953194.png",
+    "image": "/images-en/simple-solution-01/pic/image-20220614224953194.png",
+    "dir": "simple-solution-01",
+    "route": "/node/list",
+    "width": 2995,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+    "zhImage": "/images/simple-solution-01/pic/image-20220614231722150.png",
+    "image": "/images-en/simple-solution-01/pic/image-20220614231722150.png",
+    "dir": "simple-solution-01",
+    "route": "/node/list",
+    "width": 3306,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+    "zhImage": "/images/simple-solution-01/pic/image-20220614231941889.png",
+    "image": "/images-en/simple-solution-01/pic/image-20220614231941889.png",
+    "dir": "simple-solution-01",
+    "route": "/node/list",
+    "width": 3356,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+    "zhImage": "/images/simple-solution-01/pic/image-20220614232352909.png",
+    "image": "/images-en/simple-solution-01/pic/image-20220614232352909.png",
+    "dir": "simple-solution-01",
+    "route": "/node/list",
+    "width": 3348,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+    "zhImage": "/images/simple-solution-01/pic/image-20220615215035447.png",
+    "image": "/images-en/simple-solution-01/pic/image-20220615215035447.png",
+    "dir": "simple-solution-01",
+    "route": "/node/list",
+    "width": 3346,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+    "zhImage": "/images/simple-solution-01/pic/image-20220615215228148.png",
+    "image": "/images-en/simple-solution-01/pic/image-20220615215228148.png",
+    "dir": "simple-solution-01",
+    "route": "/node/list",
+    "width": 3310,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+    "zhImage": "/images/simple-solution-01/pic/image-20220615215335584.png",
+    "image": "/images-en/simple-solution-01/pic/image-20220615215335584.png",
+    "dir": "simple-solution-01",
+    "route": "/node/list",
+    "width": 3354,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+    "zhImage": "/images/simple-solution-01/pic/image-20220615215819628.png",
+    "image": "/images-en/simple-solution-01/pic/image-20220615215819628.png",
+    "dir": "simple-solution-01",
+    "route": "/node/list",
+    "width": 3358,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+    "zhImage": "/images/simple-solution-01/pic/image-20220615220200670.png",
+    "image": "/images-en/simple-solution-01/pic/image-20220615220200670.png",
+    "dir": "simple-solution-01",
+    "route": "/node/list",
+    "width": 3356,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+    "zhImage": "/images/simple-solution-01/pic/image-20220615222812949.png",
+    "image": "/images-en/simple-solution-01/pic/image-20220615222812949.png",
+    "dir": "simple-solution-01",
+    "route": "/node/list",
+    "width": 3354,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+    "zhImage": "/images/simple-solution-01/pic/image-20220615222931149.png",
+    "image": "/images-en/simple-solution-01/pic/image-20220615222931149.png",
+    "dir": "simple-solution-01",
+    "route": "/node/list",
+    "width": 3312,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+    "zhImage": "/images/simple-solution-01/pic/image-20220615223136196.png",
+    "image": "/images-en/simple-solution-01/pic/image-20220615223136196.png",
+    "dir": "simple-solution-01",
+    "route": "/node/list",
+    "width": 3358,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+    "zhImage": "/images/simple-solution-01/pic/image-20220615225311404.png",
+    "image": "/images-en/simple-solution-01/pic/image-20220615225311404.png",
+    "dir": "simple-solution-01",
+    "route": "/node/list",
+    "width": 3354,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+    "zhImage": "/images/simple-solution-01/pic/image-20220615225707700.png",
+    "image": "/images-en/simple-solution-01/pic/image-20220615225707700.png",
+    "dir": "simple-solution-01",
+    "route": "/node/list",
+    "width": 3348,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+    "zhImage": "/images/simple-solution-01/pic/image-20220615225925904.png",
+    "image": "/images-en/simple-solution-01/pic/image-20220615225925904.png",
+    "dir": "simple-solution-01",
+    "route": "/node/list",
+    "width": 3358,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+    "zhImage": "/images/simple-solution-01/pic/image-20220615231441921.png",
+    "image": "/images-en/simple-solution-01/pic/image-20220615231441921.png",
+    "dir": "simple-solution-01",
+    "route": "/node/list",
+    "width": 1615,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+    "zhImage": "/images/simple-solution-01/pic/image-20220615231943904.png",
+    "image": "/images-en/simple-solution-01/pic/image-20220615231943904.png",
+    "dir": "simple-solution-01",
+    "route": "/node/list",
+    "width": 3348,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+    "zhImage": "/images/simple-solution-01/pic/image-20220615232111198.png",
+    "image": "/images-en/simple-solution-01/pic/image-20220615232111198.png",
+    "dir": "simple-solution-01",
+    "route": "/node/list",
+    "width": 3358,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+    "zhImage": "/images/simple-solution-01/pic/image-20220615232431060.png",
+    "image": "/images-en/simple-solution-01/pic/image-20220615232431060.png",
+    "dir": "simple-solution-01",
+    "route": "/node/list",
+    "width": 3356,
+    "status": "route-inferred"
+   },
+   {
+    "confidence": "dir",
+    "doc": "docs/实践案例/009.解决方案/0090.simple-solution-01.md",
+    "zhImage": "/images/simple-solution-01/pic/image-20220615232908740.png",
+    "image": "/images-en/simple-solution-01/pic/image-20220615232908740.png",
+    "dir": "simple-solution-01",
+    "route": "/node/list",
+    "width": 2938,
+    "status": "route-inferred"
+   }
+  ]
+ },
+ {
+  "doc": "docs/实践案例/014.项目监控/0120.DSL 项目接口探活监控.md",
+  "items": [
+   {
+    "confidence": "dir",
+    "doc": "docs/实践案例/014.项目监控/0120.DSL 项目接口探活监控.md",
+    "zhImage": "/images/guide/24-monitor-add.png",
+    "image": "/images-en/guide/24-monitor-add.png",
+    "dir": "guide",
+    "route": "/overview",
+    "width": 1440,
+    "status": "route-inferred"
+   }
+  ]
+ }
+]

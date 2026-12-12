@@ -1,0 +1,75 @@
+# 双语文档门禁 —— 英文站源码检查 + 站点产物检查
+# 目的：任何一次改动只要破坏英文站（残留中文、permalink 冲突、缺图、hreflang 丢失、
+# 中文站被英文配置污染），CI 直接失败，避免问题合入 main 后才在线上发现。
+name: Docs bilingual checks
+
+on:
+  pull_request:
+    paths:
+      - 'docs/**'
+      - 'script/**'
+      - 'i18n/**'
+      - 'package.json'
+      - '.github/workflows/docs-en-check.yml'
+  push:
+    branches:
+      - main
+    paths:
+      - 'docs/**'
+      - 'script/**'
+      - 'i18n/**'
+      - 'package.json'
+      - '.github/workflows/docs-en-check.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    name: Source and site checks
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+          cache: 'npm'
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: npm ci || npm install
+
+      # 1) 英文源码门禁：front matter 五键、permalink 相对化、无 CJK/中文标点、
+      #    无中文站链接、图片存在且已登记、permalink 唯一、导航无缺页
+      - name: English source checks
+        run: |
+          python3 script/check-docs-en.py
+
+      # 2) 术语门禁：禁用译法 + CJK 残留（剥离代码块后检查）
+      - name: Terminology checks
+        run: node script/check-terms.mjs docs/en
+
+      # 3) 构建（lbuild 已内置 hreflang 注入）
+      - name: Build site
+        run: npm run lbuild
+
+      # 4) 站点门禁：中文站零回归、英文产物完整、hreflang、images-en、sitemap
+      - name: Site checks
+        run: python3 script/check-docs-site.py
+
+      - name: Upload build report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: docs-check-report
+          path: |
+            i18n/translation-backlog.md
+          retention-days: 7

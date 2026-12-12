@@ -1,0 +1,1303 @@
+{
+ "doc": "(draft)",
+ "images": [
+  {
+   "image": "/images-en/_baseline/root/my-workspace.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/my-workspace",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/root/overview.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/overview",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/node/node-list.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/node/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/docker/docker-list.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/docker/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/docker/docker-swarm.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/docker/swarm",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/node/node-search.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/node/search",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/node/node-script-all.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/node/script-all",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/script/script-script-list.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/script/script-list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/script/script-script-log.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/script/script-log",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/root/ssh.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/ssh",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/pipeline/pipeline-list.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/pipeline/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/root/ssh-project.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/ssh-project",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/ssh/ssh-command.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/ssh/command",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/ssh/ssh-command-log.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/ssh/command-log",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/ssh/ssh-session-list.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/ssh/session-list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/ssh/ssh-tunnel.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/ssh/tunnel",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/root/ftp.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/ftp",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/dispatch/dispatch-list.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/dispatch/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/dispatch/dispatch-log.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/dispatch/log",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/monitor/monitor-list.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/monitor/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/monitor/monitor-log.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/monitor/log",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/monitor/monitor-operate-log.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/monitor/operate-log",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/repository/repository-list.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/repository/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/build/build-list-info.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/build/list-info",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/build/build-history.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/build/history",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/dispatch/dispatch-white-list.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/dispatch/white-list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/script/script-env-list.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/script/env-list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/tools/tools-cron.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/tools/cron",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/tools/tools-network.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/tools/network",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/file-manager/file-manager-file-storage.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/file-manager/file-storage",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/file-manager/file-manager-release-task.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/file-manager/release-task",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/file-manager/file-manager-static-file-storage.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/file-manager/static-file-storage",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/certificate/certificate-list.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/certificate/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/system/system-overview.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/system/overview",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/system/system-assets-machine-list.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/system/assets/machine-list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/system/system-assets-whitelist.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/system/assets/whitelist",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/system/system-assets-ssh-list.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/system/assets/ssh-list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/system/system-assets-ftp-list.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/system/assets/ftp-list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/system/system-assets-docker-list.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/system/assets/docker-list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/system/system-assets-repository-list.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/system/assets/repository-list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/system/system-assets-script-library.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/system/assets/script-library",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/user/user-permission-group.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/user/permission-group",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/user/user-list.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/user/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/user/user-login-log.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/user/login-log",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/system/system-workspace.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/system/workspace",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/system/system-global-env.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/system/global-env",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/system/system-mail.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/system/mail",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/system/system-oauth-config.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/system/oauth-config",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/system/system-cache.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/system/cache",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/system/system-log.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/system/log",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/system/system-config.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/system/config",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/system/system-ext-config.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/system/ext-config",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/system/system-backup.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/system/backup",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/root/about.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/about",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/root/home.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/root/management.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/management",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/root/install.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/install",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/root/prohibit-access.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/prohibit-access",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  },
+  {
+   "image": "/images-en/_baseline/system/system-management.png",
+   "zhImage": null,
+   "kind": "ui",
+   "route": "/system/management",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "goto route",
+    "wait render"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 2500
+  }
+ ]
+}

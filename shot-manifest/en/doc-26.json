@@ -1,0 +1,216 @@
+{
+ "chapter": "文档/096.Docker运维",
+ "doc": "文档/096.Docker运维",
+ "images": [
+  {
+   "image": "/images-en/docker-ops/docker-list.png",
+   "zhImage": "/images/docker-ops/docker-list.png",
+   "kind": "ui",
+   "route": "/docker/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/096.Docker运维/010.Docker运维业务侧总览与Docker列表.md"
+  },
+  {
+   "image": "/images-en/docker-ops/images.png",
+   "zhImage": "/images/docker-ops/images.png",
+   "kind": "ui",
+   "route": "/docker/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/096.Docker运维/030.镜像与拉取日志.md"
+  },
+  {
+   "image": "/images-en/docker-ops/build-container.png",
+   "zhImage": "/images/docker-ops/build-container.png",
+   "kind": "ui",
+   "route": "/docker/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/096.Docker运维/040.创建与重建容器字段.md"
+  },
+  {
+   "image": "/images-en/docker-ops/container-list.png",
+   "zhImage": "/images/docker-ops/container-list.png",
+   "kind": "ui",
+   "route": "/docker/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/096.Docker运维/020.容器操作与日志终端.md"
+  },
+  {
+   "image": "/images-en/docker-ops/container-terminal.png",
+   "zhImage": "/images/docker-ops/container-terminal.png",
+   "kind": "ui",
+   "route": "/docker/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/096.Docker运维/020.容器操作与日志终端.md"
+  },
+  {
+   "image": "/images-en/docker-ops/swarm-service-log.png",
+   "zhImage": "/images/docker-ops/swarm-service-log.png",
+   "kind": "ui",
+   "route": "/docker/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/096.Docker运维/050.Swarm服务与任务.md"
+  },
+  {
+   "image": "/images-en/docker-ops/swarm-list.png",
+   "zhImage": "/images/docker-ops/swarm-list.png",
+   "kind": "ui",
+   "route": "/docker/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/096.Docker运维/050.Swarm服务与任务.md"
+  },
+  {
+   "image": "/images-en/docker-ops/swarm-service.png",
+   "zhImage": "/images/docker-ops/swarm-service.png",
+   "kind": "ui",
+   "route": "/docker/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/096.Docker运维/050.Swarm服务与任务.md"
+  },
+  {
+   "image": "/images-en/docker-ops/swarm-task.png",
+   "zhImage": "/images/docker-ops/swarm-task.png",
+   "kind": "ui",
+   "route": "/docker/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/096.Docker运维/050.Swarm服务与任务.md"
+  },
+  {
+   "image": "/images-en/docker-ops/swarm-node.png",
+   "zhImage": "/images/docker-ops/swarm-node.png",
+   "kind": "ui",
+   "route": "/docker/list",
+   "dataset": "en-demo-basic",
+   "preconditions": [],
+   "steps": [
+    "TODO: 打开 /docker/list，指定要展示的面板/弹窗/状态"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US"
+   ],
+   "waitMs": 3000,
+   "sourceDoc": "docs/文档/096.Docker运维/050.Swarm服务与任务.md"
+  }
+ ]
+}

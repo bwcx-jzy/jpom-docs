@@ -1,0 +1,30 @@
+{
+ "doc": "docs/文档/010.在线构建/01.构建列表.md",
+ "images": [
+  {
+   "image": "/images-en/build-docs/01-build-list.png",
+   "zhImage": "/images/build-docs/01-build-list.png",
+   "kind": "ui",
+   "route": "/build/list-info",
+   "dataset": "en-demo-build",
+   "preconditions": [
+    "admin logged in",
+    "at least 4 builds in group Demo"
+   ],
+   "steps": [
+    "wait table rendered",
+    "assert header row shows name/group/state/Build ID"
+   ],
+   "viewport": {
+    "width": 1600,
+    "height": 1000
+   },
+   "clip": null,
+   "assert": [
+    "lang=en-US",
+    "no-cjk"
+   ],
+   "waitMs": 4000
+  }
+ ]
+}
