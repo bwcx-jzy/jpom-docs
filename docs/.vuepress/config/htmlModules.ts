@@ -1,4 +1,4 @@
-// 目前该文件没有用到
+// 通过 config/themeConfig.ts 的 htmlModules 字段注入页面（左侧边栏广告位 sidebarT 已下架）
 
 import { VdoingThemeConfig } from "vuepress-theme-vdoing/types";
 /** 插入自定义html模块 (可用于插入广告模块等)
@@ -33,32 +33,9 @@ const htmlModule: VdoingThemeConfig["htmlModules"] = {
          <img  loading="lazy" src="/images/wx_qrcode2.png"  style="width:100%;" />
          添加小助手：备注 <b>Jpom</b> 进群
         </div>`,
-  sidebarT: `
-  <div style="width:230px;margin:0 auto;display:flex;flex-direction: column;">
-    <a href="https://gitee.com/dromara/MaxKey" target="_blank">
-      <img  loading="lazy" class="no-zoom" height="60" width="224" src="/images/friends/ad/maxkey-banner.png">
-    </a>
-    <a href="https://www.xiaonuo.vip" target="_blank">
-      <img  loading="lazy" class="no-zoom" height="60" width="224" src="/images/friends/ad/snowy-banner.jpg">
-    </a>
-     <a href="https://gitee.com/qingqinkj/mdp-lcode-ui-web" target="_blank" >
-      <img  loading="lazy" class="no-zoom" height="60" width="224" src="/images/friends/ad/mdp-banner2.png">
-    </a>
-    <a href="https://www.jnpfsoft.com/index.html?from=jpom" target="_blank"  style="background:#dcf3ff">
-          <img  loading="lazy" class="no-zoom" height="60" width="224" src="/images/friends/ad/jnpfsoft-banner2.png">
-    </a>
-     <a href="https://www.orangeforms.com/?from=jpom" target="_blank"  style="background:#f37700">
-          <img  loading="lazy" class="no-zoom" height="60" width="224" src="/images/friends/ad/orangeforms-banner.jpg">
-    </a>
-    <div style="order: 9999;">
-      <span style='color: gray;font-size: smaller;'>广告采用随机轮播方式显示</span>
-      <span style='color: #E01E5A;font-size: smaller;font-weight: bolder;float: right'>❤️<a href='/pages/589c8e/'>成为赞助商</a></span>
-    </div>
-    <div style="order: 100000;background-color:var(--borderColor);width:100%;height:1px;margin: 30px 0px 0px 0px;position:relative;">
-          <button style="border-radius: 100%;padding: 0;text-align: center;border: none;background-color: #ff3861;cursor: pointer;position: absolute;left: calc(50% - 15px);top: -15px;height: 30px;width: 30px;color: #fff;" onclick="document.getElementsByClassName('sidebar-slot-top')[0].style.display='none'">收</button>
-    </div>
-    </div>
-  `,
+  // sidebarT（所有页面左侧边栏顶部）广告位已整体下架，不再渲染。
+  // 如后续要恢复赞助商轮播，按下面注释里的旧结构回填即可（原图见 docs/.vuepress/public/images/friends/ad/）：
+  // sidebarT: `<div style="width:230px;margin:0 auto;display:flex;flex-direction: column;">…</div>`,
   // 万维广告
   pageT: `
   <div class="wwads-cn wwads-horizontal page-wwads" data-id="188" style="display: flex !important"></div>
