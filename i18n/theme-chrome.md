@@ -95,3 +95,40 @@ docs/en/archives.md    archivesPage: true    permalink: /archives/    sidebar: f
 * 英文站的归档/分类/标签页已补齐（`/en/archives/`、`/en/categories/`、`/en/tags/`），
   导航「Install → Browse docs」与文章页 `#tag`、首页分类/标签、以及「Recently updated → All docs」
   都落在英文页，不会再跳中文。
+
+## 6. 英文首页 `docs/en/index.md` 的 front matter 不能省
+
+`vuepress-theme-vdoing/node_utils/setFrontmatter.js` 在每次 `dev` / `build` 时扫描所有 `.md`，
+把缺失的 `title` / `date` / `permalink`（以及 `categories` / `tags`）**直接写回源文件**。
+它调用的 `readFileList()` 里有一条 `path.basename(dir) !== 'docs'` 过滤，只豁免 `docs/` 根目录：
+
+* `docs/index.md` —— 被豁免，所以中文首页的 front matter 只有 `home/heroText/features…`；
+* `docs/en/index.md` —— **不在豁免范围**。一旦缺上面几个键，构建会改写它，并且：
+  1. `permalink` 被写成随机的 `/pages/xxxxxx/`，英文首页 URL 会从 `/en/` 漂走；
+  2. 落盘走 `jsonToYaml` 再 `.replace(/"/g, "")`，带引号的 `tagline` 会变成 `[dromara] …`，
+     这是非法 YAML，**下一次构建直接报错中断**。
+
+因此英文首页必须保留这四行（`article: false` 让主题不再补 `categories` / `tags`）：
+
+```yaml
+title: Jpom Documentation
+date: 2026-12-12 13:56:53
+permalink: /
+article: false
+```
+
+改完英文首页跑一次构建，`git status` 里**不应**出现 `docs/en/index.md` 被改写。
+
+## 7. 两个首页的内容口径
+
+英文首页的内容结构按中文首页 `docs/index.md` 对齐（安全提示／痛点／使用后／发展史／演示与一键安装／
+架构图／代码托管／参与贡献），只去掉中文站独有的商业与社群位：万维广告位、知识星球二维码、
+淘宝店铺、dromara 友链与「友情链接」图片墙。
+
+首页那两张图（架构图 / 发展史时间线）**不要手改 PNG**：改 `script/gen-diagrams.mjs` 里的文案数组，
+跑 `node script/gen-diagrams.mjs` 会同时产出中英四份文件（`images/` 与 `images-en/` 各一套 SVG + PNG，
+PNG 由 `rsvg-convert` 渲染）。英文图新增后记得登记到 `shot-manifest/en/_inventory.json`，
+否则 `check-docs-en.py` 的 E5 会报「英文图未登记」。新增中文首页内容时，记得同步英文首页——
+`check-docs-sync.py` 不覆盖首页（中文首页无 permalink，英文首页 `permalink: /` 被显式排除），
+首页对齐靠这条约定而不是门禁。
+

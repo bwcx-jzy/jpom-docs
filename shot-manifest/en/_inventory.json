@@ -8764,5 +8764,14 @@
   "width": 3808,
   "height": 1799,
   "bytes": 408810
+ },
+ {
+  "doc": "docs/en/index.md",
+  "zhImage": "/images/jpom-func-arch.png",
+  "image": "/images-en/jpom-func-arch.png",
+  "kind": "diagram",
+  "width": 2480,
+  "height": 2320,
+  "bytes": 403038
  }
 ]

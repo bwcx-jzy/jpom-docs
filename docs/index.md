@@ -174,13 +174,13 @@ Jpom **2.11.13 已修复多项安全漏洞**（含 CVE-2026-120201 等，最高 
 
 ## Jpom 发展史
 
-Jpom 从 2017 年诞生、2019 年发布第一个版本。
+Jpom 从 2017 年诞生、2019 年发布第一个版本，至今已经历 `150+` 个版本。
 
-从最开始仅支持`单机管理`以及数据采用 `JSON 文件存储`到多`节点管理`、`支持 H2/Mysql 数据库`、`容器构建`等。
+从最开始仅支持`单机管理`、数据采用 `JSON 文件存储`，到多`节点管理`、`支持 H2/MySQL 数据库`、`容器构建`，再到 2.11.x 的 `流水线`、`SSH 项目`、`Go 插件端`与 `SSH 隧道`，功能边界一直跟着真实的运维场景走。
 
-至今已经经历 `150+` 版本迭代欢迎您使用，为 Jpom 发展提出宝贵意见，我们也更欢迎您参与进来共同为开源做出一份贡献。
+2026 年也是节奏变化的一年：**2026-02-05 起暂停常规功能迭代**（文档、安装包与下载服务保留，安全维护继续），**2026-11-02 起以 AI 辅助开发的方式恢复更新**（安全漏洞优先 → BUG 其次 → 其他功能按反馈评估），随后发布了 `2.11.13` 安全版本、`2.11.15`（SSH 项目）与 `2.11.16`（流水线）。
 
-<img  loading="lazy" class="no-zoom" :src="$withBase('/images/time-line.png')" alt="jpom-func-arch">
+<img  loading="lazy" class="no-zoom" :src="$withBase('/images/time-line.png')" alt="Jpom 版本发展史时间线">
 
 ## 快速体验
 
@@ -290,7 +290,9 @@ docker run -p 2122:2122 --name jpom-server registry.cn-chengdu.aliyuncs.com/jpom
 
 ## 🍭架构图
 
-<img  loading="lazy" class="no-zoom" :src="$withBase('/images/jpom-func-arch.png')" style="zoom: 120%;margin: auto;display: block;" alt="jpom-func-arch">
+按 2.11.x 功能重画：服务端补上 `流水线`、`SSH 项目`、`版本快照`、`FTP 资产`、`AI 运维（MCP）`；节点侧新增 **Go 插件端** 与 **免插件端**（SSH 项目 / FTP 发布）；通道支持正向拉取、反向隧道与 SSH 直连。
+
+<img  loading="lazy" class="no-zoom" :src="$withBase('/images/jpom-func-arch.png')" style="zoom: 120%;margin: auto;display: block;" alt="Jpom 2.11.x 整体功能架构">
 
 <br/>
 
