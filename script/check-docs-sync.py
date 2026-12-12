@@ -96,6 +96,14 @@ for path in walk_md("docs", SKIP_DIR):
     if is_current_version(path):
         zh_current.setdefault(key, path)
 
+# vdoing 在根 locale 自动生成 归档/分类/标签 三个页面（docs/@pages），它们不在中文正文口径里，
+# 但英文站有一份对应页（docs/en/archives.md、categories.md、tags.md），配对时算「中文侧存在」，
+# 否则会被误判成 Y2 孤儿页。
+for path in walk_md("docs/@pages", set()):
+    key = permalink(path)
+    if key:
+        zh_all.setdefault(key, path)
+
 for path in walk_md("docs/en", SKIP_DIR):
     key = permalink(path)
     if key:

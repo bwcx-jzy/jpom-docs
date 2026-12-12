@@ -1,4 +1,5 @@
 // 通过 config/themeConfig.ts 的 htmlModules 字段注入页面（左侧边栏广告位 sidebarT 已下架）
+// 中英各一份：英文站用 locales['/en/'].htmlModules，避免首页侧栏出现中文社群文案。
 
 import { VdoingThemeConfig } from "vuepress-theme-vdoing/types";
 /** 插入自定义html模块 (可用于插入广告模块等)
@@ -7,7 +8,6 @@ import { VdoingThemeConfig } from "vuepress-theme-vdoing/types";
  *
  *   sidebarT: htmlString, 所有左侧边栏顶部
  *   sidebarB: htmlString, 所有左侧边栏底部
- *
  *   pageT: htmlString, 页面顶部
  *   pageB: htmlString, 页面底部
  *   pageTshowMode: string, 页面顶部-显示方式：未配置默认所有页面；'article' => 仅文章页①； 'custom' => 仅自定义页①
@@ -51,14 +51,21 @@ const htmlModule: VdoingThemeConfig["htmlModules"] = {
   `,
 };
 
-// const htmlModule = {
-//   homeSidebarB: `<div style="width:100%;height:100px;color:#fff;background: #eee;">自定义模块测试</div>`,
-//   sidebarT: `<div style="width:100%;height:100px;color:#fff;background: #eee;">自定义模块测试</div>`,
-//   sidebarB: `<div style="width:100%;height:100px;color:#fff;background: #eee;">自定义模块测试</div>`,
-//   pageT: `<div style="width:100%;height:100px;color:#fff;background: #eee;">自定义模块测试</div>`,
-//   pageB: `<div style="width:100%;height:100px;color:#fff;background: #eee;">自定义模块测试</div>`,
-//   windowLB: `<div style="width:100%;height:100px;color:#fff;background: #eee;">自定义模块测试</div>`,
-//   windowRB: `<div style="width:100%;height:100px;color:#fff;background: #eee;">自定义模块测试</div>`,
-// }
+export const htmlModulesEn: VdoingThemeConfig["htmlModules"] = {
+  homeSidebarB: `<div style="padding: 0.95rem">
+         <p style="
+           color: var(--textColor);
+           opacity: 0.9;
+           font-size: 20px;
+           font-weight: bold;
+           margin: 0 0 8px 0;
+         ">Community</p>
+         <img  loading="lazy" src="/images/wx_qrcode2.png"  style="width:100%;" />
+         Add the assistant on WeChat and mention <b>Jpom</b> to join the group
+        </div>`,
+  pageT: htmlModule.pageT,
+  pageB: htmlModule.pageB,
+  windowRB: htmlModule.windowRB,
+};
 
 export default htmlModule;

@@ -59,6 +59,9 @@ export default <UserPlugins>[
         'div[class*="aside-code"] aside',
       ], // String or Array
       copyMessage: "复制成功", // default is 'Copy successfully and then paste it for use.'
+      copyMessageEn: "Copied!", // 英文站（/en/）按 <html lang> 自动切换
+      toolTipMessage: "复制代码",
+      toolTipMessageEn: "Copy to clipboard",
       duration: 1000, // prompt message display time.
       showInMobile: false, // whether to display on the mobile side, default: false.
     },

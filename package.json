@@ -32,12 +32,12 @@
     "vuepress-plugin-demo-block": "^0.7.2",
     "vuepress-plugin-fulltext-search": "^2.2.1",
     "vuepress-plugin-meting": "^0.3.2",
-    "vuepress-plugin-one-click-copy": "^1.0.2",
+    "vuepress-plugin-one-click-copy": "1.0.6",
     "vuepress-plugin-reading-progress": "^1.0.10",
     "vuepress-plugin-sitemap": "^2.3.1",
     "vuepress-plugin-tabs": "^0.3.0",
     "vuepress-plugin-zooming": "^1.1.7",
-    "vuepress-theme-vdoing": "^1.12.6",
+    "vuepress-theme-vdoing": "1.12.9",
     "yamljs": "^0.3.0"
   },
   "dependencies": {

@@ -1,0 +1,56 @@
+diff --git a/node_modules/vuepress-plugin-one-click-copy/index.js b/node_modules/vuepress-plugin-one-click-copy/index.js
+--- a/node_modules/vuepress-plugin-one-click-copy/index.js
++++ b/node_modules/vuepress-plugin-one-click-copy/index.js
+@@ -7,14 +7,19 @@
+     const {
+       copySelector,
+       copyMessage,
++      copyMessageEn,
+       toolTipMessage,
++      toolTipMessageEn,
+       duration
+     } = options
+ 
+     return {
+       COPY_SELECTOR: copySelector || ['div[class*="language-"] pre', 'div[class*="aside-code"] aside'],
+       COPY_MESSAGE: copyMessage || 'Copied successfully!',
++      // 英文站文案：客户端按 <html lang> 选择，避免英文页弹出中文提示
++      COPY_MESSAGE_EN: copyMessageEn || copyMessage || 'Copied successfully!',
+       TOOL_TIP_MESSAGE: toolTipMessage || 'Copy to clipboard',
++      TOOL_TIP_MESSAGE_EN: toolTipMessageEn || toolTipMessage || 'Copy to clipboard',
+       DURATION: duration || 3000
+     }
+   },
+diff --git a/node_modules/vuepress-plugin-one-click-copy/bin/clientRootMixin.js b/node_modules/vuepress-plugin-one-click-copy/bin/clientRootMixin.js
+--- a/node_modules/vuepress-plugin-one-click-copy/bin/clientRootMixin.js
++++ b/node_modules/vuepress-plugin-one-click-copy/bin/clientRootMixin.js
+@@ -1,5 +1,11 @@
+ import './assets/css/style.css'
+ import Message from './Message'
++
++// 当前页面语言（<html lang> 由 VuePress 按 locale 注入），用于切换提示文案
++function isZhLang() {
++  const lang = ((document.documentElement.lang || navigator.language) + '').toLowerCase()
++  return lang.indexOf('zh') === 0
++}
+ 
+ export default {
+   mounted() {
+@@ -37,7 +43,7 @@
+       const copyElement = document.createElement('i')
+       copyElement.className = 'code-copy'
+       copyElement.innerHTML = '<svg  style="color:#aaa;font-size:14px" t="1572422231464" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="3201" width="14" height="14"><path d="M866.461538 39.384615H354.461538c-43.323077 0-78.769231 35.446154-78.76923 78.769231v39.384616h472.615384c43.323077 0 78.769231 35.446154 78.769231 78.76923v551.384616h39.384615c43.323077 0 78.769231-35.446154 78.769231-78.769231V118.153846c0-43.323077-35.446154-78.769231-78.769231-78.769231z m-118.153846 275.692308c0-43.323077-35.446154-78.769231-78.76923-78.769231H157.538462c-43.323077 0-78.769231 35.446154-78.769231 78.769231v590.769231c0 43.323077 35.446154 78.769231 78.769231 78.769231h512c43.323077 0 78.769231-35.446154 78.76923-78.769231V315.076923z m-354.461538 137.846154c0 11.815385-7.876923 19.692308-19.692308 19.692308h-157.538461c-11.815385 0-19.692308-7.876923-19.692308-19.692308v-39.384615c0-11.815385 7.876923-19.692308 19.692308-19.692308h157.538461c11.815385 0 19.692308 7.876923 19.692308 19.692308v39.384615z m157.538461 315.076923c0 11.815385-7.876923 19.692308-19.692307 19.692308H216.615385c-11.815385 0-19.692308-7.876923-19.692308-19.692308v-39.384615c0-11.815385 7.876923-19.692308 19.692308-19.692308h315.076923c11.815385 0 19.692308 7.876923 19.692307 19.692308v39.384615z m78.769231-157.538462c0 11.815385-7.876923 19.692308-19.692308 19.692308H216.615385c-11.815385 0-19.692308-7.876923-19.692308-19.692308v-39.384615c0-11.815385 7.876923-19.692308 19.692308-19.692308h393.846153c11.815385 0 19.692308 7.876923 19.692308 19.692308v39.384615z" p-id="3202"></path></svg>'
+-      copyElement.title = TOOL_TIP_MESSAGE
++      copyElement.title = isZhLang() ? TOOL_TIP_MESSAGE : TOOL_TIP_MESSAGE_EN
+       copyElement.addEventListener('click', () => {
+         this.copyToClipboard(parent.innerText)
+       })
+@@ -59,7 +65,7 @@
+       document.execCommand('copy')
+       const message = new Message()
+       message.show({
+-        text: COPY_MESSAGE,
++        text: isZhLang() ? COPY_MESSAGE : COPY_MESSAGE_EN,
+         duration: DURATION
+       })
+       document.body.removeChild(el)

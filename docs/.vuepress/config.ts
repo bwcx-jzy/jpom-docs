@@ -6,6 +6,9 @@ import themeConfig from "./config/themeConfig";
 import { penName, title } from "./common/info";
 import navZh from "./common/nav";
 import navEn from "./common/nav.en";
+import { zhUi, enUi } from "./common/ui";
+import { zhFooter, enFooter } from "./common/footer";
+import htmlModules, { htmlModulesEn } from "./config/htmlModules";
 import webpack from "webpack"
 
 export default defineConfig4CustomTheme({
@@ -44,13 +47,38 @@ export default defineConfig4CustomTheme({
   // 监听文件变化并重新构建
   extraWatchFiles: [".vuepress/config.ts"],
   dest: "dist",
-  // 按语言覆盖导航：vdoing 的 NavLinks 读取 $themeLocaleConfig.nav，
-  // 因此中英文各一份 nav 即可，无需改动主题源码。
+  // 按语言覆盖主题配置：vdoing 组件读 $themeLocaleConfig（= themeConfig.locales[localePath]，
+  // 只做单层取值、不与 themeConfig 合并），因此这里每个语言都要给全本语言会用到的字段。
+  //   导航 nav / 页脚 footer / 主题固定文案 ui / 自定义 html 块 htmlModules /
+  //   更新时间与编辑链接文案 lastUpdated、editLinkText / 底部「更多文章」跳转 updateBar
   themeConfig: {
     ...themeConfig,
     locales: {
-      "/": { label: "简体中文", selectText: "选择语言", nav: navZh },
-      "/en/": { label: "English", selectText: "Languages", nav: navEn },
+      "/": {
+        label: "简体中文",
+        selectText: "选择语言",
+        nav: navZh,
+        lastUpdated: "更新时间",
+        editLinkText: "帮助我们改善此文档",
+        // 中文站没有英文归档页干扰，这里保持指向归档
+        updateBar: { showToArticle: true, moreArticle: "/archives" },
+        ui: zhUi,
+        footer: zhFooter,
+        htmlModules,
+      },
+      "/en/": {
+        label: "English",
+        selectText: "Languages",
+        ariaLabel: "Select language",
+        nav: navEn,
+        lastUpdated: "Last updated",
+        editLinkText: "Help us improve this page",
+        // 英文站有独立的 /en/archives/ 归档页（docs/en/archives.md）
+        updateBar: { showToArticle: true, moreArticle: "/en/archives/" },
+        ui: enUi,
+        footer: enFooter,
+        htmlModules: htmlModulesEn,
+      },
     },
   },
   head,

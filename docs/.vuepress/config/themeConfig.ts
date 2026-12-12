@@ -2,6 +2,7 @@ import { VdoingThemeConfig } from "vuepress-theme-vdoing/types";
 
 import nav from "../common/nav";
 import footer from "../common/footer";
+import { zhUi } from "../common/ui";
 import htmlModules from "./htmlModules"; // 自定义插入的html块
 import {
   readFileList,
@@ -28,6 +29,8 @@ export default <VdoingThemeConfig>{
   docsDir: "docs", // 指定根目录
   editLinks: true, // 启用编辑
   editLinkText: "帮助我们改善此文档",
+  // 主题内固定文案（目录/最近更新/阅读全文……），按语言分组；英文站用 locales['/en/'].ui
+  ui: zhUi,
 
   //*** 以下配置是Vdoing主题改动和新增的配置 ***//
 

@@ -1,0 +1,658 @@
+diff --git a/node_modules/vuepress-theme-vdoing/mixins/posts.js b/node_modules/vuepress-theme-vdoing/mixins/posts.js
+--- a/node_modules/vuepress-theme-vdoing/mixins/posts.js
++++ b/node_modules/vuepress-theme-vdoing/mixins/posts.js
+@@ -1,9 +1,50 @@
+ import { filterPosts, sortPosts, sortPostsByDate, groupPosts, categoriesAndTags } from '../util/postData'
++
++// 主题固定文案的中文兜底。
++// 各语言在 themeConfig.locales[localePath].ui 里覆盖（本仓库：zhUi / enUi），
++// 组件模板统一写 {{ ui.xxx }}，新增文案请同时在兜底表和两语言的 ui 表里加 key。
++const DEFAULT_UI = {
++  toc: '目录',
++  backToTop: '返回顶部',
++  goToComment: '去评论',
++  themeMode: '主题模式',
++  modeAuto: '跟随系统',
++  modeLight: '浅色模式',
++  modeDark: '深色模式',
++  modeRead: '阅读模式',
++  home: '首页',
++  category: '分类',
++  tags: '标签',
++  author: '作者',
++  createdAt: '创建时间',
++  allCategories: '全部分类',
++  articleCategories: '文章分类',
++  allTags: '全部标签',
++  hotTags: '热门标签',
++  moreSpace: '更多 ...',
++  moreTight: '更多...',
++  recentlyUpdated: '最近更新',
++  moreArticles: '更多文章>',
++  readMore: '阅读全文',
++  siteTheme: '本站主题'
++}
+ 
+ export default {
+   computed: {
+-    $filterPosts () { // 过滤非文章页和首页的文章数据
+-      return filterPosts(this.$site.pages)
++    // 当前语言的主题文案
++    ui () {
++      const localeUi = (this.$themeLocaleConfig && this.$themeLocaleConfig.ui) || {}
++      const themeUi = (this.$themeConfig && this.$themeConfig.ui) || {}
++      return Object.assign({}, DEFAULT_UI, themeUi, localeUi)
++    },
++    $filterPosts () { // 过滤非文章页和首页的文章数据（并按当前语言过滤，避免英文站首页/分类/标签出现中文文章）
++      const localePath = (this.$localeConfig && this.$localeConfig.path) || '/'
++      const pages = (this.$site.pages || []).filter(page => {
++        const path = page.path || ''
++        // 根语言（中文站）要显式排除 /en/ 前缀，否则 '/' 会匹配全部页面
++        return localePath === '/' ? !(path === '/en/' || path.indexOf('/en/') === 0) : path.indexOf(localePath) === 0
++      })
++      return filterPosts(pages)
+     },
+     $sortPosts () { // 按置顶和时间排序的文章数据
+       return sortPosts(this.$filterPosts)
+@@ -17,5 +58,14 @@
+     $categoriesAndTags () { // 所有分类和标签数据
+       return categoriesAndTags(this.$groupPosts)
+     }
++  },
++  methods: {
++    // 把站内绝对链接加上当前语言前缀：'/' -> '/tags/'，'/en/' -> '/en/tags/'
++    // 用于分类/标签/归档这类「每语言各有一份」的页面，避免英文页点击标签跳到中文页
++    localePathOf (to) {
++      const localePath = (this.$localeConfig && this.$localeConfig.path) || '/'
++      const prefix = localePath === '/' ? '' : localePath.replace(/\/$/, '')
++      return prefix + to
++    }
+   }
+ }
+diff --git a/node_modules/vuepress-theme-vdoing/components/UpdateArticle.vue b/node_modules/vuepress-theme-vdoing/components/UpdateArticle.vue
+--- a/node_modules/vuepress-theme-vdoing/components/UpdateArticle.vue
++++ b/node_modules/vuepress-theme-vdoing/components/UpdateArticle.vue
+@@ -1,8 +1,8 @@
+ <template>
+   <div :class="['article-list', { 'no-article-list': isShowArticle }]">
+     <div class="article-title">
+-      <router-link :to="moreArticle || '/archives/'" class="iconfont icon-bi"
+-        >最近更新</router-link
++      <router-link :to="moreArticleLink" class="iconfont icon-bi"
++        >{{ ui.recentlyUpdated }}</router-link
+       >
+     </div>
+     <div class="article-wrapper">
+@@ -24,8 +24,8 @@
+       <dl>
+         <dd></dd>
+         <dt>
+-          <router-link :to="moreArticle || '/archives/'" class="more"
+-            >更多文章></router-link
++          <router-link :to="moreArticleLink" class="more"
++            >{{ ui.moreArticles }}</router-link
+           >
+         </dt>
+       </dl>
+@@ -55,6 +55,12 @@
+     this.currentPath = this.$page.path
+   },
+   computed: {
++    // 「更多文章」跳转：当前语言的 themeConfig.locales[path].updateBar 优先（英文站指向 /en/ 的索引页）
++    moreArticleLink() {
++      const localeUpdateBar = this.$themeLocaleConfig.updateBar || {}
++      const themeUpdateBar = this.$themeConfig.updateBar || {}
++      return localeUpdateBar.moreArticle || this.moreArticle || themeUpdateBar.moreArticle || '/archives/'
++    },
+     topPublishPosts() {
+       return this.$sortPostsByDate ? this.$sortPostsByDate.filter(post => {
+         const { path } = post
+diff --git a/node_modules/vuepress-theme-vdoing/components/RightMenu.vue b/node_modules/vuepress-theme-vdoing/components/RightMenu.vue
+--- a/node_modules/vuepress-theme-vdoing/components/RightMenu.vue
++++ b/node_modules/vuepress-theme-vdoing/components/RightMenu.vue
+@@ -1,7 +1,7 @@
+ <template>
+   <div class="right-menu-wrapper">
+     <div class="right-menu-margin">
+-      <div class="right-menu-title">目录</div>
++      <div class="right-menu-title">{{ ui.toc }}</div>
+       <div class="right-menu-content">
+         <div
+           :class="[
+diff --git a/node_modules/vuepress-theme-vdoing/components/SidebarButton.vue b/node_modules/vuepress-theme-vdoing/components/SidebarButton.vue
+--- a/node_modules/vuepress-theme-vdoing/components/SidebarButton.vue
++++ b/node_modules/vuepress-theme-vdoing/components/SidebarButton.vue
+@@ -2,7 +2,7 @@
+   <div
+     class="sidebar-button"
+     @click="$emit('toggle-sidebar')"
+-    title="目录"
++    :title="ui.toc"
+   >
+     <svg
+       class="icon"
+diff --git a/node_modules/vuepress-theme-vdoing/components/Buttons.vue b/node_modules/vuepress-theme-vdoing/components/Buttons.vue
+--- a/node_modules/vuepress-theme-vdoing/components/Buttons.vue
++++ b/node_modules/vuepress-theme-vdoing/components/Buttons.vue
+@@ -2,20 +2,20 @@
+   <div class="buttons">
+     <transition name="fade">
+       <div
+-        title="返回顶部"
++        :title="ui.backToTop"
+         class="button blur go-to-top iconfont icon-fanhuidingbu"
+         v-show="showToTop"
+         @click="scrollToTop"
+       />
+     </transition>
+     <div
+-      title="去评论"
++      :title="ui.goToComment"
+       class="button blur go-to-comment iconfont icon-pinglun"
+       v-show="showCommentBut"
+       @click="scrollToComment"
+     />
+     <div
+-      title="主题模式"
++      :title="ui.themeMode"
+       class="button blur theme-mode-but iconfont icon-zhuti"
+       @mouseenter="showModeBox = true"
+       @mouseleave="showModeBox = false"
+@@ -58,28 +58,6 @@
+       commentTop: null,
+       currentMode: '',
+       showModeBox: false,
+-      modeList: [
+-        {
+-          name: '跟随系统',
+-          icon: 'icon-zidong',
+-          KEY: 'auto'
+-        },
+-        {
+-          name: '浅色模式',
+-          icon: 'icon-rijianmoshi',
+-          KEY: 'light'
+-        },
+-        {
+-          name: '深色模式',
+-          icon: 'icon-yejianmoshi',
+-          KEY: 'dark'
+-        },
+-        {
+-          name: '阅读模式',
+-          icon: 'icon-yuedu',
+-          KEY: 'read'
+-        }
+-      ],
+       _scrollTimer: null,
+       _textareaEl: null,
+       _recordScrollTop: null,
+@@ -131,7 +109,17 @@
+   computed: {
+     showToTop () {
+       return this.scrollTop > this.threshold
+-    }  },
++    },
++    // 主题模式下拉文案随语言变化
++    modeList () {
++      return [
++        { name: this.ui.modeAuto, icon: 'icon-zidong', KEY: 'auto' },
++        { name: this.ui.modeLight, icon: 'icon-rijianmoshi', KEY: 'light' },
++        { name: this.ui.modeDark, icon: 'icon-yejianmoshi', KEY: 'dark' },
++        { name: this.ui.modeRead, icon: 'icon-yuedu', KEY: 'read' }
++      ]
++    }
++  },
+   methods: {
+     toggleMode (key) {
+       this.currentMode = key
+diff --git a/node_modules/vuepress-theme-vdoing/components/ArticleInfo.vue b/node_modules/vuepress-theme-vdoing/components/ArticleInfo.vue
+--- a/node_modules/vuepress-theme-vdoing/components/ArticleInfo.vue
++++ b/node_modules/vuepress-theme-vdoing/components/ArticleInfo.vue
+@@ -4,7 +4,7 @@
+       <!-- 面包屑 -->
+       <ul class="breadcrumbs" v-if="classify1 && classify1 !== '_posts'">
+         <li>
+-          <router-link to="/" class="iconfont icon-home" title="首页" />
++          <router-link to="/" class="iconfont icon-home" :title="ui.home" />
+         </li>
+ 
+         <li v-for="item in classifyList" :key="item">
+@@ -15,8 +15,8 @@
+           <!-- 跳分类页 -->
+           <router-link
+             v-else-if="$themeConfig.category !== false"
+-            :to="`/categories/?category=${encodeURIComponent(item)}`"
+-            title="分类"
++            :to="localePathOf('/categories/?category=' + encodeURIComponent(item))"
++            :title="ui.category"
+             >{{ item }}</router-link
+           >
+           <!-- 没有跳转 -->
+@@ -26,7 +26,7 @@
+ 
+       <!-- 作者&日期 -->
+       <div class="info">
+-        <div class="author iconfont icon-touxiang" title="作者" v-if="author">
++        <div class="author iconfont icon-touxiang" :title="ui.author" v-if="author">
+           <a
+             :href="author.href || author.link"
+             v-if="
+@@ -34,17 +34,17 @@
+             "
+             target="_blank"
+             class="beLink"
+-            title="作者"
++            :title="ui.author"
+             >{{ author.name }}</a
+           >
+           <a v-else href="javascript:;">{{ author.name || author }}</a>
+         </div>
+-        <div class="date iconfont icon-riqi" title="创建时间" v-if="date">
++        <div class="date iconfont icon-riqi" :title="ui.createdAt" v-if="date">
+           <a href="javascript:;">{{ date }}</a>
+         </div>
+         <div
+           class="date iconfont icon-wenjian"
+-          title="分类"
++          :title="ui.category"
+           v-if="
+             $themeConfig.category !== false &&
+             !(classify1 && classify1 !== '_posts') &&
+@@ -52,7 +52,7 @@
+           "
+         >
+           <router-link
+-            :to="`/categories/?category=${encodeURIComponent(item)}`"
++            :to="localePathOf('/categories/?category=' + encodeURIComponent(item))"
+             v-for="(item, index) in categories"
+             :key="index"
+             >{{ item + ' ' }}</router-link
+diff --git a/node_modules/vuepress-theme-vdoing/components/PostList.vue b/node_modules/vuepress-theme-vdoing/components/PostList.vue
+--- a/node_modules/vuepress-theme-vdoing/components/PostList.vue
++++ b/node_modules/vuepress-theme-vdoing/components/PostList.vue
+@@ -18,7 +18,7 @@
+           </h2>
+           <div class="article-info">
+             <a
+-              title="作者"
++              :title="ui.author"
+               class="iconfont icon-touxiang"
+               target="_blank"
+               v-if="item.author && item.author.href"
+@@ -26,34 +26,34 @@
+               >{{ item.author.name ? item.author.name : item.author }}</a
+             >
+             <span
+-              title="作者"
++              :title="ui.author"
+               class="iconfont icon-touxiang"
+               v-else-if="item.author"
+               >{{ item.author.name ? item.author.name : item.author }}</span
+             >
+ 
+             <span
+-              title="创建时间"
++              :title="ui.createdAt"
+               class="iconfont icon-riqi"
+               v-if="item.frontmatter.date"
+               >{{ item.frontmatter.date.split(' ')[0] }}</span
+             >
+             <span
+-              title="分类"
++              :title="ui.category"
+               class="iconfont icon-wenjian"
+               v-if="
+                 $themeConfig.category !== false && item.frontmatter.categories
+               "
+             >
+               <router-link
+-                :to="`/categories/?category=${encodeURIComponent(c)}`"
++                :to="localePathOf('/categories/?category=' + encodeURIComponent(c))"
+                 v-for="(c, index) in item.frontmatter.categories"
+                 :key="index"
+                 >{{ c }}</router-link
+               >
+             </span>
+             <span
+-              title="标签"
++              :title="ui.tags"
+               class="iconfont icon-biaoqian tags"
+               v-if="
+                 $themeConfig.tag !== false &&
+@@ -62,7 +62,7 @@
+               "
+             >
+               <router-link
+-                :to="`/tags/?tag=${encodeURIComponent(t)}`"
++                :to="localePathOf('/tags/?tag=' + encodeURIComponent(t))"
+                 v-for="(t, index) in item.frontmatter.tags"
+                 :key="index"
+                 >{{ t }}</router-link
+@@ -75,7 +75,7 @@
+           <router-link
+             :to="item.path"
+             class="readmore iconfont icon-jiantou-you"
+-            >阅读全文</router-link
++            >{{ ui.readMore }}</router-link
+           >
+         </div>
+       </div>
+diff --git a/node_modules/vuepress-theme-vdoing/components/CategoriesBar.vue b/node_modules/vuepress-theme-vdoing/components/CategoriesBar.vue
+--- a/node_modules/vuepress-theme-vdoing/components/CategoriesBar.vue
++++ b/node_modules/vuepress-theme-vdoing/components/CategoriesBar.vue
+@@ -1,15 +1,15 @@
+ <template>
+   <div class="categories-wrapper card-box">
+     <router-link
+-      to="/categories/"
++      :to="localePathOf('/categories/')"
+       class="title iconfont icon-wenjianjia"
+-      title="全部分类"
+-      >{{ length === 'all' ? '全部分类' : '文章分类' }}</router-link
++      :title="ui.allCategories"
++      >{{ length === 'all' ? ui.allCategories : ui.articleCategories }}</router-link
+     >
+ 
+     <div class="categories">
+       <router-link
+-        :to="`/categories/?category=${encodeURIComponent(item.key)}`"
++        :to="localePathOf('/categories/?category=' + encodeURIComponent(item.key))"
+         v-for="(item, index) in categories"
+         :key="index"
+         :class="{ active: item.key === category }"
+@@ -18,10 +18,10 @@
+         <span>{{ item.length }}</span>
+       </router-link>
+       <router-link
+-        to="/categories/"
++        :to="localePathOf('/categories/')"
+         v-if="length !== 'all' && length < categoriesData.length"
+         class="more"
+-        >更多 ...</router-link
++        >{{ ui.moreSpace }}</router-link
+       >
+     </div>
+   </div>
+diff --git a/node_modules/vuepress-theme-vdoing/components/TagsBar.vue b/node_modules/vuepress-theme-vdoing/components/TagsBar.vue
+--- a/node_modules/vuepress-theme-vdoing/components/TagsBar.vue
++++ b/node_modules/vuepress-theme-vdoing/components/TagsBar.vue
+@@ -1,14 +1,14 @@
+ <template>
+   <div class="tags-wrapper card-box">
+     <router-link
+-      to="/tags/"
++      :to="localePathOf('/tags/')"
+       class="title iconfont icon-biaoqian1"
+-      title="全部标签"
+-    >{{ length === 'all' ? '全部标签' : '热门标签' }}</router-link>
++      :title="ui.allTags"
++    >{{ length === 'all' ? ui.allTags : ui.hotTags }}</router-link>
+     <div class="tags">
+       <template v-for="(item, index) in tags">
+         <router-link
+-          :to="`/tags/?tag=${encodeURIComponent(item.key)}`"
++          :to="localePathOf('/tags/?tag=' + encodeURIComponent(item.key))"
+           :key="index"
+           :style="tagStyleList[index]"
+           :class="{active: item.key === tag}"
+@@ -16,9 +16,9 @@
+         <span :key="index+tags.length" />
+       </template>
+       <router-link
+-        to="/tags/"
++        :to="localePathOf('/tags/')"
+         v-if="length !== 'all' && tagsData.length > length"
+-      >更多...</router-link>
++      >{{ ui.moreTight }}</router-link>
+     </div>
+   </div>
+ </template>
+diff --git a/node_modules/vuepress-theme-vdoing/components/Footer.vue b/node_modules/vuepress-theme-vdoing/components/Footer.vue
+--- a/node_modules/vuepress-theme-vdoing/components/Footer.vue
++++ b/node_modules/vuepress-theme-vdoing/components/Footer.vue
+@@ -16,7 +16,7 @@
+     <a
+       href="https://github.com/xugaoyi/vuepress-theme-vdoing"
+       target="_blank"
+-      title="本站主题"
++      :title="ui.siteTheme"
+       >Vdoing</a
+     >
+     <template v-if="footer">
+@@ -33,7 +33,8 @@
+       return this.$themeConfig.social
+     },
+     footer() {
+-      return this.$themeConfig.footer
++      // 页脚按语言取：英文站用 themeConfig.locales['/en/'].footer（中文页脚里有中文链接与文案）
++      return (this.$themeLocaleConfig || {}).footer || this.$themeConfig.footer
+     }
+   }
+ }
+diff --git a/node_modules/vuepress-theme-vdoing/components/Home.vue b/node_modules/vuepress-theme-vdoing/components/Home.vue
+--- a/node_modules/vuepress-theme-vdoing/components/Home.vue
++++ b/node_modules/vuepress-theme-vdoing/components/Home.vue
+@@ -24,13 +24,15 @@
+           <p v-if="homeData.tagline" class="description">
+             {{ homeData.tagline }}
+           </p>
+-          <p class="action" v-if="homeData.actionText && homeData.actionLink">
+-            <NavLink class="action-button" :item="actionLink" />
++          <p class="action" v-if="hasActions">
++            <NavLink v-for="(action, index) in homeData.actions"  :key="index"
++              :class="action.actionClass || 'action-button'"
++              :item="{text: action.actionText, link: action.actionLink}" />
+           </p>
+         </header>
+ 
+         <!-- PC端features块 s -->
+-        <div class="features" v-if="hasFeatures && !isMQMobile">
++        <div class="features" v-if="hasFeatures" v-show="!isMQMobile">
+           <div
+             class="feature"
+             v-for="(feature, index) in homeData.features"
+@@ -162,7 +164,6 @@
+     </MainLayout>
+   </div>
+ </template>
+-
+ <script>
+ import NavLink from "@theme/components/NavLink";
+ import BScroll from "@better-scroll/core"
+@@ -182,7 +183,7 @@
+ export default {
+   data() {
+     return {
+-      isMQMobile: false,
++      isMQMobile: true,
+ 
+       slide: null,
+       currentPageIndex: 0,
+@@ -203,8 +204,12 @@
+     hasFeatures() {
+       return !!(this.homeData.features && this.homeData.features.length)
+     },
++    hasActions() {
++      return !!(this.homeData.actions && this.homeData.actions.length)
++    },
+     homeSidebarB() {
+-      const { htmlModules } = this.$themeConfig
++      // 按语言取自定义 html 块（英文站首页侧栏不能出现中文社群文案）
++      const htmlModules = this.$themeLocaleConfig.htmlModules || this.$themeConfig.htmlModules
+       return htmlModules ? htmlModules.homeSidebarB : ''
+     },
+     showBanner() { // 当分页不在第一页时隐藏banner栏
+@@ -233,12 +238,6 @@
+         return `background: url(${this.$withBase(bannerBg)}) center center / cover no-repeat`
+       }
+ 
+-    },
+-    actionLink() {
+-      return {
+-        link: this.homeData.actionLink,
+-        text: this.homeData.actionText
+-      };
+     }
+   },
+   components: { NavLink, MainLayout, PostList, UpdateArticle, BloggerBar, CategoriesBar, TagsBar, Pagination },
+diff --git a/node_modules/vuepress-theme-vdoing/components/Page.vue b/node_modules/vuepress-theme-vdoing/components/Page.vue
+--- a/node_modules/vuepress-theme-vdoing/components/Page.vue
++++ b/node_modules/vuepress-theme-vdoing/components/Page.vue
+@@ -96,7 +96,7 @@
+   },
+   methods: {
+     getShowStatus(prop) {
+-      const { htmlModules } = this.$themeConfig
++      const htmlModules = this.$themeLocaleConfig.htmlModules || this.$themeConfig.htmlModules
+       if (!htmlModules) return false
+       if (htmlModules[prop] === 'article') { // 仅文章页显示
+         return this.isArticle()
+diff --git a/node_modules/vuepress-theme-vdoing/components/PageEdit.vue b/node_modules/vuepress-theme-vdoing/components/PageEdit.vue
+--- a/node_modules/vuepress-theme-vdoing/components/PageEdit.vue
++++ b/node_modules/vuepress-theme-vdoing/components/PageEdit.vue
+@@ -9,10 +9,10 @@
+ 
+     <div class="tags" v-if="$themeConfig.tag !== false && tags && tags[0]">
+       <router-link
+-        :to="`/tags/?tag=${encodeURIComponent(item)}`"
++        :to="localePathOf('/tags/?tag=' + encodeURIComponent(item))"
+         v-for="(item, index) in tags"
+         :key="index"
+-        title="标签"
++        :title="ui.tags"
+         >#{{ item }}</router-link
+       >
+     </div>
+diff --git a/node_modules/vuepress-theme-vdoing/components/Pagination.vue b/node_modules/vuepress-theme-vdoing/components/Pagination.vue
+--- a/node_modules/vuepress-theme-vdoing/components/Pagination.vue
++++ b/node_modules/vuepress-theme-vdoing/components/Pagination.vue
+@@ -5,7 +5,7 @@
+       :class="{ disabled: currentPage === 1 }"
+       @click="goPrex()"
+     >
+-      <p>上一页</p>
++      <p>{{ ui.prevPage }}</p>
+     </span>
+ 
+     <!-- 分页在5页及以下时 -->
+@@ -34,7 +34,7 @@
+         class="ellipsis ell-two"
+         v-show="currentPage > 3"
+         @click="goIndex(currentPage - 2)"
+-        title="上两页"
++        :title="ui.prevTwo"
+       />
+       <!--这里没有使用v-if的原因是因为部署版本在当前页大于3时刷新页面出现了一些bug-->
+       <span
+@@ -58,7 +58,7 @@
+         class="ellipsis ell-four"
+         v-show="currentPage < pages - 2"
+         @click="goIndex(currentPage + 2)"
+-        title="下两页"
++        :title="ui.nextTwo"
+       />
+       <span
+         class="card-box"
+@@ -82,7 +82,7 @@
+       :class="{ disabled: currentPage === pages }"
+       @click="goNext()"
+     >
+-      <p>下一页</p>
++      <p>{{ ui.nextPage }}</p>
+     </span>
+   </div>
+ </template>
+diff --git a/node_modules/vuepress-theme-vdoing/layouts/Layout.vue b/node_modules/vuepress-theme-vdoing/layouts/Layout.vue
+--- a/node_modules/vuepress-theme-vdoing/layouts/Layout.vue
++++ b/node_modules/vuepress-theme-vdoing/layouts/Layout.vue
+@@ -69,7 +69,7 @@
+ 
+     <Buttons ref="buttons" @toggle-theme-mode="toggleThemeMode" />
+ 
+-    <BodyBgImg v-if="$themeConfig.bodyBgImg" />
++    <BodyBgImg v-if="$themeConfig.bodyBgImg" :themeMode="themeMode"/>
+ 
+     <!-- 自定义html插入左右下角的小窗口 -->
+     <div
+@@ -278,7 +278,7 @@
+   },
+   methods: {
+     getHtmlStr(module) {
+-      const { htmlModules } = this.$themeConfig
++      const htmlModules = this.$themeLocaleConfig.htmlModules || this.$themeConfig.htmlModules
+       return htmlModules ? htmlModules[module] : ''
+     },
+     setBodyClass() {
+diff --git a/node_modules/vuepress-theme-vdoing/components/BodyBgImg.vue b/node_modules/vuepress-theme-vdoing/components/BodyBgImg.vue
+--- a/node_modules/vuepress-theme-vdoing/components/BodyBgImg.vue
++++ b/node_modules/vuepress-theme-vdoing/components/BodyBgImg.vue
+@@ -8,17 +8,31 @@
+ <script>
+ import { type } from '../util'
+ export default {
++  props: {
++    themeMode: {
++      type: String,
++      default: 'auto'
++    }
++  },
+   data() {
+     return {
+       bgImg: '',
+-      opacity: 0.5
++      opacity: 0.5,
++      bodyBgMode: {},
++      bodyBgImg: ''
+     }
+   },
++  watch: {
++    themeMode() {
++      this.computeBgImg();
++    },
++  },
+   mounted() {
+-    let { bodyBgImg, bodyBgImgOpacity, bodyBgImgInterval = 15 } = this.$themeConfig
+-
++    let {bodyBgImg, bodyBgImgOpacity, bodyBgImgInterval = 15, bodyBgMode = {}} = this.$themeConfig
++    this.bodyBgMode = bodyBgMode;
+     if (type(bodyBgImg) === 'string') {
+-      this.bgImg = bodyBgImg
++      this.bodyBgImg = bodyBgImg;
++      this.computeBgImg();
+     } else if (type(bodyBgImg) === 'array') {
+       let count = 0
+       let timer = null
+@@ -43,6 +57,11 @@
+       this.opacity = bodyBgImgOpacity
+     }
+ 
++  },
++  methods: {
++    computeBgImg() {
++      this.bgImg = this.bodyBgMode[this.themeMode] || this.bodyBgImg;
++    }
+   }
+ }
+ </script>
+diff --git a/node_modules/vuepress-theme-vdoing/components/ArchivesPage.vue b/node_modules/vuepress-theme-vdoing/components/ArchivesPage.vue
+--- a/node_modules/vuepress-theme-vdoing/components/ArchivesPage.vue
++++ b/node_modules/vuepress-theme-vdoing/components/ArchivesPage.vue
+@@ -9,7 +9,7 @@
+         {{ $page.title }}
+       </h1>
+       <div class="count">
+-        总共 <i>{{ $sortPostsByDate.length }}</i> 篇文章
++        {{ ui.totalArticles }} <i>{{ $sortPostsByDate.length }}</i> {{ ui.articleUnit }}
+       </div>
+       <ul>
+         <template v-for="(item, index) in postsList">
+@@ -21,7 +21,7 @@
+             <h2>
+               {{ year }}
+               <span>
+-                <i>{{ countByYear[year] }}</i> 篇
++                <i>{{ countByYear[year] }}</i> {{ ui.yearUnit }}
+               </span>
+             </h2>
+           </li>

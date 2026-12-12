@@ -183,10 +183,14 @@ body .vuepress-plugin-demo-block__wrapper {
 	display: block;
 }
 
-// ==================== 顶部导航优化 ====================
-// 一级菜单收敛为 7 项后，这里做两件事：
-// 1) 下拉面板位置/宽度微调，避免最左侧菜单把面板顶出屏幕、长文案挤成一行；
-// 2) 窄屏（1280 / 1180 / 1024 常见笔记本宽度）逐级压缩字号与间距，保证一行放得下、不和站点名重叠。
+// ==================== 顶部导航（中英双语共用） ====================
+// 设计约束（改之前先读）：
+// 1. 一级菜单两版都固定 7 项，emoji + 短标签，顺序与语义一一对应；
+// 2. 英文标签天生比中文长、站点名 "Jpom Documentation" 也比 "Jpom项目运维" 宽，
+//    所以下面按屏宽逐级收紧「站点名字号 / 搜索框宽度 / 菜单字号 / 菜单间距」，
+//    保证 1024 ~ 1920 全程不溢出视口、不与站点名重叠
+//    （早期英文站在 1280 会把「语言切换」直接挤出屏幕、搜索框压住站点名）；
+// 3. 断点顺序必须由宽到窄（CSS 后者覆盖前者），窄断点只能更紧、不能更松。
 .navbar
 	.nav-dropdown
 		min-width 12rem
@@ -206,20 +210,55 @@ body .vuepress-plugin-demo-block__wrapper {
 		opacity 0.75
 		letter-spacing 0.02em
 
-@media (max-width 1320px)
-	.navbar .nav-links .nav-item
-		margin-left 1rem
+// 1440px 及以下的笔记本：先让出搜索框宽度与菜单间距
+@media (max-width 1440px)
+	.navbar
+		.site-name
+			font-size 1.18rem
+			margin-right 0.5rem
 
+		.search-box input
+			width 8rem
+
+		.nav-links
+			.nav-item
+				margin-left 0.9rem
+
+			.nav-item .dropdown-title,
+			.nav-item > a
+				font-size 0.86rem
+
+// 1300px 及以下：进一步压缩（1280/1366 笔记本是最常见的溢出区间）
+@media (max-width 1300px)
+	.navbar
+		padding-left 1.25rem
+		padding-right 1.25rem
+
+		.links
+			padding-left 1rem
+
+		.site-name
+			font-size 1rem
+
+		.search-box input
+			width 7rem
+
+		.nav-links
+			.nav-item
+				margin-left 0.7rem
+
+			.nav-item .dropdown-title,
+			.nav-item > a
+				font-size 0.84rem
+
+// 1200px 及以下：站点名让位（保留 logo 回首页），菜单再紧一档
 @media (max-width 1200px)
 	.navbar
-		padding-left 1rem
-		padding-right 1rem
+		.site-name
+			display none
 
 		.links
 			padding-left 0.75rem
-
-		.site-name
-			font-size 1.15rem
 
 		.nav-links
 			.nav-item
@@ -227,24 +266,31 @@ body .vuepress-plugin-demo-block__wrapper {
 
 			.nav-item .dropdown-title,
 			.nav-item > a
-				font-size 0.84rem
-
-		.search-box input
-			width 7.5rem
-
-@media (max-width 1080px)
+				font-size 0.84rem// 1023px 及以下（平板 / 分屏）：7 个一级菜单 + 语言切换放不下一行，
+// 收进左侧汉堡菜单（vdoing 自带的移动端导航，含语言切换），与 <=719px 的行为一致。
+@media (max-width 1023px)
 	.navbar
-		.site-name
+		.nav-links
 			display none
 
 		.links
-			padding-left 1rem
-
+			padding-left 0.5rem
+	// 顶部导航收起后，左侧边栏顶部提供同一份一级菜单与语言切换（vdoing 原本只在 <=719px 显示）。
+	// sticky 是为了让侧边栏按当前文章滚动时，这块菜单始终贴顶可见。
+	.sidebar
 		.nav-links
-			.nav-item
-				margin-left 0.75rem
-
-			.nav-item .dropdown-title,
-			.nav-item > a
-				font-size 0.86rem
-
+			display block !important
+			position sticky
+			top 0
+			z-index 5
+			background var(--mainBg)
+			padding-left 1rem
+			padding-right 1rem
+// 窄屏（平板/手机）里正文表格比视口宽时，改为表格内部横向滚动，
+// 避免整页出现横向滚动条（中英文共用，未改动桌面端表格样式）。
+@media (max-width 1023px)
+	.theme-vdoing-content
+		table
+			display block
+			width 100%
+			overflow-x auto

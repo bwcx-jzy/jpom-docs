@@ -7,7 +7,8 @@ const busuanziKey = [
   {
     className: 'page-view',
     id: 'busuanzi_value_page_pv',
-    title: '本文浏览量'
+    title: '本文浏览量', // 中文兜底；实际按语言取 ui.pageViews
+    titleKey: 'pageViews'
   }
   // {
   //   className: "page-site-view",
@@ -82,6 +83,15 @@ export default {
     }
   },
   methods: {
+    /**
+     * 主题文案：当前语言（themeConfig.locales[path].ui）优先，其次 themeConfig.ui，最后中文兜底
+     * 说明：英文站的 title 提示语不能出现中文，所以这里统一走 ui 表
+     */
+    uiText(key, fallback) {
+      const localeUi = (this.$themeLocaleConfig && this.$themeLocaleConfig.ui) || {}
+      const themeUi = (this.$themeConfig && this.$themeConfig.ui) || {}
+      return localeUi[key] || themeUi[key] || fallback
+    },
     /**
      * 初始化页面信息
      */
@@ -168,11 +178,11 @@ export default {
           pageView.innerHTML =
             '<a style="color: #888; margin-left: 3px" href="javascript:;" id="' +
             item.id +
-            '" class="view-data"><i title="正在获取..." class="loading iconfont icon-loading"></i></a>'
+            '" class="view-data"><i title="' + this.uiText('loading', '正在获取...') + '" class="loading iconfont icon-loading"></i></a>'
         } else {
           // 创建访问量的元素
           let template = document.createElement('div')
-          template.title = item.title
+          template.title = this.uiText(item.titleKey, item.title)
           template.className = item.className + ' iconfont icon-view'
           template.style.float = 'left'
           template.style.marginLeft = '20px'
@@ -180,7 +190,7 @@ export default {
           template.innerHTML =
             '<a style="color: #888; margin-left: 3px" href="javascript:;" id="' +
             item.id +
-            '" class="view-data"><i title="正在获取..." class="loading iconfont icon-loading"></i></a>'
+            '" class="view-data"><i title="' + this.uiText('loading', '正在获取...') + '" class="loading iconfont icon-loading"></i></a>'
           // 添加 loading 效果
           let style = document.createElement('style')
           style.innerHTML = `@keyframes turn {
@@ -210,7 +220,7 @@ export default {
         words.innerHTML = `<a href="javascript:;" style="margin-left: 3px; color: #888">${wordsCount}</a>`
       } else {
         let template = document.createElement('div')
-        template.title = '文章字数'
+        template.title = this.uiText('words', '文章字数')
         template.className = 'book-words iconfont icon-book'
         template.style.float = 'left'
         template.style.marginLeft = '20px'
@@ -229,7 +239,7 @@ export default {
         reading.innerHTML = `<a href="javascript:;" style="margin-left: 3px; color: #888">${readTimeCount}</a>`
       } else {
         let template = document.createElement('div')
-        template.title = '预阅读时长'
+        template.title = this.uiText('readTime', '预阅读时长')
         template.className = 'reading-time iconfont icon-shijian'
         template.style.float = 'left'
         template.style.marginLeft = '20px'
