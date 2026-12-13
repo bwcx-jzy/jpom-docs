@@ -63,6 +63,17 @@ Jpom **2.11.13 fixes several security vulnerabilities** (including CVE-2026-1202
   <a class="become-sponsor" href="/en/pages/aishop/">AI subscription top-up</a>
 </p>
 
+<!-- Homepage ad slot: AiShop (https://aishop.jpom.top/ ), styles in .vuepress/styles/ad.styl (.aishop-banner) -->
+<a class="aishop-banner" href="https://aishop.jpom.top/" target="_blank" rel="noopener nofollow">
+  <span class="aishop-banner-mark">A</span>
+  <span class="aishop-banner-body">
+    <span class="aishop-banner-title">AiShop · AI Subscriptions<i class="aishop-banner-tag">Sponsored</i></span>
+    <span class="aishop-banner-desc">ChatGPT Plus / Pro card-code top-ups, Gemini Pro / Ultra activation · Alipay / WeChat payment, code issued instantly</span>
+  </span>
+  <span class="aishop-banner-cta">View site →</span>
+</a>
+
+
 <style lang="stylus">
 .action-button-diy
 	margin 0.5rem 0 0 0.5rem

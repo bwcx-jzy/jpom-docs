@@ -1,5 +1,11 @@
-// 通过 config/themeConfig.ts 的 htmlModules 字段注入页面（左侧边栏广告位 sidebarT 已下架）
+// 通过 config/themeConfig.ts 的 htmlModules 字段注入页面
 // 中英各一份：英文站用 locales['/en/'].htmlModules，避免首页侧栏出现中文社群文案。
+// 当前投放：自家站点 AiShop（https://aishop.jpom.top/ ）
+//   - sidebarT 所有文档页左侧边栏顶部（赞助商广告位，原 5 个赞助商轮播已下架，现在只放 AiShop 一张卡）
+//   - 首页广告位在 docs/index.md、docs/en/index.md 的 .aishop-banner 横幅里：
+//     首页右侧栏被 index.md 自己的 .main-right{display: none} 关掉了，homeSidebarB 不会渲染，
+//     所以首页投放放在横幅上；哪天恢复右侧栏，可把首页卡片挪回 homeSidebarB。
+// 样式在 styles/ad.styl（由 styles/index.styl 通过 @require 引进来），改文案时中英两份同步改。
 
 import { VdoingThemeConfig } from "vuepress-theme-vdoing/types";
 /** 插入自定义html模块 (可用于插入广告模块等)
@@ -21,7 +27,34 @@ import { VdoingThemeConfig } from "vuepress-theme-vdoing/types";
  * ②注：windowLB 和 windowRB：1.展示区块宽高最大是200*200px。2.请给自定义元素定一个不超过200px的固定宽高。3.在屏宽小于960px时无论如何都不会显示。
  */
 
+// 文档页左侧边栏顶部：AiShop 投放卡（中文）
+const sidebarAdZh = `
+  <div class="aishop-ad-wrap">
+    <a class="aishop-ad" href="https://aishop.jpom.top/" target="_blank" rel="noopener nofollow">
+      <span class="aishop-ad-tag">赞助商广告</span>
+      <span class="aishop-ad-brand"><span class="aishop-ad-mark">A</span>AiShop · AI 订阅充值</span>
+      <span class="aishop-ad-title">ChatGPT Plus / Pro 直充</span>
+      <span class="aishop-ad-desc">支付宝 / 微信付款，付款后秒发卡密</span>
+      <span class="aishop-ad-cta">去看看 →</span>
+    </a>
+    <button type="button" class="aishop-ad-close" aria-label="关闭广告" onclick="this.closest('.aishop-ad-wrap').remove()">收</button>
+  </div>`;
+
+// 文档页左侧边栏顶部：AiShop 投放卡（英文）
+const sidebarAdEn = `
+  <div class="aishop-ad-wrap">
+    <a class="aishop-ad" href="https://aishop.jpom.top/" target="_blank" rel="noopener nofollow">
+      <span class="aishop-ad-tag">Sponsored</span>
+      <span class="aishop-ad-brand"><span class="aishop-ad-mark">A</span>AiShop · AI Subscriptions</span>
+      <span class="aishop-ad-title">ChatGPT Plus / Pro top-up</span>
+      <span class="aishop-ad-desc">Alipay / WeChat payment, card code issued instantly</span>
+      <span class="aishop-ad-cta">View site →</span>
+    </a>
+    <button type="button" class="aishop-ad-close" aria-label="Close ad" onclick="this.closest('.aishop-ad-wrap').remove()">×</button>
+  </div>`;
+
 const htmlModule: VdoingThemeConfig["htmlModules"] = {
+  sidebarT: sidebarAdZh,
   homeSidebarB: `<div style="padding: 0.95rem">
          <p style="
            color: var(--textColor);
@@ -33,9 +66,6 @@ const htmlModule: VdoingThemeConfig["htmlModules"] = {
          <img  loading="lazy" src="/images/wx_qrcode2.png"  style="width:100%;" />
          添加小助手：备注 <b>Jpom</b> 进群
         </div>`,
-  // sidebarT（所有页面左侧边栏顶部）广告位已整体下架，不再渲染。
-  // 如后续要恢复赞助商轮播，按下面注释里的旧结构回填即可（原图见 docs/.vuepress/public/images/friends/ad/）：
-  // sidebarT: `<div style="width:230px;margin:0 auto;display:flex;flex-direction: column;">…</div>`,
   // 万维广告
   pageT: `
   <div class="wwads-cn wwads-horizontal page-wwads" data-id="188" style="display: flex !important"></div>
@@ -52,6 +82,7 @@ const htmlModule: VdoingThemeConfig["htmlModules"] = {
 };
 
 export const htmlModulesEn: VdoingThemeConfig["htmlModules"] = {
+  sidebarT: sidebarAdEn,
   homeSidebarB: `<div style="padding: 0.95rem">
          <p style="
            color: var(--textColor);

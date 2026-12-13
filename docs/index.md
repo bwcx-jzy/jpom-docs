@@ -67,6 +67,17 @@ Jpom **2.11.13 已修复多项安全漏洞**（含 CVE-2026-120201 等，最高 
   <a class="become-sponsor" href="/pages/aishop/">AI 订阅代充</a>
 </p>
 
+<!-- 首页广告位：AiShop（https://aishop.jpom.top/ ），样式见 .vuepress/styles/ad.styl 的 .aishop-banner -->
+<a class="aishop-banner" href="https://aishop.jpom.top/" target="_blank" rel="noopener nofollow">
+  <span class="aishop-banner-mark">A</span>
+  <span class="aishop-banner-body">
+    <span class="aishop-banner-title">AiShop · AI 订阅充值<i class="aishop-banner-tag">赞助商广告</i></span>
+    <span class="aishop-banner-desc">ChatGPT Plus / Pro 卡密直充、Gemini Pro / Ultra 开卡 · 支付宝 / 微信付款，付款后秒发卡密</span>
+  </span>
+  <span class="aishop-banner-cta">去看看 →</span>
+</a>
+
+
 <style lang="stylus">
 .action-button-diy
 	margin 0.5rem 0 0 0.5rem
