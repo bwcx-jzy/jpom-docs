@@ -57,6 +57,8 @@ PKG_SHA1_ARG=""
 PKG_VERSION=""
 UNIT="jpom-agent.service"
 UNIT_FILE_ARG=""
+INSTANCE_ARG=""
+UNIT_VERIFY_REASON=""
 RUN_USER="${SUDO_USER:-$(id -un 2>/dev/null || echo "")}"
 RUN_GROUP=""
 DRY_RUN=0
@@ -214,7 +216,11 @@ Jpom 插件端引擎一键切换（Java <-> Go）
   --version VER      目标版本号（仅在线下载用；缺省取 versions.<channel>.tag）
   --channel NAME     release | beta，默认 release
   --unit NAME        systemd 单元名，默认 jpom-agent.service
-                     只有 ExecStart/WorkingDirectory 指向本 --base 的单元才会被接管
+                     只有 ExecStart 的任一参数指向本 --base 的单元才会被接管
+                     包内 install-service.sh 只认 jpom-agent.service / jpom-agent-<N>.service，
+                     其它名字（如演练用的 jpom-agent-drill-1.service）自动改走兜底改写
+  --instance N       显式实例号；默认由 --unit 推导（jpom-agent.service→1，jpom-agent-<N>.service→N）
+                     与 --unit 不一致会直接报错，避免安装器写到默认单元上
   --unit-file PATH   显式指定单元文件路径（默认查 /etc/systemd/system 等标准位置）
   --user USER        服务运行用户，默认 $SUDO_USER（无则当前用户）
   --group GROUP      服务运行组，默认该用户主组
@@ -231,6 +237,12 @@ Jpom 插件端引擎一键切换（Java <-> Go）
   * 或直接写 jpom.authorize.authorize: <上面那串 sha1>（Java/Go 两端都认）；
   * 两者都空时新引擎首次启动会自行生成 data/agent_authorize.json（已豁免指纹），
     但 /info 拿不到 200，健康检查只能降级为「进程引擎 + 端口监听」。
+
+多实例与复制出来的演练目录（重要）：
+  * bin/Agent.sh 用固定 PID_TAG（默认 JPOM_AGENT_APPLICATION）按 ps 全局匹配进程，
+    复制出来的目录如果沿用同一个 PID_TAG，它的 stop 会把你现役的 Java 插件端一起杀掉；
+    多实例/演练副本请改副本里的 PID_TAG，或用独立用户/独立机器；
+  * 单元名不是 jpom-agent.service / jpom-agent-<N>.service 时，安装器写不了，脚本只做兜底改写。
 
 data/ 指纹规则：
   只比对 data/*.json，豁免 data/INSTALL.json、data/agent_authorize.json、
@@ -316,6 +328,11 @@ parse_args() {
 			UNIT_FILE_ARG="$2"
 			shift 2
 			;;
+		--instance)
+			[ "$#" -ge 2 ] || die 2 "--instance 需要一个实例号（1、2、3…）"
+			INSTANCE_ARG="$2"
+			shift 2
+			;;
 		--user)
 			[ "$#" -ge 2 ] || die 2 "--user 需要一个用户名"
 			RUN_USER="$2"
@@ -383,6 +400,22 @@ parse_args() {
 		case "$UNIT_FILE_ARG" in
 		*[[:cntrl:]]*) die 2 "--unit-file 不能包含换行或控制字符" ;;
 		esac
+	fi
+	if [ -n "$INSTANCE_ARG" ]; then
+		case "$INSTANCE_ARG" in
+		''|*[!0-9]*) die 2 "--instance 必须是正整数（1、2、3…），当前：$INSTANCE_ARG" ;;
+		0*) die 2 "--instance 必须是正整数（1、2、3…），当前：$INSTANCE_ARG" ;;
+		esac
+		if [ "$INSTANCE_ARG" -lt 1 ]; then
+			die 2 "--instance 必须是正整数（1、2、3…），当前：$INSTANCE_ARG"
+		fi
+		local_user_instance=$(unit_instance_of_name "$UNIT")
+		if [ -n "$local_user_instance" ] && [ "$local_user_instance" != "$INSTANCE_ARG" ]; then
+			die 2 "--instance $INSTANCE_ARG 与 --unit $UNIT 推导出的实例号 $local_user_instance 不一致"
+		fi
+		if [ -z "$local_user_instance" ] && [ "$(installer_unit_for_instance "$INSTANCE_ARG")" != "$UNIT" ]; then
+			die 2 "--instance $INSTANCE_ARG 对应单元 $(installer_unit_for_instance "$INSTANCE_ARG")，与 --unit $UNIT 不一致"
+		fi
 	fi
 	case "$RUN_USER" in
 	*[[:cntrl:]]*) die 2 "--user 不能包含换行或控制字符" ;;
@@ -705,6 +738,143 @@ unit_workdir() { # <unit_path> -> WorkingDirectory（可能为空）
 	printf '%s' "$wd"
 }
 
+# unit_instance_of_name：把单元名映射成 install-service.sh 认的实例号
+#   jpom-agent.service -> 1；jpom-agent-<N>.service -> N；其它名字 -> 空（安装器写不了）
+unit_instance_of_name() {
+	local n=""
+	case "$1" in
+	jpom-agent.service) printf '1' ;;
+	jpom-agent-*.service)
+		# 只认纯数字且不以 0 开头的实例号；jpom-agent-drill-1.service 这类自定义名返回空
+		n="${1#jpom-agent-}"
+		n="${n%.service}"
+		case "$n" in
+		''|*[!0-9]*|0*) printf '' ;;
+		*) printf '%s' "$n" ;;
+		esac
+		;;
+	*) printf '' ;;
+	esac
+}
+
+# installer_unit_for_instance：install-service.sh --instance N 会写哪个单元
+installer_unit_for_instance() {
+	if [ "${1:-1}" = "1" ]; then
+		printf 'jpom-agent.service'
+	else
+		printf 'jpom-agent-%s.service' "$1"
+	fi
+}
+
+# unit_execstart_display：给日志用的一行 ExecStart（不带 argv[]/path= 之类的结构噪音）
+unit_execstart_display() {
+	local up="$1" show="" line=""
+	if have systemctl; then
+		show=$(systemctl show -p ExecStart "$UNIT" 2>/dev/null || true)
+	fi
+	if [ -n "$show" ]; then
+		line=$(printf '%s\n' "$show" | tr ';' '\n' | sed -n 's/.*argv\[\][[:space:]]*=[[:space:]]*//p' | head -1)
+	fi
+	if [ -z "$line" ] && [ -r "$up" ]; then
+		line=$(grep -E '^ExecStart=' "$up" 2>/dev/null | head -1 | sed 's/^ExecStart=//')
+	fi
+	printf '%s' "$line" | sed 's/[[:space:]]*$//'
+}
+
+# units_snapshot <outfile> <dir>...：记录目录下所有 *.service 的 sha256，并把内容留底
+units_snapshot() {
+	local out="$1" dir="" f="" key=""
+	shift
+	: >"$out" 2>/dev/null || return 0
+	mkdir -p "$TMPD/unitsnap" 2>/dev/null || true
+	for dir in "$@"; do
+		[ -d "$dir" ] || continue
+		for f in "$dir"/*.service; do
+			[ -f "$f" ] || continue
+			key=$(printf '%s' "$f" | tr '/' '_')
+			cp -f "$f" "$TMPD/unitsnap/$key" 2>/dev/null || true
+			printf '%s\t%s\n' "$(sha256sum "$f" 2>/dev/null | awk '{print $1}')" "$f" >>"$out"
+		done
+	done
+	return 0
+}
+
+# units_snapshot_diff <before> <target>：其它单元被改/删的列表
+units_snapshot_diff() {
+	local before="$1" target="$2" hash="" path=""
+	[ -f "$before" ] || return 0
+	while IFS=$'\t' read -r hash path; do
+		[ -n "$path" ] || continue
+		[ "$path" = "$target" ] && continue
+		if [ ! -f "$path" ]; then
+			printf 'deleted:%s\n' "$path"
+			continue
+		fi
+		if [ "$(sha256sum "$path" 2>/dev/null | awk '{print $1}')" != "$hash" ]; then
+			printf 'modified:%s\n' "$path"
+		fi
+	done <"$before"
+	return 0
+}
+
+# units_snapshot_restore <before> [skip]：把快照里除 skip 之外的单元还原回去
+units_snapshot_restore() {
+	local before="$1" skip="${2:-}" hash="" path="" key=""
+	[ -f "$before" ] || return 0
+	while IFS=$'\t' read -r hash path; do
+		[ -n "$path" ] || continue
+		[ "$path" = "$skip" ] && continue
+		key=$(printf '%s' "$path" | tr '/' '_')
+		[ -f "$TMPD/unitsnap/$key" ] || continue
+		cp -f "$TMPD/unitsnap/$key" "$path" 2>/dev/null || true
+	done <"$before"
+	return 0
+}
+
+# verify_unit_write <engine> <unit_path>：写单元之后必须成立的三件事
+#   1) 写的就是 --unit 那个单元（文件名一致），没有默默改写别的单元
+#   2) ExecStart 指向 <base>/bin/AgentGo.sh（java 方向是 Agent.sh）
+#   3) 归属判定仍然成立（D1/D5 规则）
+verify_unit_write() {
+	local engine="$1" up="$2" script="Agent.sh" expect="" exec_line="" argv=""
+	[ "$engine" = "go" ] && script="AgentGo.sh"
+	expect="$BASE/bin/$script"
+	UNIT_VERIFY_REASON=""
+	if [ "$(basename "$up")" != "$UNIT" ]; then
+		UNIT_VERIFY_REASON="写回的目标单元是 $(basename "$up")，不是 --unit $UNIT"
+		return 1
+	fi
+	if [ ! -f "$up" ]; then
+		UNIT_VERIFY_REASON="目标单元文件不存在：$up"
+		return 1
+	fi
+	exec_line=$(grep -E '^ExecStart=' "$up" 2>/dev/null | head -1 | sed 's/^ExecStart=//')
+	case "$exec_line" in
+	*"$expect"*) ;;
+	*)
+		UNIT_VERIFY_REASON="单元 ExecStart=$exec_line 未指向 $expect"
+		return 1
+		;;
+	esac
+	if have systemctl; then
+		argv=$(unit_execstart_tokens "$up" 2>/dev/null | tr '\n' ' ')
+		if [ -n "$argv" ]; then
+			case "$argv" in
+			*"$expect"*) ;;
+			*)
+				UNIT_VERIFY_REASON="systemctl show 的 ExecStart 里没有 $expect（实际：$argv）"
+				return 1
+				;;
+			esac
+		fi
+	fi
+	if ! unit_ownership "$up" >/dev/null 2>&1; then
+		UNIT_VERIFY_REASON="写后归属校验失败：$UNIT_OWNER_REASON"
+		return 1
+	fi
+	return 0
+}
+
 # unit_ownership <unit_path>：这个单元是不是本次 --base 的
 #   0 = 属于；1 = 不属于；2 = 无法判定（归属说明写入 UNIT_OWNER_REASON）
 # 只按单元名认领会误伤同机其它插件端：单元名可以重名，同名单元可能正托管着别的目录。
@@ -716,7 +886,7 @@ unit_ownership() {
 	UNIT_OWNER_REASON=""
 	base_real=$(normalize_path "$BASE" 2>/dev/null || printf '%s' "$BASE")
 	wd=$(unit_workdir "$up" 2>/dev/null || true)
-	tokens=$(unit_execstart_tokens "$up" 2>/dev/null || true)
+	tokens=$(unit_execstart_tokens "$up" 2>/dev/null | awk '!seen[$0]++')
 	if [ -z "$tokens" ] && [ -z "$wd" ]; then
 		UNIT_OWNER_REASON="单元里解析不到 ExecStart/WorkingDirectory，无法判定归属（按外来单元处理）"
 		return 2
@@ -750,7 +920,7 @@ unit_ownership() {
 			return 0
 		fi
 	fi
-	UNIT_OWNER_REASON="ExecStart=${seen# } / WorkingDirectory=${wd:-<空>} 均未指向 $base_real"
+	UNIT_OWNER_REASON="ExecStart=$(unit_execstart_display "$up") / WorkingDirectory=${wd:-<空>} 均未指向 $base_real"
 	return 1
 }
 
@@ -1422,15 +1592,58 @@ svc_stop() { # engine
 	return 0
 }
 
+# svc_install_unit <engine>：把目标单元改写成 engine 对应的启动入口
+# 写单元之前必须同时满足：① 目标文件名 == --unit（没走错单元）② 归属判定通过（D1/D5）
+# 写完必须校验：目标单元 ExecStart 指向 <base>/bin/AgentGo.sh、且**没有别的单元被顺手改掉**。
+# 官方 install-service.sh 只认 --instance（jpom-agent.service / jpom-agent-<N>.service），
+# 不传 --instance 时它一律写默认单元——非默认单元名会因此改到现役默认单元上（D6）。
 svc_install_unit() { # engine
 	local engine="$1" up="" installer="$BASE/bin/install-service.sh" pending=0
+	local inst="" installer_unit="" snap="$TMPD/units-before.txt" changed="" script="Agent.sh"
+	[ "$engine" = "go" ] && script="AgentGo.sh"
 	up=$(unit_path_for_write)
+	UNIT_VERIFY_REASON=""
+
+	# ① 目标单元名必须就是 --unit；② 归属判定必须通过
+	if [ "$(basename "$up")" != "$UNIT" ]; then
+		UNIT_VERIFY_REASON="目标单元文件名 $(basename "$up") 与 --unit $UNIT 不一致"
+		warn "拒绝写单元：$UNIT_VERIFY_REASON"
+		return 1
+	fi
+	if ! unit_ownership "$up" >/dev/null 2>&1; then
+		UNIT_VERIFY_REASON="目标单元不属于本 base：$UNIT_OWNER_REASON"
+		warn "拒绝写单元：$UNIT_VERIFY_REASON"
+		return 1
+	fi
+
+	# 派生安装器的 --instance：jpom-agent.service -> 1，jpom-agent-<N>.service -> N
+	if [ -n "$INSTANCE_ARG" ]; then
+		inst="$INSTANCE_ARG"
+	else
+		inst=$(unit_instance_of_name "$UNIT")
+	fi
+
 	# dry-run 时安装包还没解压，"包内是否带 install-service.sh" 直接看包内容
 	if [ ! -f "$installer" ] && [ "$DRY_RUN" = "1" ] && [ -n "${PKG_PATH:-}" ] && [ -f "$PKG_PATH" ]; then
 		if tar -tzf "$PKG_PATH" 2>/dev/null | grep -qE '(^|/)bin/install-service\.sh$'; then
 			pending=1
 		fi
 	fi
+
+	# 单元名不是安装器认识的那两种时，安装器只会写默认单元，必须走兜底改写
+	if [ -f "$installer" ] || [ "$pending" = "1" ]; then
+		if [ -z "$inst" ]; then
+			warn "单元名 $UNIT 不是 jpom-agent.service / jpom-agent-<N>.service：包内安装器只能写这两种名字，改用兜底改写（不会碰默认单元 jpom-agent.service）"
+			installer=""
+		else
+			installer_unit=$(installer_unit_for_instance "$inst")
+			if [ "$installer_unit" != "$UNIT" ]; then
+				warn "install-service.sh --instance $inst 会写 $installer_unit，与 --unit $UNIT 不一致，改用兜底改写"
+				installer=""
+			fi
+		fi
+	fi
+
 	if [ -f "$installer" ] || [ "$pending" = "1" ]; then
 		local -a extra=()
 		[ -n "$RUN_USER" ] && extra+=(--user "$RUN_USER")
@@ -1438,24 +1651,55 @@ svc_install_unit() { # engine
 		if [ -n "$UNIT_FILE_ARG" ] && grep -q -- '--unit-file' "$BASE/bin/install-service.sh" 2>/dev/null; then
 			extra+=(--unit-file "$UNIT_FILE_ARG")
 		fi
-		say "使用包内单元安装器：bash $installer --base \"$BASE\" --engine $engine --force"
+		say "使用包内单元安装器：bash $installer --base \"$BASE\" --engine $engine --instance $inst --force（目标单元 $UNIT）"
 		if [ "$DRY_RUN" = "1" ]; then
-			say "[dry-run] 之后向单元注入 Environment= 并 chmod 600（若含密钥），再 systemctl daemon-reload && systemctl start $UNIT"
+			say "[dry-run] 之后校验 $UNIT 的 ExecStart 指向 $BASE/bin/$script，再注入 Environment= 并 chmod 600，最后 systemctl daemon-reload && systemctl start $UNIT"
 			return 0
 		fi
-		if ! bash "$installer" --base "$BASE" --engine "$engine" --force ${extra[@]+"${extra[@]}"}; then
+		units_snapshot "$snap" "$(dirname "$up")" /etc/systemd/system
+		if ! bash "$installer" --base "$BASE" --engine "$engine" --instance "$inst" --force ${extra[@]+"${extra[@]}"}; then
+			warn "install-service.sh 执行失败，还原其它单元后回滚"
+			units_snapshot_restore "$snap" "$up"
 			return 1
 		fi
+		systemctl daemon-reload >/dev/null 2>&1 || warn "systemctl daemon-reload 失败"
+		changed=$(units_snapshot_diff "$snap" "$up")
+		if [ -n "$changed" ]; then
+			warn "安装器改动了不该动的单元（已还原）：$changed"
+			units_snapshot_restore "$snap" "$up"
+			UNIT_VERIFY_REASON="安装器改写了其它单元：$changed"
+			return 1
+		fi
+		if ! verify_unit_write "$engine" "$up"; then
+			warn "单元写后校验失败：$UNIT_VERIFY_REASON"
+			units_snapshot_restore "$snap" "$up"
+			return 1
+		fi
+		say "单元写后校验通过：$UNIT 的 ExecStart 指向 $BASE/bin/$script（--instance $inst）"
 		return 0
 	fi
+
 	if [ "$DRY_RUN" = "1" ]; then
-		say "[dry-run] 未拿到带 install-service.sh 的包，将按兜底方式直接改写单元 $up 的 ExecStart/ExecStop 指向 $engine"
+		say "[dry-run] 将按兜底方式改写单元 $up 的 ExecStart/ExecStop 指向 $engine，并校验 $UNIT 的 ExecStart 指向 $BASE/bin/$script"
 		return 0
 	fi
+	units_snapshot "$snap" "$(dirname "$up")"
 	if ! rewrite_unit_engine "$up" "$engine"; then
 		return 1
 	fi
 	systemctl daemon-reload >/dev/null 2>&1 || warn "systemctl daemon-reload 失败"
+	changed=$(units_snapshot_diff "$snap" "$up")
+	if [ -n "$changed" ]; then
+		warn "改写单元时动到了别的单元（已还原）：$changed"
+		units_snapshot_restore "$snap" "$up"
+		UNIT_VERIFY_REASON="改写了其它单元：$changed"
+		return 1
+	fi
+	if ! verify_unit_write "$engine" "$up"; then
+		warn "单元写后校验失败：$UNIT_VERIFY_REASON"
+		return 1
+	fi
+	say "单元写后校验通过：$UNIT 的 ExecStart 指向 $BASE/bin/$script（兜底改写）"
 	return 0
 }
 
@@ -1756,6 +2000,17 @@ precheck() {
 		die 3 "无法判定当前引擎（既没有 bin/Agent.sh 也没有 bin/agent）：$BASE"
 	fi
 	say "当前引擎：$FROM_ENGINE"
+	# 多实例/副本风险：Agent.sh 用固定 PID_TAG 全局匹配进程，副本的 stop 会命中现役插件端
+	if [ -r "$BASE/bin/Agent.sh" ]; then
+		local tag="JPOM_AGENT_APPLICATION" running=0
+		if grep -q "PID_TAG=\"$tag\"" "$BASE/bin/Agent.sh" 2>/dev/null; then
+			running=$(ps -eo args= 2>/dev/null | grep -c -- "$tag" || true)
+			if [ "${running:-0}" -gt 1 ]; then
+				warn "检测到 $running 个带 $tag 标记的 Java 插件端进程：Agent.sh stop 按这个标记批量命中，副本/多实例会误杀现役插件端"
+				warn "  多实例或复制出来的演练目录，请把副本里 bin/Agent.sh 的 PID_TAG 改成独立值，或用独立用户/独立机器"
+			fi
+		fi
+	fi
 	if [ "$FROM_ENGINE" = "$TARGET_ENGINE" ]; then
 		finish 0 "noop" "已是 $TARGET_ENGINE 引擎，无需切换"
 	fi
