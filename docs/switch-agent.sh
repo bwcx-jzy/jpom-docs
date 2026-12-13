@@ -45,6 +45,9 @@ DOWNLOAD_HOST="d2.jpom.download"
 VERSIONS_TAG_URL="https://jpom.top/docs"
 HEALTH_TIMEOUT=60
 HEALTH_TIMEOUT_ROLLBACK=20
+STOP_TIMEOUT=20
+STOP_GRACE=5
+STOP_TIMED_OUT=0
 
 # --- 运行时状态（同时供 --json 结果输出）---
 BASE=""
@@ -161,7 +164,7 @@ step() {
 
 emit_json() {
 	local code="$1" msg="$2"
-	printf '{"result":"%s","exitCode":%s,"scriptVersion":"%s","from":"%s","to":"%s","base":"%s","dataDir":"%s","version":"%s","channel":"%s","unit":"%s","systemd":%s,"dryRun":%s,"backup":"%s","log":"%s","health":{"mode":"%s","engine":"%s","version":"%s","port":"%s"},"data":{"before":"%s","after":"%s","match":"%s","exempt":"%s","allowInit":%s},"unitOwned":%s,"rolledBack":%s,"message":"%s"}\n' \
+	printf '{"result":"%s","exitCode":%s,"scriptVersion":"%s","from":"%s","to":"%s","base":"%s","dataDir":"%s","version":"%s","channel":"%s","unit":"%s","systemd":%s,"dryRun":%s,"backup":"%s","log":"%s","health":{"mode":"%s","engine":"%s","version":"%s","port":"%s"},"data":{"before":"%s","after":"%s","match":"%s","exempt":"%s","allowInit":%s},"unitOwned":%s,"stopTimedOut":%s,"rolledBack":%s,"message":"%s"}\n' \
 		"$(json_escape "$RESULT")" "$code" "$(json_escape "$SCRIPT_VERSION")" \
 		"$(json_escape "$FROM_ENGINE")" "$(json_escape "$TARGET_ENGINE")" \
 		"$(json_escape "$BASE")" "$(json_escape "$DATA_DIR")" \
@@ -172,7 +175,7 @@ emit_json() {
 		"$(json_escape "$HEALTH_VERSION")" "$(json_escape "$HEALTH_PORT")" \
 		"$(json_escape "$DATA_FP_BEFORE")" "$(json_escape "$DATA_FP_AFTER")" "$(json_escape "$DATA_FP_MATCH")" \
 		"$(json_escape "$DATA_EXEMPT_FILES")" "$ALLOW_DATA_INIT" \
-		"$USED_SYSTEMD" "$ROLLBACK_DONE" "$(json_escape "$msg")"
+		"$USED_SYSTEMD" "$STOP_TIMED_OUT" "$ROLLBACK_DONE" "$(json_escape "$msg")"
 }
 
 # finish <code> <result> <message>
@@ -230,6 +233,8 @@ Jpom 插件端引擎一键切换（Java <-> Go）
   --json             结果以单个 JSON 输出到 stdout（过程日志走 stderr 与 --log 文件）
   --log FILE         日志文件，默认 <base>/logs/switch-<时间戳>.log
   --allow-data-init  允许新引擎在 data/ 里新建文件（已有文件被改/删仍然回滚）
+  --stop-timeout N   停止引擎最多等 N 秒（默认 20）；超时先 SIGTERM、等 5 秒仍不退就 SIGKILL，
+                     打印「停止超时，已强制结束」并继续后续步骤（--json 的 stopTimedOut=1）
 
 切换前请先把授权密码固定下来（否则 /info 无法鉴权）：
   * 在 conf/application.yml 写 jpom.authorize.agent-pwd: <固定密码>，
@@ -360,6 +365,11 @@ parse_args() {
 			ALLOW_DATA_INIT=1
 			shift
 			;;
+		--stop-timeout)
+			[ "$#" -ge 2 ] || die 2 "--stop-timeout 需要秒数"
+			STOP_TIMEOUT="$2"
+			shift 2
+			;;
 		--json)
 			JSON_MODE=1
 			shift
@@ -400,6 +410,12 @@ parse_args() {
 		case "$UNIT_FILE_ARG" in
 		*[[:cntrl:]]*) die 2 "--unit-file 不能包含换行或控制字符" ;;
 		esac
+	fi
+	case "$STOP_TIMEOUT" in
+	''|*[!0-9]*) die 2 "--stop-timeout 必须是正整数秒，当前：$STOP_TIMEOUT" ;;
+	esac
+	if [ "$STOP_TIMEOUT" -lt 1 ]; then
+		die 2 "--stop-timeout 必须是正整数秒，当前：$STOP_TIMEOUT"
 	fi
 	if [ -n "$INSTANCE_ARG" ]; then
 		case "$INSTANCE_ARG" in
@@ -920,7 +936,7 @@ unit_ownership() {
 			return 0
 		fi
 	fi
-	UNIT_OWNER_REASON="ExecStart=$(unit_execstart_display "$up") / WorkingDirectory=${wd:-<空>} 均未指向 $base_real"
+	UNIT_OWNER_REASON="ExecStart 参数均不在 $base_real 下；WorkingDirectory=${wd:-<空>}"
 	return 1
 }
 
@@ -1565,30 +1581,119 @@ rewrite_unit_engine() {
 	return 0
 }
 
+# engine_pids：找出本 base 的插件端进程
+# 只认两种强特征，避免误杀（曾经用 "含 $BASE 且含 java" 的粗匹配，会把正在跑 --to java 的
+# 本脚本自己也算进去，强制停止时把自己 SIGTERM 掉）：
+#   Java: -Dspring.config.location=<base>/conf/application.yml
+#   Go:   <base>/bin/agent -base <base>
+engine_pids() {
+	local pid="" pids=""
+	if [ -s "$BASE/bin/agent.pid" ]; then
+		pid=$(tr -dc '0-9' <"$BASE/bin/agent.pid" 2>/dev/null)
+		if [ -n "$pid" ] && kill -0 "$pid" 2>/dev/null; then
+			printf '%s\n' "$pid"
+		fi
+	fi
+	if have pgrep; then
+		pgrep -f -- "-Dspring.config.location=$BASE/conf/" 2>/dev/null || true
+		pgrep -f -- "^$BASE/bin/agent( |$)" 2>/dev/null || true
+	else
+		pids=$(ps -eo pid=,args= 2>/dev/null | grep -F -- "-Dspring.config.location=$BASE/conf/" |
+			grep -v '[g]rep ' | awk '{print $1}')
+		[ -n "$pids" ] && printf '%s\n' "$pids"
+		pids=$(ps -eo pid=,args= 2>/dev/null | grep -E -- "(^| )$BASE/bin/agent( |$)" |
+			grep -v '[g]rep ' | awk '{print $1}')
+		[ -n "$pids" ] && printf '%s\n' "$pids"
+	fi
+	return 0
+}
+
+# force_stop_engine <label>：停止超时后的兜底——SIGTERM 等停止宽限秒数，仍不退则 SIGKILL
+force_stop_engine() {
+	local label="$1" pids="" p="" alive=0 i=0
+	STOP_TIMED_OUT=1
+	local filtered="" p=""
+	for p in $(engine_pids 2>/dev/null | sort -u); do
+		# 兜底：绝不把本脚本自己或调用者算进去
+		[ "$p" = "$$" ] && continue
+		[ "$p" = "$PPID" ] && continue
+		filtered="${filtered} $p"
+	done
+	pids="${filtered# }"
+	warn "停止超时，已强制结束：$label（pid: ${pids:-未找到}）"
+	[ -n "$pids" ] || return 0
+	for p in $pids; do
+		kill -TERM "$p" 2>/dev/null || true
+	done
+	while [ "$i" -lt "$STOP_GRACE" ]; do
+		alive=0
+		for p in $pids; do
+			kill -0 "$p" 2>/dev/null && alive=1
+		done
+		[ "$alive" = "0" ] && return 0
+		i=$((i + 1))
+		sleep 1
+	done
+	for p in $pids; do
+		kill -KILL "$p" 2>/dev/null || true
+	done
+	warn "SIGTERM ${STOP_GRACE}s 后仍未退出，已 SIGKILL：${pids}"
+	return 0
+}
+
+# run_bounded <label> <cmd...>：有界运行停止命令，超时返回 1（由调用方做强制结束）
+run_bounded() {
+	local label="$1" log="" pid="" i=0
+	shift
+	log="$BASE/logs/switch-stop-$TS.log"
+	mkdir -p "$(dirname "$log")" 2>/dev/null || true
+	: >>"$log" 2>/dev/null || log="/dev/null"
+	"$@" </dev/null >>"$log" 2>&1 &
+	pid=$!
+	while [ "$i" -lt "$STOP_TIMEOUT" ]; do
+		if ! kill -0 "$pid" 2>/dev/null; then
+			wait "$pid" 2>/dev/null || true
+			return 0
+		fi
+		i=$((i + 1))
+		sleep 1
+	done
+	# 停止脚本本身也卡住时先收掉它，避免留下悬挂的等待循环
+	kill -TERM "$pid" 2>/dev/null || true
+	force_stop_engine "$label"
+	return 1
+}
+
 svc_stop() { # engine
-	local engine="$1"
+	local engine="$1" script="" rc=0
 	# dry-run 必须排在 systemd 分支之前：否则 --dry-run 也会真的 systemctl stop
 	if [ "$DRY_RUN" = "1" ]; then
 		if [ "$USED_SYSTEMD" = "1" ]; then
-			say "[dry-run] 将执行：systemctl stop $UNIT"
+			say "[dry-run] 将执行：systemctl stop $UNIT（最长等 ${STOP_TIMEOUT}s，超时强制结束）"
 		else
-			say "[dry-run] 将执行：bash $BASE/bin/$([ "$engine" = "go" ] && echo AgentGo.sh || echo Agent.sh) stop"
+			say "[dry-run] 将执行：bash $BASE/bin/$([ "$engine" = "go" ] && echo AgentGo.sh || echo Agent.sh) stop（最长等 ${STOP_TIMEOUT}s，超时强制结束）"
 		fi
 		return 0
 	fi
 	if [ "$USED_SYSTEMD" = "1" ]; then
-		say "停止服务：systemctl stop $UNIT"
-		systemctl stop "$UNIT" >/dev/null 2>&1 || warn "systemctl stop $UNIT 返回非零（可能本来就没运行）"
+		say "停止服务：systemctl stop $UNIT（最长等 ${STOP_TIMEOUT}s）"
+		rc=0
+		run_bounded "$UNIT" systemctl stop "$UNIT" || rc=$?
+		if [ "$rc" = "0" ]; then
+			return 0
+		fi
+		# 有 systemd 时优先让它按单元收掉残留进程
+		systemctl kill -s SIGTERM "$UNIT" >/dev/null 2>&1 || true
 		return 0
 	fi
-	case "$engine" in
-	go)
-		[ -f "$BASE/bin/AgentGo.sh" ] && bash "$BASE/bin/AgentGo.sh" stop >/dev/null 2>&1 || true
-		;;
-	java)
-		[ -f "$BASE/bin/Agent.sh" ] && bash "$BASE/bin/Agent.sh" stop >/dev/null 2>&1 || true
-		;;
-	esac
+	if [ "$engine" = "go" ]; then
+		script="$BASE/bin/AgentGo.sh"
+	else
+		script="$BASE/bin/Agent.sh"
+	fi
+	[ -f "$script" ] || return 0
+	say "停止：bash \"$script\" stop（最长等 ${STOP_TIMEOUT}s）"
+	run_bounded "$script" bash "$script" stop || true
 	return 0
 }
 
@@ -2058,7 +2163,8 @@ precheck() {
 	USED_UNIT_OTHER=""
 	if systemd_managed; then
 		USED_SYSTEMD=1
-		say "systemd 托管：单元 $UNIT（$USED_UNIT_PATH）—— $UNIT_OWNER_REASON"
+		say "systemd 托管：单元 $UNIT（$USED_UNIT_PATH）"
+		say "  归属判定：$UNIT_OWNER_REASON"
 		local up=""
 		up=$(unit_path_for_write)
 		if [ "$DRY_RUN" = "1" ]; then
