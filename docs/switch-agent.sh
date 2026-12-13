@@ -78,7 +78,18 @@ HEALTH_PORT=""
 RESULT=""
 ROLLBACK_DONE=0
 USED_UNIT_PATH=""
+USED_UNIT_OTHER=""
+UNIT_OWNER_REASON=""
 USED_SYSTEMD=0
+ALLOW_DATA_INIT=0
+# 引擎自维护的 data/*.json：INSTALL.json（安装 ID）、agent_authorize.json（密码留空时生成的
+# 授权账号）、remote_version.json（远端版本信息缓存，Java/Go 都会在启动时重写，且体积不同）。
+# 这三个文件每次换引擎都会变，只能豁免；其余 data/*.json 一律严格比对。
+DATA_EXEMPT_FILES="INSTALL.json agent_authorize.json remote_version.json"
+DATA_DETAIL_BEFORE=""
+DATA_DETAIL_AFTER=""
+AUTH_SOURCE=""
+AUTH_VALUE=""
 AES_KEY_VALUE=""
 APPENDED_COUNT=0
 MARKER_FILE=""
@@ -148,7 +159,7 @@ step() {
 
 emit_json() {
 	local code="$1" msg="$2"
-	printf '{"result":"%s","exitCode":%s,"scriptVersion":"%s","from":"%s","to":"%s","base":"%s","dataDir":"%s","version":"%s","channel":"%s","unit":"%s","systemd":%s,"dryRun":%s,"backup":"%s","log":"%s","health":{"mode":"%s","engine":"%s","version":"%s","port":"%s"},"data":{"before":"%s","after":"%s","match":"%s"},"rolledBack":%s,"message":"%s"}\n' \
+	printf '{"result":"%s","exitCode":%s,"scriptVersion":"%s","from":"%s","to":"%s","base":"%s","dataDir":"%s","version":"%s","channel":"%s","unit":"%s","systemd":%s,"dryRun":%s,"backup":"%s","log":"%s","health":{"mode":"%s","engine":"%s","version":"%s","port":"%s"},"data":{"before":"%s","after":"%s","match":"%s","exempt":"%s","allowInit":%s},"unitOwned":%s,"rolledBack":%s,"message":"%s"}\n' \
 		"$(json_escape "$RESULT")" "$code" "$(json_escape "$SCRIPT_VERSION")" \
 		"$(json_escape "$FROM_ENGINE")" "$(json_escape "$TARGET_ENGINE")" \
 		"$(json_escape "$BASE")" "$(json_escape "$DATA_DIR")" \
@@ -158,7 +169,8 @@ emit_json() {
 		"$(json_escape "$HEALTH_MODE")" "$(json_escape "$HEALTH_ENGINE")" \
 		"$(json_escape "$HEALTH_VERSION")" "$(json_escape "$HEALTH_PORT")" \
 		"$(json_escape "$DATA_FP_BEFORE")" "$(json_escape "$DATA_FP_AFTER")" "$(json_escape "$DATA_FP_MATCH")" \
-		"$ROLLBACK_DONE" "$(json_escape "$msg")"
+		"$(json_escape "$DATA_EXEMPT_FILES")" "$ALLOW_DATA_INIT" \
+		"$USED_SYSTEMD" "$ROLLBACK_DONE" "$(json_escape "$msg")"
 }
 
 # finish <code> <result> <message>
@@ -202,6 +214,7 @@ Jpom 插件端引擎一键切换（Java <-> Go）
   --version VER      目标版本号（仅在线下载用；缺省取 versions.<channel>.tag）
   --channel NAME     release | beta，默认 release
   --unit NAME        systemd 单元名，默认 jpom-agent.service
+                     只有 ExecStart/WorkingDirectory 指向本 --base 的单元才会被接管
   --unit-file PATH   显式指定单元文件路径（默认查 /etc/systemd/system 等标准位置）
   --user USER        服务运行用户，默认 $SUDO_USER（无则当前用户）
   --group GROUP      服务运行组，默认该用户主组
@@ -210,6 +223,21 @@ Jpom 插件端引擎一键切换（Java <-> Go）
   --yes              非交互确认（离线包无 .sha1 时必须显式给出，表示自担风险）
   --json             结果以单个 JSON 输出到 stdout（过程日志走 stderr 与 --log 文件）
   --log FILE         日志文件，默认 <base>/logs/switch-<时间戳>.log
+  --allow-data-init  允许新引擎在 data/ 里新建文件（已有文件被改/删仍然回滚）
+
+切换前请先把授权密码固定下来（否则 /info 无法鉴权）：
+  * 在 conf/application.yml 写 jpom.authorize.agent-pwd: <固定密码>，
+    鉴权串 = sha1(agent-name + "@" + agent-pwd)，脚本按同一算法算请求头；
+  * 或直接写 jpom.authorize.authorize: <上面那串 sha1>（Java/Go 两端都认）；
+  * 两者都空时新引擎首次启动会自行生成 data/agent_authorize.json（已豁免指纹），
+    但 /info 拿不到 200，健康检查只能降级为「进程引擎 + 端口监听」。
+
+data/ 指纹规则：
+  只比对 data/*.json，豁免 data/INSTALL.json、data/agent_authorize.json、
+  data/remote_version.json（引擎启动/运行会自行创建或更新这三个文件）；
+  其余文件的数量、大小、sha256 任一变化即回滚。
+  单元接管规则：只接管 ExecStart/WorkingDirectory 落在本 --base 下的单元，
+  同名但指向别的目录的单元一律按「非托管」处理，不会 stop/start 它。
 
 退出码：
   0 成功 / 已是目标引擎（无需切换）
@@ -309,6 +337,10 @@ parse_args() {
 			;;
 		--yes|--assume-yes)
 			ASSUME_YES=1
+			shift
+			;;
+		--allow-data-init)
+			ALLOW_DATA_INIT=1
 			shift
 			;;
 		--json)
@@ -547,7 +579,7 @@ engine_of_base() { # -> java|go|none
 	if [ "$has_java" = "1" ] && [ "$has_go" = "1" ]; then
 		# 两者都在：systemd 单元的 ExecStart 最权威，其次运行中进程，再次切换标记
 		up=$(unit_lookup 2>/dev/null || true)
-		if [ -n "$up" ] && [ -r "$up" ]; then
+		if [ -n "$up" ] && [ -r "$up" ] && unit_ownership "$up" >/dev/null 2>&1; then
 			if grep -q 'AgentGo\.sh' "$up" 2>/dev/null; then
 				printf 'go'
 				return 0
@@ -601,14 +633,95 @@ unit_lookup() { # -> 单元文件路径（失败返回 1）
 	return 1
 }
 
-systemd_managed() { # 0 = 由 systemd 单元托管
+# normalize_path：能解析就解析真实路径（符号链接/相对路径），解析不了只去掉尾部斜杠
+normalize_path() {
+	local p="$1" out=""
+	[ -n "$p" ] || return 1
+	if out=$(readlink -f "$p" 2>/dev/null) && [ -n "$out" ]; then
+		printf '%s' "$out"
+		return 0
+	fi
+	printf '%s' "${p%/}"
+	return 0
+}
+
+# unit_ownership <unit_path>：这个单元是不是本次 --base 的
+#   0 = 属于；1 = 不属于；2 = 无法判定（归属说明写入 UNIT_OWNER_REASON）
+# 只按单元名认领会误伤同机其它插件端：单元名可以重名，同名单元可能正托管着别的目录。
+# 因此必须核对 systemd 实际生效的 ExecStart/WorkingDirectory 是否落在 $BASE 下，
+# systemd 不可用（未运行/无总线）时退回解析单元文件本身。
+unit_ownership() {
+	local up="$1" show="" exec_path="" wd="" base_real="" norm="" raw=""
+	UNIT_OWNER_REASON=""
+	base_real=$(normalize_path "$BASE" 2>/dev/null || printf '%s' "$BASE")
+	if have systemctl; then
+		show=$(systemctl show -p ExecStart -p WorkingDirectory "$UNIT" 2>/dev/null || true)
+	fi
+	if [ -n "$show" ]; then
+		case "$show" in
+		*ExecStart=*path=*)
+			exec_path=$(printf '%s' "$show" | sed -n 's/.*path=\([^ ;}]*\).*/\1/p' | head -1)
+			;;
+		esac
+		wd=$(printf '%s' "$show" | sed -n 's/^WorkingDirectory=\(.*\)$/\1/p' | head -1)
+	fi
+	if [ -z "$exec_path" ] && [ -r "$up" ]; then
+		raw=$(grep -E '^ExecStart=' "$up" 2>/dev/null | head -1 | sed 's/^ExecStart=//')
+		while [ "${raw#[-@+!]}" != "$raw" ]; do raw="${raw#[-@+!]}"; done
+		case "$raw" in
+		\"*) exec_path=$(printf '%s' "$raw" | sed -n 's/^"\([^"]*\)".*/\1/p') ;;
+		*) exec_path=${raw%%[[:space:]]*} ;;
+		esac
+		if [ -z "$wd" ]; then
+			wd=$(grep -E '^WorkingDirectory=' "$up" 2>/dev/null | head -1 |
+				sed 's/^WorkingDirectory=//; s/^-//; s/"//g')
+		fi
+	fi
+	if [ -z "$exec_path" ] && [ -z "$wd" ]; then
+		UNIT_OWNER_REASON="单元里找不到 ExecStart/WorkingDirectory，无法判定归属"
+		return 2
+	fi
+	if [ -n "$exec_path" ]; then
+		norm=$(normalize_path "$exec_path" 2>/dev/null || printf '%s' "$exec_path")
+		case "$norm" in
+		"$base_real"/*)
+			UNIT_OWNER_REASON="ExecStart=$exec_path 位于 $base_real 下"
+			return 0
+			;;
+		esac
+	fi
+	if [ -n "$wd" ]; then
+		norm=$(normalize_path "$wd" 2>/dev/null || printf '%s' "$wd")
+		if [ "$norm" = "$base_real" ]; then
+			UNIT_OWNER_REASON="WorkingDirectory=$wd 等于 $base_real"
+			return 0
+		fi
+	fi
+	UNIT_OWNER_REASON="ExecStart=${exec_path:-<空>} / WorkingDirectory=${wd:-<空>} 不指向 $base_real"
+	return 1
+}
+
+systemd_managed() { # 0 = 由「属于本 base」的 systemd 单元托管
 	have systemctl || return 1
-	USED_UNIT_PATH="$(unit_lookup 2>/dev/null || true)"
-	[ -n "$USED_UNIT_PATH" ] || return 1
+	local up="" own=0
+	up=$(unit_lookup 2>/dev/null || true)
+	[ -n "$up" ] || return 1
+	USED_UNIT_PATH=""
 	if [ -z "$UNIT_FILE_ARG" ] && [ ! -d /run/systemd/system ]; then
 		# 单元文件在、但 systemd 没在跑（chroot/救援环境）：按未托管处理
+		UNIT_OWNER_REASON="systemd 未运行（/run/systemd/system 不存在）"
+		USED_UNIT_OTHER="$up"
 		return 1
 	fi
+	own=0
+	unit_ownership "$up" || own=$?
+	if [ "$own" != "0" ]; then
+		USED_UNIT_OTHER="$up"
+		[ -n "$UNIT_OWNER_REASON" ] || UNIT_OWNER_REASON="无法判定归属"
+		return 1
+	fi
+	USED_UNIT_OTHER=""
+	USED_UNIT_PATH="$up"
 	return 0
 }
 
@@ -623,19 +736,35 @@ yml_port() {
 
 # ------------------------------------------------------------------ data/ 指纹
 
+# data/*.json 里有两个文件由引擎在启动时自行创建/更新（密码留空时生成授权账号、
+# 首次安装生成 INSTALL.json），它们不参与指纹比对：否则「按文档删掉副本里的
+# INSTALL.json 再切换」这类正常操作会被判成「data 被改」而强制回滚。
+data_exempt_note() {
+	printf '豁免：data/INSTALL.json、data/agent_authorize.json、data/remote_version.json（引擎会自行创建/更新）'
+}
+
+data_is_exempt() {
+	case " $DATA_EXEMPT_FILES " in
+	*" $1 "*) return 0 ;;
+	esac
+	return 1
+}
+
 data_fingerprint() { # -> "<文件数> <总字节> <sha256>"
-	local dir="$1" count=0 total=0 acc="" f size hash
+	local dir="$1" count=0 total=0 acc="" f size hash name
 	if [ ! -d "$dir" ]; then
 		printf '0 0 -'
 		return 0
 	fi
 	while IFS= read -r -d '' f; do
+		name=$(basename "$f")
+		data_is_exempt "$name" && continue
 		size=$(wc -c <"$f" 2>/dev/null | tr -d ' ')
 		hash=$(sha256sum "$f" 2>/dev/null | awk '{print $1}')
 		[ -n "$hash" ] || hash="unreadable"
 		count=$((count + 1))
 		total=$((total + ${size:-0}))
-		acc="${acc}${hash}  $(basename "$f")
+		acc="${acc}${hash}  ${name}
 "
 	done < <(find "$dir" -maxdepth 1 -type f -name '*.json' -print0 2>/dev/null | sort -z)
 	local combined="-"
@@ -645,13 +774,32 @@ data_fingerprint() { # -> "<文件数> <总字节> <sha256>"
 	printf '%s %s %s' "$count" "$total" "$combined"
 }
 
-data_fingerprint_detail() { # dir
-	local dir="$1" f
+# data_detail <dir> <outfile>：逐文件 "sha256 文件名"（已剔除豁免项），用于差异定位
+data_detail() {
+	local dir="$1" out="$2" f name
+	: >"$out" 2>/dev/null || return 0
 	[ -d "$dir" ] || return 0
-	find "$dir" -maxdepth 1 -type f -name '*.json' -print0 2>/dev/null |
-		sort -z | while IFS= read -r -d '' f; do
-		printf '  %s  %s\n' "$(sha256sum "$f" 2>/dev/null | awk '{print $1}')" "$f"
-	done
+	while IFS= read -r -d '' f; do
+		name=$(basename "$f")
+		data_is_exempt "$name" && continue
+		printf '%s  %s\n' "$(sha256sum "$f" 2>/dev/null | awk '{print $1}')" "$name" >>"$out"
+	done < <(find "$dir" -maxdepth 1 -type f -name '*.json' -print0 2>/dev/null | sort -z)
+	return 0
+}
+
+# data_diff <before> <after>：输出 added:/removed:/modified: 行
+data_diff() {
+	awk '
+		FNR == NR { bh[$2] = $1; next }
+		{ ah[$2] = $1 }
+		END {
+			for (n in ah) {
+				if (!(n in bh)) printf "added:%s\n", n
+				else if (bh[n] != ah[n]) printf "modified:%s\n", n
+			}
+			for (n in bh) if (!(n in ah)) printf "removed:%s\n", n
+		}
+	' "$1" "$2" 2>/dev/null | sort
 }
 
 # ------------------------------------------------------------------ 备份
@@ -670,9 +818,10 @@ do_backup() {
 		tar -czf "$BACKUP_DIR/conf.tar.gz" -C "$BASE" conf 2>/dev/null ||
 			die 3 "备份 conf/ 失败（$BASE/conf）"
 	fi
+	# 只备份属于本 base 的单元：别人的单元既不能动，也不该出现在我们的备份里
 	local up=""
-	up=$(unit_lookup 2>/dev/null || true)
-	if [ -n "$up" ] && [ -r "$up" ]; then
+	if [ "$USED_SYSTEMD" = "1" ] && [ -n "$USED_UNIT_PATH" ] && [ -r "$USED_UNIT_PATH" ]; then
+		up="$USED_UNIT_PATH"
 		cp -a "$up" "$BACKUP_DIR/$UNIT" 2>/dev/null || true
 		chmod 600 "$BACKUP_DIR/$UNIT" 2>/dev/null || true
 	fi
@@ -684,7 +833,9 @@ do_backup() {
 		printf 'from-engine=%s\n' "$FROM_ENGINE"
 		printf 'to-engine=%s\n' "$TARGET_ENGINE"
 		printf 'unit=%s\n' "$UNIT"
-		printf 'unit-file=%s\n' "$up"
+		printf 'unit-file=%s\n' "@@{up:-<未托管，不备份>}"
+		printf 'data-exempt=%s\n' "$DATA_EXEMPT_FILES"
+		printf 'data-allow-init=%s\n' "$ALLOW_DATA_INIT"
 		printf 'package=%s\n' "$PKG_PATH"
 		printf 'package-version=%s\n' "$PKG_VERSION"
 		printf 'data-fingerprint-before=%s\n' "$DATA_FP_BEFORE"
@@ -1255,8 +1406,23 @@ svc_install_unit() { # engine
 	return 0
 }
 
+# start_detached <log> <cmd...>：后台启动，绝不等待前台输出
+# Agent.sh 的 start 末尾会 tail -fn 0 常驻（跟随控制台日志），前台调用会让本脚本
+# 永久阻塞——回切/回滚路径同样会卡死，因此一律后台 + 重定向。
+start_detached() { # log cmd...
+	local log="$1"
+	shift
+	: >>"$log" 2>/dev/null || true
+	if have setsid; then
+		setsid "$@" </dev/null >>"$log" 2>&1 &
+	else
+		nohup "$@" </dev/null >>"$log" 2>&1 &
+	fi
+	return 0
+}
+
 svc_start() { # engine
-	local engine="$1"
+	local engine="$1" script="" log="" i=0
 	if [ "$USED_SYSTEMD" = "1" ]; then
 		say "启动服务：systemctl start $UNIT"
 		if [ "$DRY_RUN" = "1" ]; then
@@ -1266,47 +1432,63 @@ svc_start() { # engine
 		return 0
 	fi
 	if [ "$engine" = "go" ]; then
-		say "启动：bash \"$BASE/bin/AgentGo.sh\" start"
-		if [ "$DRY_RUN" = "1" ]; then
-			return 0
-		fi
-		[ -f "$BASE/bin/AgentGo.sh" ] || return 1
-		if [ -n "$AES_KEY_VALUE" ]; then
-			JPOM_ENCRYPT_AES_KEY="$AES_KEY_VALUE" bash "$BASE/bin/AgentGo.sh" start >/dev/null 2>&1 || return 1
-		else
-			bash "$BASE/bin/AgentGo.sh" start >/dev/null 2>&1 || return 1
-		fi
-		return 0
+		script="$BASE/bin/AgentGo.sh"
+	else
+		script="$BASE/bin/Agent.sh"
 	fi
-	say "启动：bash \"$BASE/bin/Agent.sh\" start"
+	say "启动（后台执行，前台输出进日志，不等它退出）：bash \"$script\" start"
 	if [ "$DRY_RUN" = "1" ]; then
 		return 0
 	fi
-	[ -f "$BASE/bin/Agent.sh" ] || return 1
-	bash "$BASE/bin/Agent.sh" start >/dev/null 2>&1 || return 1
+	[ -f "$script" ] || return 1
+	log="$BASE/logs/switch-start-$TS.log"
+	if [ "$engine" = "go" ] && [ -n "$AES_KEY_VALUE" ]; then
+		start_detached "$log" env JPOM_ENCRYPT_AES_KEY="$AES_KEY_VALUE" bash "$script" start
+	else
+		start_detached "$log" bash "$script" start
+	fi
+	# 给启动脚本一点落地时间（不把它当成功判据，就绪与否由健康检查决定）
+	while [ "$i" -lt 15 ]; do
+		[ -s "$BASE/bin/agent.pid" ] && break
+		i=$((i + 1))
+		sleep 0.2
+	done
+	say "启动命令已下发（前台输出：$log），就绪判定交给健康检查"
 	return 0
 }
 
 # ------------------------------------------------------------------ 健康检查
 
-agent_authorize_header() {
+# resolve_agent_auth：算出 /info 鉴权串写入 AUTH_VALUE / AUTH_SOURCE
+# 注意：不能用 $(...) 调用，否则 AUTH_SOURCE 会落在子 shell 里丢掉（日志就看不到鉴权来源了）。
+resolve_agent_auth() {
 	local name pwd auth
 	name=$(yaml_get "$BASE/conf/application.yml" "jpom.authorize.agent-name" 2>/dev/null || true)
 	[ -n "$name" ] || name="jpomAgent"
 	auth=$(yaml_get "$BASE/conf/application.yml" "jpom.authorize.authorize" 2>/dev/null || true)
 	if [ -n "$auth" ]; then
-		printf '%s' "$auth"
+		AUTH_SOURCE="application.yml jpom.authorize.authorize（固定鉴权串）"
+		AUTH_VALUE="$auth"
 		return 0
 	fi
 	pwd=$(yaml_get "$BASE/conf/application.yml" "jpom.authorize.agent-pwd" 2>/dev/null || true)
+	local from_data=0
 	if [ -z "$pwd" ] && [ -r "$DATA_DIR/agent_authorize.json" ]; then
 		pwd=$(sed -n 's/.*"agentPwd"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/p' "$DATA_DIR/agent_authorize.json" 2>/dev/null | head -1)
 		if [ -z "$pwd" ]; then
 			pwd=$(sed -n 's/.*"agent-pwd"[[:space:]]*:[[:space:]]*"\([^"]*\)".*/\1/p' "$DATA_DIR/agent_authorize.json" 2>/dev/null | head -1)
 		fi
+		[ -n "$pwd" ] && from_data=1
 	fi
 	[ -n "$pwd" ] || return 1
-	printf '%s' "$(printf '%s' "${name}${pwd}" | sha1sum | awk '{print $1}')"
+	# Java/Go 两端都是 sha1(agentName + "@" + agentPwd)（AgentAuthorize#getAuthorize 与
+	# go-agent app.initAuthorize 一致）；少一个 @ 会稳定拿到 code=900。
+	if [ "$from_data" = "1" ]; then
+		AUTH_SOURCE="data/agent_authorize.json（sha1(agentName@agentPwd)）"
+	else
+		AUTH_SOURCE="application.yml jpom.authorize.agent-name + agent-pwd（sha1(name@pwd)）"
+	fi
+	AUTH_VALUE=$(printf '%s' "${name}@${pwd}" | sha1sum | awk '{print $1}')
 	return 0
 }
 
@@ -1359,7 +1541,13 @@ health_check() {
 	local now deadline timeout="$HEALTH_TIMEOUT"
 	say "健康检查：$url（期望引擎 $expect${expect_ver:+，版本 $expect_ver}，最长 ${timeout}s）"
 
-	auth=$(agent_authorize_header 2>/dev/null || true)
+	AUTH_VALUE=""
+	AUTH_SOURCE=""
+	resolve_agent_auth 2>/dev/null || true
+	auth="$AUTH_VALUE"
+	if [ -n "$auth" ]; then
+		say "鉴权来源：$AUTH_SOURCE"
+	fi
 	if [ -z "$auth" ]; then
 		HEALTH_MODE="process"
 		warn "没有插件端授权信息（jpom.authorize.agent-pwd / data/agent_authorize.json），/info 无法鉴权，降级为进程级校验"
@@ -1384,6 +1572,8 @@ health_check() {
 	HEALTH_MODE="http"
 	now=$(date +%s)
 	deadline=$((now + timeout))
+	# 起新引擎的瞬间可能还没读完配置就回 900，给 5 秒重试窗口；超过窗口仍是 900 才判失败
+	local auth_deadline=$((now + 5)) code_seen=""
 	while :; do
 		body=$(http_info "$url" "$auth" 2>/dev/null || true)
 		manifest=$(manifest_body "$body" 2>/dev/null || true)
@@ -1413,8 +1603,16 @@ health_check() {
 			return 0
 		fi
 		code=$(envelope_code "$body" 2>/dev/null || true)
+		code_seen="$code"
 		if [ "$code" = "900" ]; then
-			warn "/info 鉴权失败（code=900）：jpom.authorize.agent-pwd 与 data/agent_authorize.json 不匹配"
+			# 刚拉起的引擎可能还没读完配置就回 900，给 10 秒重试窗口；
+			# 超过窗口仍是 900 才判定鉴权失败（摘要算错/密码不一致）。
+			now=$(date +%s)
+			if [ "$now" -lt "$auth_deadline" ]; then
+				sleep 1
+				continue
+			fi
+			warn "/info 鉴权失败（code=900）：鉴权串与插件端不一致（应为 sha1(agent-name@agent-pwd)）"
 			return 1
 		fi
 		now=$(date +%s)
@@ -1548,10 +1746,11 @@ precheck() {
 		warn "没有 $DATA_DIR/INSTALL.json（老 Java 节点可能未生成），新引擎启动时会自行生成"
 	fi
 
-	# systemd 托管：单元可写性也在预检判定，避免装完文件才发现没权限
+	# systemd 托管：单元必须属于本 base，且可写性也在预检判定（避免装完文件才发现没权限）
+	USED_UNIT_OTHER=""
 	if systemd_managed; then
 		USED_SYSTEMD=1
-		say "systemd 托管：单元 $UNIT（$USED_UNIT_PATH）"
+		say "systemd 托管：单元 $UNIT（$USED_UNIT_PATH）—— $UNIT_OWNER_REASON"
 		local up=""
 		up=$(unit_path_for_write)
 		if [ "$DRY_RUN" = "1" ]; then
@@ -1561,7 +1760,12 @@ precheck() {
 		fi
 	else
 		USED_SYSTEMD=0
-		say "未探测到 systemd 单元 $UNIT，按脚本方式管理（bin/AgentGo.sh / bin/Agent.sh）"
+		if [ -n "$USED_UNIT_OTHER" ]; then
+			warn "发现同名单元 $UNIT（$USED_UNIT_OTHER）但不属于本次 --base：$UNIT_OWNER_REASON"
+			warn "  按「非托管」处理：不会 systemctl stop/start 它，也不会重写它（避免停掉同机其它插件端）"
+			warn "  如果确认这个单元就是本目录的，请把它的 ExecStart 指向 \"$BASE/bin/AgentGo.sh\" 或 \"$BASE/bin/Agent.sh\"；只想临时验证可加 --unit-file 指向正确单元"
+		fi
+		say "未探测到属于 $BASE 的 systemd 单元 $UNIT，按脚本方式管理（bin/AgentGo.sh / bin/Agent.sh）"
 	fi
 
 	if [ -n "$env_reason" ]; then
@@ -1603,8 +1807,13 @@ main() {
 	[ -n "$LOG_FILE" ] && say "日志：$LOG_FILE"
 	HEALTH_PORT=$(yml_port)
 	say "插件端端口：$HEALTH_PORT（来自 conf/application.yml）"
-	if [ -z "$(yaml_get "$BASE/conf/application.yml" "jpom.authorize.agent-pwd" 2>/dev/null || true)" ] && [ ! -f "$DATA_DIR/agent_authorize.json" ]; then
-		warn "jpom.authorize.agent-pwd 为空且 data/agent_authorize.json 不存在：新引擎首次启动会生成该文件，可能让 data 指纹变化并触发回滚；建议先在配置里固定 agent-pwd"
+	# 健康检查要用 jpom.authorize 鉴权：切换前先把授权密码固定下来
+	if [ -z "$(yaml_get "$BASE/conf/application.yml" "jpom.authorize.authorize" 2>/dev/null || true)" ] &&
+		[ -z "$(yaml_get "$BASE/conf/application.yml" "jpom.authorize.agent-pwd" 2>/dev/null || true)" ] &&
+		[ ! -f "$DATA_DIR/agent_authorize.json" ]; then
+		warn "还没有可用的授权信息：建议切换前先在 conf/application.yml 固定授权密码——"
+		warn "  jpom.authorize.agent-pwd: <固定密码>（鉴权串 = sha1(agent-name@agent-pwd)），或直接写 jpom.authorize.authorize: <鉴权串>"
+		warn "  否则新引擎首次启动会自行生成 data/agent_authorize.json（已列入指纹豁免），且 /info 无法鉴权，健康检查只能降级为进程级校验"
 	fi
 
 	local extract_dir=""
@@ -1635,7 +1844,13 @@ main() {
 	svc_stop "$FROM_ENGINE"
 	if [ "$DRY_RUN" = "0" ]; then
 		DATA_FP_BEFORE=$(data_fingerprint "$DATA_DIR")
+		DATA_DETAIL_BEFORE="$TMPD/data-before.txt"
+		data_detail "$DATA_DIR" "$DATA_DETAIL_BEFORE"
+		if [ -n "$BACKUP_DIR" ] && [ -d "$BACKUP_DIR" ]; then
+			cp -f "$DATA_DETAIL_BEFORE" "$BACKUP_DIR/data-before.txt" 2>/dev/null || true
+		fi
 		say "data 指纹（切换前基准）：$DATA_FP_BEFORE"
+		say "$(data_exempt_note)"
 	fi
 
 	if [ "$TARGET_ENGINE" = "go" ]; then
@@ -1721,6 +1936,7 @@ main() {
 	step "健康检查"
 	if [ "$DRY_RUN" = "1" ]; then
 		say "[dry-run] 将轮询 http://127.0.0.1:$HEALTH_PORT/info（最长 60s），要求 manifest.engine=$TARGET_ENGINE"
+		say "[dry-run] data 指纹规则：$(data_exempt_note)；其余 data/*.json 严格比对（--allow-data-init=${ALLOW_DATA_INIT}）"
 		DATA_FP_AFTER=$(data_fingerprint "$DATA_DIR")
 		if [ "$DATA_FP_AFTER" = "$DATA_FP_BEFORE" ]; then
 			DATA_FP_MATCH="true"
@@ -1737,16 +1953,36 @@ main() {
 
 	step "data 指纹核对"
 	DATA_FP_AFTER=$(data_fingerprint "$DATA_DIR")
+	DATA_DETAIL_AFTER="$TMPD/data-after.txt"
+	data_detail "$DATA_DIR" "$DATA_DETAIL_AFTER"
 	say "data 指纹（切换后）：$DATA_FP_AFTER"
-	if [ "$DATA_FP_AFTER" != "$DATA_FP_BEFORE" ]; then
-		DATA_FP_MATCH="false"
-		warn "data/*.json 在切换前后不一致（$DATA_FP_BEFORE -> $DATA_FP_AFTER）"
-		data_fingerprint_detail "$DATA_DIR" 2>/dev/null | while IFS= read -r l; do warn "$l"; done
-		rollback_to "$FROM_ENGINE" "data 目录指纹变化"
-		finish 1 "rolled-back" "data/*.json 指纹变化，按约定回滚到 $FROM_ENGINE（详见日志）"
-	fi
+	say "$(data_exempt_note)"
 	DATA_FP_MATCH="true"
-	say "data/*.json 指纹一致（文件数、总大小、内容均未变）"
+	if [ "$DATA_FP_AFTER" != "$DATA_FP_BEFORE" ]; then
+		local diff_lines="" line added_only=1
+		diff_lines=$(data_diff "$DATA_DETAIL_BEFORE" "$DATA_DETAIL_AFTER")
+		warn "data/*.json 在切换前后不一致（$DATA_FP_BEFORE -> $DATA_FP_AFTER）"
+		while IFS= read -r line; do
+			[ -n "$line" ] || continue
+			warn "  差异：$line"
+			case "$line" in
+			added:*) ;;
+			*) added_only=0 ;;
+			esac
+		done <<<"$diff_lines"
+		if [ "$ALLOW_DATA_INIT" = "1" ] && [ "$added_only" = "1" ] && [ -n "$diff_lines" ]; then
+			# --allow-data-init：只允许「新引擎初始化出来的新文件」，已有文件被改/删仍然回滚
+			DATA_FP_MATCH="true"
+			warn "--allow-data-init 已开：只有新增文件，按允许处理（已有文件内容变化仍会回滚）"
+		else
+			DATA_FP_MATCH="false"
+			rollback_to "$FROM_ENGINE" "data 目录指纹变化"
+			finish 1 "rolled-back" "data/*.json 指纹变化（$diff_lines），按约定回滚到 $FROM_ENGINE（详见日志）"
+		fi
+	fi
+	if [ "$DATA_FP_MATCH" = "true" ]; then
+		say "data/*.json 指纹一致（豁免项之外的文件数、总大小、内容均未变）"
+	fi
 
 	step "完成"
 	say "备份目录：$BACKUP_DIR"
