@@ -17,8 +17,8 @@
 #   sh script/replaceVersion.sh <version> <release|beta>
 #
 # 可选环境变量：
-#   JPOM_LEGACY_ZIP              是否在下载页与版本清单里保留 zip 兼容包地址（过渡期默认 true；下线后设 false）
-#   JPOM_ONLINE_UPGRADE_EXT      在线升级主地址后缀：zip（默认，兼容已安装的旧版本）| tar.gz（旧版本退出后）
+#   JPOM_LEGACY_ZIP              是否在下载页与版本清单里保留 zip 兼容包地址（zip 已下线，默认 false；仅一次性兜底时 true）
+#   JPOM_ONLINE_UPGRADE_EXT      在线升级主地址后缀：tar.gz（默认，2.11.16.5-beta 起）| zip（仅兜底）
 #-----------------------------------------------------------
 
 set -o errexit
@@ -66,7 +66,7 @@ if [ -z "$old_version" ]; then
 	exit 1
 fi
 
-legacy_zip="${JPOM_LEGACY_ZIP:-true}"
+legacy_zip="${JPOM_LEGACY_ZIP:-false}"
 case "$legacy_zip" in
 true | false) ;;
 *)
@@ -75,10 +75,9 @@ true | false) ;;
 	;;
 esac
 
-# 过渡期默认 zip：2.11.13.2 及更早的已安装版本只能解包 zip（`zipFileFind` 只有 zip/jar 分支），
-# 清单主地址切 tar.gz 会让它们的一键升级失效。2.11.14+ 会自己优先换 tar.gz，所以主地址保持 zip 不影响新版本。
-# 等旧版本退出（公告最低 2.11.14）后再把默认值改成 tar.gz。
-online_ext="${JPOM_ONLINE_UPGRADE_EXT:-zip}"
+# zip 兼容包已于 2.11.16.5-beta 下线，清单主地址默认 tar.gz（2.11.14 起客户端支持 tar.gz）。
+# 2.11.13 及更早的实例不会自动升级，需先手动安装 2.11.14+；仅一次性兜底时才把主地址切回 zip。
+online_ext="${JPOM_ONLINE_UPGRADE_EXT:-tar.gz}"
 case "$online_ext" in
 zip | tar.gz) ;;
 *)

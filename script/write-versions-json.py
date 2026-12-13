@@ -103,9 +103,9 @@ def main():
     parser.add_argument("--file", required=True)
     parser.add_argument("--channel", required=True, choices=["release", "beta"])
     parser.add_argument("--version", required=True)
-    # 过渡期默认 zip：已安装的 2.11.13.2 及更早版本只能解包 zip；新版本会自己优先换 tar.gz
-    parser.add_argument("--online-ext", default="zip", choices=["tar.gz", "zip"])
-    parser.add_argument("--legacy-zip", default="true", choices=["true", "false"])
+    # zip 兼容包已于 2.11.16.5-beta 下线：默认 tar.gz 主地址、不输出 zip 兼容字段
+    parser.add_argument("--online-ext", default="tar.gz", choices=["tar.gz", "zip"])
+    parser.add_argument("--legacy-zip", default="false", choices=["true", "false"])
     parser.add_argument("--profile", default="full", choices=["full", "min"])
     args = parser.parse_args()
 

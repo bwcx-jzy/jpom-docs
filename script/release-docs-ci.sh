@@ -18,8 +18,8 @@
 #     [--changelog-file /path/to/CHANGELOG.md] [--legacy-zip] [--no-legacy-zip] [--online-ext zip]
 #
 # 说明：
-#   - 默认 JPOM_LEGACY_ZIP=true、JPOM_ONLINE_UPGRADE_EXT=zip：已安装的 2.11.13.2 及更早版本只能解包 zip，
-#     清单主地址保持 zip（新版本会自己优先换 tar.gz）；旧版本退出后再传 --online-ext tar.gz 并公告最低 2.11.14。
+#   - 默认 JPOM_LEGACY_ZIP=false、JPOM_ONLINE_UPGRADE_EXT=tar.gz：zip 兼容包已于 2.11.16.5-beta 下线，
+#     清单主地址给 tar.gz（2.11.14 起客户端支持）；仅一次性兜底时传 --legacy-zip --online-ext zip。
 #   - --changelog-file 从 Jpom 的 CHANGELOG.md/CHANGELOG-BETA.md 提取对应段落到文档站更新日志页；
 #     找不到段落时只警告，不阻塞。
 #   - 只修改文件，不 commit/push（由 CI 工作流或发布脚本负责提交）。
@@ -34,8 +34,8 @@ cd "${repo_dir}"
 version=""
 channel="release"
 changelog_file=""
-legacy_zip="true"
-online_ext="zip"
+legacy_zip="false"
+online_ext="tar.gz"
 
 while [ $# -gt 0 ]; do
 	case "$1" in
