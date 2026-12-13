@@ -40,7 +40,7 @@ if [ -z "${BASH_VERSION:-}" ] || [ "${BASH_VERSINFO[0]:-0}" -lt 4 ]; then
 	exit 2
 fi
 
-SCRIPT_VERSION="1.0.0"
+SCRIPT_VERSION="1.1.0"
 DOWNLOAD_HOST="d2.jpom.download"
 VERSIONS_TAG_URL="https://jpom.top/docs"
 HEALTH_TIMEOUT=60
@@ -99,7 +99,6 @@ AES_KEY_VALUE=""
 APPENDED_COUNT=0
 MARKER_FILE=""
 MARKER_PREEXIST=0
-STEPS=8
 STEP=0
 
 # ------------------------------------------------------------------ 基础工具
@@ -159,7 +158,7 @@ warn() {
 step() {
 	STEP=$((STEP + 1))
 	say ""
-	say "==== [$STEP/$STEPS] $* ===="
+	say "==== [$STEP] $* ===="
 }
 
 emit_json() {
