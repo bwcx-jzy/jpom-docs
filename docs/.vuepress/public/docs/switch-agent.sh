@@ -645,50 +645,103 @@ normalize_path() {
 	return 0
 }
 
-# unit_ownership <unit_path>：这个单元是不是本次 --base 的
-#   0 = 属于；1 = 不属于；2 = 无法判定（归属说明写入 UNIT_OWNER_REASON）
-# 只按单元名认领会误伤同机其它插件端：单元名可以重名，同名单元可能正托管着别的目录。
-# 因此必须核对 systemd 实际生效的 ExecStart/WorkingDirectory 是否落在 $BASE 下，
-# systemd 不可用（未运行/无总线）时退回解析单元文件本身。
-unit_ownership() {
-	local up="$1" show="" exec_path="" wd="" base_real="" norm="" raw=""
-	UNIT_OWNER_REASON=""
-	base_real=$(normalize_path "$BASE" 2>/dev/null || printf '%s' "$BASE")
+# split_argv：把一行命令行按「双引号包裹算整体」切成 token，每行一个
+split_argv() {
+	awk '{
+		s = $0
+		q = 0
+		tok = ""
+		n = length(s)
+		for (i = 1; i <= n; i++) {
+			c = substr(s, i, 1)
+			if (c == "\"") { q = 1 - q; continue }
+			if (c == " " && q == 0) {
+				if (tok != "") { print tok; tok = "" }
+				continue
+			}
+			tok = tok c
+		}
+		if (tok != "") print tok
+	}'
+}
+
+# unit_execstart_tokens <unit_path>：输出 ExecStart 的全部 argv token（每行一个）
+# 必须看整条 argv：官方 install-service.sh 生成的单元是 bash 包装，
+# ExecStart=/bin/bash <base>/bin/Agent.sh start -s，systemctl show 里 path= 只是 /bin/bash，
+# 只看 path= 会把本目录自己的单元误判成「外来单元」，于是不肯 stop/重写，切换后重启又回退 java。
+unit_execstart_tokens() {
+	local up="$1" show="" argv="" raw=""
 	if have systemctl; then
 		show=$(systemctl show -p ExecStart -p WorkingDirectory "$UNIT" 2>/dev/null || true)
 	fi
 	if [ -n "$show" ]; then
-		case "$show" in
-		*ExecStart=*path=*)
-			exec_path=$(printf '%s' "$show" | sed -n 's/.*path=\([^ ;}]*\).*/\1/p' | head -1)
-			;;
-		esac
-		wd=$(printf '%s' "$show" | sed -n 's/^WorkingDirectory=\(.*\)$/\1/p' | head -1)
+		printf '%s\n' "$show" | tr ';' '\n' | sed -n 's/.*argv\[\][[:space:]]*=[[:space:]]*//p' |
+			while IFS= read -r argv; do
+				printf '%s\n' "$argv" | split_argv
+			done
+		printf '%s\n' "$show" | tr ';' '\n' | sed -n 's/.*[[:space:]]path=\([^ ;}]*\).*/\1/p'
+		return 0
 	fi
-	if [ -z "$exec_path" ] && [ -r "$up" ]; then
-		raw=$(grep -E '^ExecStart=' "$up" 2>/dev/null | head -1 | sed 's/^ExecStart=//')
-		while [ "${raw#[-@+!]}" != "$raw" ]; do raw="${raw#[-@+!]}"; done
-		case "$raw" in
-		\"*) exec_path=$(printf '%s' "$raw" | sed -n 's/^"\([^"]*\)".*/\1/p') ;;
-		*) exec_path=${raw%%[[:space:]]*} ;;
-		esac
-		if [ -z "$wd" ]; then
-			wd=$(grep -E '^WorkingDirectory=' "$up" 2>/dev/null | head -1 |
-				sed 's/^WorkingDirectory=//; s/^-//; s/"//g')
-		fi
+	[ -r "$up" ] || return 0
+	raw=$(grep -E '^ExecStart=' "$up" 2>/dev/null | head -1 | sed 's/^ExecStart=//')
+	while [ "${raw#[-@+!]}" != "$raw" ]; do raw="${raw#[-@+!]}"; done
+	printf '%s\n' "$raw" | split_argv
+	return 0
+}
+
+unit_workdir() { # <unit_path> -> WorkingDirectory（可能为空）
+	local up="$1" show="" wd=""
+	if have systemctl; then
+		show=$(systemctl show -p WorkingDirectory "$UNIT" 2>/dev/null || true)
 	fi
-	if [ -z "$exec_path" ] && [ -z "$wd" ]; then
-		UNIT_OWNER_REASON="单元里找不到 ExecStart/WorkingDirectory，无法判定归属"
+	if [ -n "$show" ]; then
+		wd=$(printf '%s\n' "$show" | sed -n 's/^WorkingDirectory=//p' | head -1)
+	fi
+	if [ -z "$wd" ] && [ -r "$up" ]; then
+		wd=$(grep -E '^WorkingDirectory=' "$up" 2>/dev/null | head -1 | sed 's/^WorkingDirectory=//')
+		while [ "${wd#[-@+!]}" != "$wd" ]; do wd="${wd#[-@+!]}"; done
+		wd=$(printf '%s' "$wd" | tr -d '"')
+	fi
+	printf '%s' "$wd"
+}
+
+# unit_ownership <unit_path>：这个单元是不是本次 --base 的
+#   0 = 属于；1 = 不属于；2 = 无法判定（归属说明写入 UNIT_OWNER_REASON）
+# 只按单元名认领会误伤同机其它插件端：单元名可以重名，同名单元可能正托管着别的目录。
+# 判定规则：ExecStart 的**所有**参数里，任一参数的真实路径落在 $BASE 下即属于本目录
+# （覆盖 bash 包装、env 前缀、相对路径），WorkingDirectory 作为辅助判据。
+# 解析不出任何线索时按「不属于」保守处理，并把判断依据写进 UNIT_OWNER_REASON。
+unit_ownership() {
+	local up="$1" base_real="" wd="" tokens="" t norm="" matched="" seen=""
+	UNIT_OWNER_REASON=""
+	base_real=$(normalize_path "$BASE" 2>/dev/null || printf '%s' "$BASE")
+	wd=$(unit_workdir "$up" 2>/dev/null || true)
+	tokens=$(unit_execstart_tokens "$up" 2>/dev/null || true)
+	if [ -z "$tokens" ] && [ -z "$wd" ]; then
+		UNIT_OWNER_REASON="单元里解析不到 ExecStart/WorkingDirectory，无法判定归属（按外来单元处理）"
 		return 2
 	fi
-	if [ -n "$exec_path" ]; then
-		norm=$(normalize_path "$exec_path" 2>/dev/null || printf '%s' "$exec_path")
+	while IFS= read -r t; do
+		[ -n "$t" ] || continue
+		seen="${seen} ${t}"
+		# 只把「像路径」的参数当候选：start、-s、VAR=x 这类没有 / 的直接跳过
+		case "$t" in */*) ;; *) continue ;; esac
+		# 相对路径按 WorkingDirectory 拼成绝对路径
+		if [ "${t#/}" = "$t" ]; then
+			[ -n "$wd" ] || continue
+			t="${wd%/}/$t"
+		fi
+		norm=$(normalize_path "$t" 2>/dev/null || printf '%s' "$t")
 		case "$norm" in
-		"$base_real"/*)
-			UNIT_OWNER_REASON="ExecStart=$exec_path 位于 $base_real 下"
-			return 0
+		"$base_real"|"$base_real"/*)
+			matched="$norm"
+			break
 			;;
 		esac
+	done <<<"$tokens"
+	if [ -n "$matched" ]; then
+		UNIT_OWNER_REASON="ExecStart 参数 $matched 位于 $base_real 下"
+		return 0
 	fi
 	if [ -n "$wd" ]; then
 		norm=$(normalize_path "$wd" 2>/dev/null || printf '%s' "$wd")
@@ -697,7 +750,7 @@ unit_ownership() {
 			return 0
 		fi
 	fi
-	UNIT_OWNER_REASON="ExecStart=${exec_path:-<空>} / WorkingDirectory=${wd:-<空>} 不指向 $base_real"
+	UNIT_OWNER_REASON="ExecStart=${seen# } / WorkingDirectory=${wd:-<空>} 均未指向 $base_real"
 	return 1
 }
 
