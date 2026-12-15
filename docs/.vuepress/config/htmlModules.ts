@@ -1,6 +1,6 @@
 // 通过 config/themeConfig.ts 的 htmlModules 字段注入页面
 // 中英各一份：英文站用 locales['/en/'].htmlModules，避免首页侧栏出现中文社群文案。
-// 当前投放：自家站点 AiShop（https://aishop.jpom.top/ ）
+// 当前投放：自家站点 AiShop（https://aishop.amail.win/ ）
 //   - sidebarT 所有文档页左侧边栏顶部（赞助商广告位，原 5 个赞助商轮播已下架，现在只放 AiShop 一张卡）
 //   - 首页广告位在 docs/index.md、docs/en/index.md 的 .aishop-banner 横幅里：
 //     首页右侧栏被 index.md 自己的 .main-right{display: none} 关掉了，homeSidebarB 不会渲染，
@@ -30,7 +30,7 @@ import { VdoingThemeConfig } from "vuepress-theme-vdoing/types";
 // 文档页左侧边栏顶部：AiShop 投放卡（中文）
 const sidebarAdZh = `
   <div class="aishop-ad-wrap">
-    <a class="aishop-ad" href="https://aishop.jpom.top/" target="_blank" rel="noopener nofollow">
+    <a class="aishop-ad" href="https://aishop.amail.win/" target="_blank" rel="noopener nofollow">
       <span class="aishop-ad-tag">赞助商广告</span>
       <span class="aishop-ad-brand"><span class="aishop-ad-mark">A</span>AiShop · AI 订阅充值</span>
       <span class="aishop-ad-title">ChatGPT Plus / Pro 直充</span>
@@ -43,7 +43,7 @@ const sidebarAdZh = `
 // 文档页左侧边栏顶部：AiShop 投放卡（英文）
 const sidebarAdEn = `
   <div class="aishop-ad-wrap">
-    <a class="aishop-ad" href="https://aishop.jpom.top/" target="_blank" rel="noopener nofollow">
+    <a class="aishop-ad" href="https://aishop.amail.win/" target="_blank" rel="noopener nofollow">
       <span class="aishop-ad-tag">Sponsored</span>
       <span class="aishop-ad-brand"><span class="aishop-ad-mark">A</span>AiShop · AI Subscriptions</span>
       <span class="aishop-ad-title">ChatGPT Plus / Pro top-up</span>

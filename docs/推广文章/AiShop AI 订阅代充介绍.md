@@ -34,7 +34,7 @@ tags:
 
 ## 三、我现在用的站点
 
-**👉 [AiShop · AI 订阅充值](https://aishop.jpom.top/)**
+**👉 [AiShop · AI 订阅充值](https://aishop.amail.win/)**
 
 它的做法比较「工程化」，两点我比较认可：
 
@@ -47,7 +47,7 @@ tags:
 
 ## 四、下单流程（实测）
 
-1. 打开 [https://aishop.jpom.top/](https://aishop.jpom.top/)，选服务与档位；
+1. 打开 [https://aishop.amail.win/](https://aishop.amail.win/)，选服务与档位；
 2. ChatGPT：站内下单付款 → 订单页拿到卡密 → 按「使用介绍」在官方页面兑换 / 充值；
 3. Gemini：加页面上的微信 → 报档位和账号邮箱 → 付款 → 等开通或收 CDK；
 4. 需要发票：把抬头、税号、订单号（或下单邮箱）发给客服；
