@@ -31,11 +31,9 @@ import { VdoingThemeConfig } from "vuepress-theme-vdoing/types";
 const sidebarAdZh = `
   <div class="aishop-ad-wrap">
     <a class="aishop-ad" href="https://aishop.amail.win/" target="_blank" rel="noopener nofollow">
-      <span class="aishop-ad-tag">赞助商广告</span>
-      <span class="aishop-ad-brand"><span class="aishop-ad-mark">A</span>AiShop · AI 订阅充值</span>
+      <span class="aishop-ad-head"><span class="aishop-ad-tag">赞助商广告</span><span class="aishop-ad-brand"><span class="aishop-ad-mark">A</span>AiShop · AI 订阅充值</span></span>
       <span class="aishop-ad-title">ChatGPT Plus / Pro 直充</span>
-      <span class="aishop-ad-desc">支付宝 / 微信付款，付款后秒发卡密</span>
-      <span class="aishop-ad-cta">去看看 →</span>
+      <span class="aishop-ad-desc">支付宝 / 微信付款，秒发卡密 <span class="aishop-ad-cta">去看看 →</span></span>
     </a>
     <button type="button" class="aishop-ad-close" aria-label="关闭广告" onclick="this.closest('.aishop-ad-wrap').remove()">收</button>
   </div>`;
@@ -44,11 +42,9 @@ const sidebarAdZh = `
 const sidebarAdEn = `
   <div class="aishop-ad-wrap">
     <a class="aishop-ad" href="https://aishop.amail.win/" target="_blank" rel="noopener nofollow">
-      <span class="aishop-ad-tag">Sponsored</span>
-      <span class="aishop-ad-brand"><span class="aishop-ad-mark">A</span>AiShop · AI Subscriptions</span>
+      <span class="aishop-ad-head"><span class="aishop-ad-tag">Sponsored</span><span class="aishop-ad-brand"><span class="aishop-ad-mark">A</span>AiShop · AI Subscriptions</span></span>
       <span class="aishop-ad-title">ChatGPT Plus / Pro top-up</span>
-      <span class="aishop-ad-desc">Alipay / WeChat payment, card code issued instantly</span>
-      <span class="aishop-ad-cta">View site →</span>
+      <span class="aishop-ad-desc">Alipay / WeChat payment, card code issued instantly <span class="aishop-ad-cta">View site →</span></span>
     </a>
     <button type="button" class="aishop-ad-close" aria-label="Close ad" onclick="this.closest('.aishop-ad-wrap').remove()">×</button>
   </div>`;
@@ -56,11 +52,9 @@ const sidebarAdEn = `
 const lcayunAdZh = `
   <div class="aishop-ad-wrap">
     <a class="aishop-ad" href="https://www.lcayun.com/?utm_source=jpom&utm_medium=referral&utm_campaign=jpom_docs" target="_blank" rel="noopener nofollow">
-      <span class="aishop-ad-tag">赞助商广告</span>
-      <span class="aishop-ad-brand"><img class="aishop-ad-logo" src="/images/friends/ad/lcayun-logo.png" alt="莱卡云">莱卡云</span>
+      <span class="aishop-ad-head"><span class="aishop-ad-tag">赞助商广告</span><span class="aishop-ad-brand"><img class="aishop-ad-logo" src="/images/friends/ad/lcayun-logo.png" alt="莱卡云">莱卡云</span></span>
       <span class="aishop-ad-title">用云服务器部署 Jpom</span>
-      <span class="aishop-ad-desc">香港、日本、新加坡等多地区可选，按需配置云服务器。</span>
-      <span class="aishop-ad-cta">去看看 →</span>
+      <span class="aishop-ad-desc">香港、日本、新加坡等多地区可选，按需配置云服务器。 <span class="aishop-ad-cta">去看看 →</span></span>
     </a>
     <button type="button" class="aishop-ad-close" aria-label="关闭广告" onclick="this.closest('.aishop-ad-wrap').remove()">收</button>
   </div>`;
@@ -68,11 +62,9 @@ const lcayunAdZh = `
 const lcayunAdEn = `
   <div class="aishop-ad-wrap">
     <a class="aishop-ad" href="https://www.lcayun.com/?utm_source=jpom&utm_medium=referral&utm_campaign=jpom_docs" target="_blank" rel="noopener nofollow">
-      <span class="aishop-ad-tag">Sponsored</span>
-      <span class="aishop-ad-brand"><img class="aishop-ad-logo" src="/images/friends/ad/lcayun-logo.png" alt="Lcayun">Lcayun</span>
+      <span class="aishop-ad-head"><span class="aishop-ad-tag">Sponsored</span><span class="aishop-ad-brand"><img class="aishop-ad-logo" src="/images/friends/ad/lcayun-logo.png" alt="Lcayun">Lcayun</span></span>
       <span class="aishop-ad-title">Deploy Jpom on cloud servers</span>
-      <span class="aishop-ad-desc">Hong Kong, Japan, Singapore and more regions; cloud servers on demand.</span>
-      <span class="aishop-ad-cta">View site →</span>
+      <span class="aishop-ad-desc">Hong Kong, Japan, Singapore and more; cloud servers on demand. <span class="aishop-ad-cta">View site →</span></span>
     </a>
     <button type="button" class="aishop-ad-close" aria-label="Close ad" onclick="this.closest('.aishop-ad-wrap').remove()">×</button>
   </div>`;
