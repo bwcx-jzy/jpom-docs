@@ -1,6 +1,7 @@
 import { UserPlugins } from "vuepress/config";
 import dayjs from "dayjs";
 import seoEnhance from "./seo";
+import pagefindSearch from "../plugins/pagefind-search/index";
 
 // 插件配置
 export default <UserPlugins>[
@@ -47,8 +48,8 @@ export default <UserPlugins>[
   //     ],
   //   },
   // ],
-  // 官网：https://github.com/leo-buneev/vuepress-plugin-fulltext-search
-  ["fulltext-search"],
+  // Pagefind 本地全文搜索：本地 SearchBox 组件 + 构建后 `npm run pagefind` 生成索引
+  pagefindSearch as any,
 
   [
     "one-click-copy",
