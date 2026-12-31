@@ -248,6 +248,7 @@ export default [
         items: [
           { text: "Stable releases (2.11.x)", link: "/en/pages/changelog/new/" },
           { text: "Beta releases (2.11.x)", link: "/en/pages/changelog/new-beta/" },
+          { text: "MCP Server changelog", link: "/en/pages/mcp-changelog/" },
           { text: "2.10.x release notes", link: "/en/pages/9b918a/" },
         ],
       },

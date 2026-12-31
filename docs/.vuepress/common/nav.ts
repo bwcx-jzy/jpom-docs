@@ -215,6 +215,7 @@ export default [
         items: [
           { text: "稳定版本 release", link: "/pages/changelog/new/" },
           { text: "内测版本 beta", link: "/pages/changelog/new-beta/" },
+          { text: "MCP Server 更新日志", link: "/pages/mcp-changelog/" },
         ],
       },
       {
