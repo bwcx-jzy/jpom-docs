@@ -11,6 +11,9 @@
 
 # https://github.com/AdoptOpenJDK/openjdk-docker/blob/master/8/jdk/centos/Dockerfile.hotspot.releases.full
 # https://github.com/carlossg/docker-maven/blob/master/openjdk-8/Dockerfile
+#
+# 用法：bash install.sh [Server|Agent|AgentGo][-版本号] [jdk+mvn+node+default+service+beta+offline+authorize] [token|离线安装包路径]
+#   Server / Agent 为 Java 实现（需要 JDK）；AgentGo 为 Go 插件端（免 JDK，仅 Linux，按 uname -m 自动选 amd64/arm64）
 
 function absPath() {
 	dir="$1"
@@ -354,23 +357,33 @@ if [[ -z "${JPOM_TYPE}" ]]; then
 	JPOM_TYPE="Server"
 fi
 
-# 截取指定版本
+# 截取指定版本：只有末尾「-数字版本」才算版本号，避免把 agent-go 这类带连字符的类型拆坏
 versions=""
-temp_result=$(echo ${JPOM_TYPE} | grep "-")
-if [ "${temp_result}" != "" ]; then
-	JPOM_TYPE=$(echo "${temp_result}" | awk -F '-' '{print $1}')
-	versions=$(echo "${temp_result}" | awk -F '-' '{print $2}')
-fi
-# 下载类型转小写
-url_type=$(echo "${JPOM_TYPE}" | tr '[:upper:]' '[:lower:]')
-# 判断类型是否合法
-if [ "$url_type" == "server" ]; then
-	JPOM_TYPE="Server"
-elif [ "$url_type" == "agent" ]; then
-	JPOM_TYPE="Agent"
+raw_type=$(echo "${JPOM_TYPE}" | tr '[:upper:]' '[:lower:]')
+if [[ "$raw_type" =~ ^(.+)-([0-9][0-9a-zA-Z._-]*)$ ]]; then
+	base_type="${BASH_REMATCH[1]}"
+	versions="${BASH_REMATCH[2]}"
 else
-	errorExit "不支持的 $url_type 类型,请检查是否填写正确的参数"
+	base_type="$raw_type"
 fi
+# 判断类型是否合法：Go 插件端用 AgentGo（也接受 agent-go / goagent / go-agent）
+case "$base_type" in
+server)
+	JPOM_TYPE="Server"
+	url_type="server"
+	;;
+agent)
+	JPOM_TYPE="Agent"
+	url_type="agent"
+	;;
+agentgo | agent-go | goagent | go-agent)
+	JPOM_TYPE="AgentGo"
+	url_type="agentgo"
+	;;
+*)
+	errorExit "不支持的 $raw_type 类型,请检查是否填写正确的参数（可选 Server / Agent / AgentGo）"
+	;;
+esac
 
 fileName="${JPOM_TYPE}.tar.gz"
 
@@ -389,23 +402,30 @@ if [ "$offline" == "" ]; then
 else
 	fileName="$3"
 	if [ "$fileName" == "" ]; then
-		errorExit "请指定离线安装包参数：./install.sh $JPOM_TYPE offline $JPOM_TYPE.tar.gz"
+		errorExit "请指定离线安装包参数：./install.sh $JPOM_TYPE offline <本地安装包.tar.gz>"
 	fi
 	if [[ ! -f "$fileName" ]]; then
 		errorExit "安装包文件不存在"
 	fi
 fi
 
-## check java path
-javaCommand=$(checkCommand java)
-if [[ "$javaCommand" == "not found" ]]; then
-	echo "不能正常安装"
-	errorExit "Cannot find a Java JDK. Please set either set JAVA or put java (>=1.8) in your PATH."
+## check java path：Go 插件端是静态二进制，不需要 JDK
+if [ "$JPOM_TYPE" == "AgentGo" ]; then
+	echo "Go 插件端（AgentGo）免 JDK，跳过 Java 环境检查"
+else
+	javaCommand=$(checkCommand java)
+	if [[ "$javaCommand" == "not found" ]]; then
+		echo "不能正常安装"
+		errorExit "Cannot find a Java JDK. Please set either set JAVA or put java (>=1.8) in your PATH.（如需免 JDK 可使用 AgentGo 安装 Go 插件端）"
+	fi
+	echo "use java : $javaCommand"
 fi
 
-echo "use java : $javaCommand"
-
-jpom_dir=/usr/local/jpom-${url_type}
+if [ "$JPOM_TYPE" == "AgentGo" ]; then
+	jpom_dir=/usr/local/jpom-agent-go
+else
+	jpom_dir=/usr/local/jpom-${url_type}
+fi
 # 提示用户安装目录
 echo ">>>>>默认安装目录 ${jpom_dir}<<<<<"
 
@@ -478,20 +498,58 @@ echo "开始安装：${JPOM_TYPE} ${versions}, 安装目录 ${jpom_dir}"
 # 创建指定目录
 mkdir -p "${jpom_dir}" && cd "${jpom_dir}" || exit
 
-sh_array=("./bin/Agent.sh" "./Agent.sh" "./bin/Server.sh" "./Server.sh")
+# 服务端、Java 插件端、Go 插件端的管理入口都不允许在非空固定目录被一键安装覆盖：
+# 解压会重写 conf/application.yml 与 bin/，已有安装/引擎切换请走升级或 switch-agent.sh
+sh_array=("./bin/Agent.sh" "./Agent.sh" "./bin/Server.sh" "./Server.sh" "./bin/AgentGo.sh" "./AgentGo.sh")
 for element in "${sh_array[@]}"; do
 	if [ -f "$element" ] || [ -f "./${JPOM_TYPE}.sh" ]; then
-		errorExit "${jpom_dir} 目录下已经存在管理 $element 命令,请不要重复安装"
+		errorExit "${jpom_dir} 目录下已经存在管理 $element 命令,请不要重复安装（Java/Go 插件端互切请用 switch-agent.sh，不要用一键安装覆盖已有目录）"
 	fi
 done
 
+if [ "$JPOM_TYPE" == "AgentGo" ] && [ "$offline" == "" ]; then
+	# Go 插件端安装包按平台分发：agent-go-<version>-release-linux-<arch>.tar.gz
+	os_name=$(uname -s | tr '[:upper:]' '[:lower:]')
+	if [ "$os_name" != "linux" ]; then
+		errorExit "Go 插件端一键安装目前仅支持 Linux（当前系统：$os_name）；macOS/Windows 请按文档手动下载 agent-go-<version>-release-<os>-<arch>.tar.gz 安装"
+	fi
+	arch_name=$(uname -m)
+	case "$arch_name" in
+	x86_64 | amd64)
+		go_arch="amd64"
+		;;
+	aarch64 | arm64)
+		go_arch="arm64"
+		;;
+	*)
+		errorExit "不支持的 CPU 架构：$arch_name（Go 插件端一键安装支持 x86_64 / aarch64）"
+		;;
+	esac
+	fileName="agent-go-${versions}-release-linux-${go_arch}.tar.gz"
+fi
 # 判断是否存在文件
 if [[ ! -f "${fileName}" ]]; then
 	echo "================开始下载 $fileName================"
-	curl -LfSo "${fileName}" "https://${downloadHost}/$use_tag/${versions}/${url_type}-${versions}-release.tar.gz${authorizeUrl}"
+	if [ "$JPOM_TYPE" == "AgentGo" ]; then
+		curl -LfSo "${fileName}" "https://${downloadHost}/$use_tag/${versions}/agent-go-${versions}-release-linux-${go_arch}.tar.gz${authorizeUrl}"
+	else
+		curl -LfSo "${fileName}" "https://${downloadHost}/$use_tag/${versions}/${url_type}-${versions}-release.tar.gz${authorizeUrl}"
+	fi
 fi
 # 解压
-tar -zxf "${fileName}" -C "${jpom_dir}"
+if [ "$JPOM_TYPE" == "AgentGo" ]; then
+	# 官方 Go 安装包内有一层 agent-go-<version>-release-<os>-<arch>/ 目录，铺平到安装根目录
+	if tar -tzf "${fileName}" | sed -n '1p' | grep -q '/'; then
+		tar -zxf "${fileName}" -C "${jpom_dir}" --strip-components=1 || errorExit "解压安装包失败：${fileName}"
+	else
+		tar -zxf "${fileName}" -C "${jpom_dir}" || errorExit "解压安装包失败：${fileName}"
+	fi
+	if [[ ! -f "./bin/AgentGo.sh" ]] || [[ ! -f "./bin/agent" ]]; then
+		errorExit "Go 插件端安装包内容不完整（缺少 bin/AgentGo.sh 或 bin/agent）：${fileName}"
+	fi
+else
+	tar -zxf "${fileName}" -C "${jpom_dir}"
+fi
 # 删除安装包
 rm -f "${fileName}"
 
@@ -508,20 +566,51 @@ if [ -z "$shName" ]; then
 fi
 
 # 判断是否需要安装服务
+service_started=0
 if [[ $(echo "$module" | grep "service") != "" ]]; then
 	echo "================开始安装服务================"
-	if [ ! -f "./bin/Service.sh" ]; then
-		cat >&2 <<-EOF
-			ERROR: Service.sh not found .
-		EOF
+	if [ "$JPOM_TYPE" == "AgentGo" ]; then
+		if [ "$(id -u)" != "0" ]; then
+			errorExit "安装 systemd 服务需要 root 权限，请使用 root 或 sudo 执行"
+		fi
+		if [ ! -f "./bin/install-service.sh" ]; then
+			errorExit "Go 插件端安装包缺少 bin/install-service.sh（该版本过旧），请升级到 2.11.16 及以上后重试"
+		fi
+		# 运行用户取当前用户（root），与解压出的目录属主一致，保证 data/、logs/ 可写
+		if ! bash "./bin/install-service.sh" --base "$jpom_dir" --engine go --user "$(id -un)" --group "$(id -gn)"; then
+			errorExit "Go 插件端服务安装失败（install-service.sh），可排查后手动执行：bash $jpom_dir/bin/install-service.sh --base $jpom_dir --engine go"
+		fi
+		if ! command_exists systemctl; then
+			errorExit "未找到 systemctl（当前环境不是 systemd 管理），请去掉 service 模块，改用 bin/AgentGo.sh start 启动"
+		fi
+		if ! systemctl start jpom-agent; then
+			errorExit "systemd 服务启动失败：systemctl status jpom-agent / journalctl -u jpom-agent"
+		fi
+		service_started=1
+		echo "systemd 服务 jpom-agent 已启动并设置开机自启"
+	else
+		if [ ! -f "./bin/Service.sh" ]; then
+			cat >&2 <<-EOF
+				ERROR: Service.sh not found .
+			EOF
+		fi
+		# 安装并设置开机自启
+		bash "./bin/Service.sh" install enable
 	fi
-	# 安装并设置开机自启
-	bash "./bin/Service.sh" install enable
 fi
 if [ "$offline" == "" ]; then
 	# 删除安装命令
 	rm -f "${binAbsPath}/install.sh"
 fi
-echo "================开始启动================"
-# 启动
-bash "$shName" start "$ARGS"
+if [ "$service_started" == "1" ]; then
+	echo "Go 插件端已由 systemd 单元 jpom-agent 托管启动，无需再次执行 AgentGo.sh start"
+else
+	echo "================开始启动================"
+	# 启动
+	if [ "$JPOM_TYPE" == "AgentGo" ]; then
+		# AgentGo.sh 不接收 install.sh 的整串参数（$ARGS 为 "AgentGo default" 这类单个参数），只传 start
+		bash "$shName" start
+	else
+		bash "$shName" start "$ARGS"
+	fi
+fi

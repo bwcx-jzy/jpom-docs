@@ -176,11 +176,11 @@ The demo system at **<https://demo.jpom.top>** is reachable again — try node m
 - The demo is restricted in permissions and endpoints, **do not put private or personal data in it**, and it may be reset at any time
 - More details (higher-privilege account, restricted endpoints): [About the online demo](/en/pages/2e4ffc/)
 
-### One-click install the agent [installation guide](/en/pages/install/)
+### One-click install the Java agent (requires a JDK) [installation guide](/en/pages/install/)
 
 Default port: `2123`
 
-If the server has no JDK, JDK 8 is installed automatically
+The Java agent requires a JDK; if the server has no JDK, JDK 8 is installed automatically
 
 <code-group>
   <code-block title="centos" active>
@@ -212,6 +212,21 @@ bash install.sh Agent jdk
 
 ::: tip Note
 The agent is optional — install it only if your setup needs one. See the [installation guide](/en/pages/install/) for details.
+:::
+
+### One-click install the Go agent (no JDK) [installation guide](/en/pages/install/)
+
+Default port: `2123`; the Go agent is a single binary and **needs no JDK**. On Linux it is one command too (the script picks the amd64 / arm64 package from `uname -m` and installs into `/usr/local/jpom-agent-go/`; root/sudo required):
+
+```bash
+# default layout
+curl -fsSL https://jpom.top/docs/install.sh | bash -s AgentGo default
+# default layout + register as a system service
+curl -fsSL https://jpom.top/docs/install.sh | bash -s AgentGo default+service
+```
+
+::: tip Note
+The Java and Go agents can share one configuration/data set for a switch, but only one runs at a time; macOS/Windows install the package manually. See [Go agent installation and deployment](/en/pages/go-agent/install/).
 :::
 
 

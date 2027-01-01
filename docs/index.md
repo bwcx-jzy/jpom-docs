@@ -203,11 +203,11 @@ Jpom 从 2017 年诞生、2019 年发布第一个版本，至今已经历 `150+`
 - 演示环境做了权限限制与接口限制，**请勿存放私有/隐私数据**，可能随时还原
 - 更多说明（高权账号、限制的接口等）：[演示系统说明](/pages/2e4ffc/)
 
-### 一键安装插件端 [详细的安装说明文档](/pages/install/)
+### 一键安装 Java 插件端（需要 JDK） [详细的安装说明文档](/pages/install/)
 
 默认端口：`2123`
 
-如果服务器中没有 jdk 会自动安装 jdk8
+Java 插件端需要 JDK，如果服务器中没有 jdk 会自动安装 jdk8
 
 <code-group>
   <code-block title="centos" active>
@@ -241,6 +241,20 @@ bash install.sh Agent jdk
 插件端是可选项，实际根据您使用情况来决定是否需要安装。详细说明请看[详细的安装说明文档](/pages/install/)
 :::
 
+### 一键安装 Go 插件端（免 JDK） [详细的安装说明文档](/pages/install/)
+
+默认端口：`2123`；Go 插件端是单二进制，**不需要 JDK**。Linux 下同样一行命令安装（脚本按 `uname -m` 自动选择 amd64 / arm64 安装包，默认装到 `/usr/local/jpom-agent-go/`，需要 root/sudo）：
+
+```bash
+# 一键安装（默认路径）
+curl -fsSL https://jpom.top/docs/install.sh | bash -s AgentGo default
+# 一键默认安装 + 自动配置开机自启服务
+curl -fsSL https://jpom.top/docs/install.sh | bash -s AgentGo default+service
+```
+
+::: tip 说明
+Go 插件端与 Java 插件端可共用一份 conf/data 互切，但同一时间只能运行一个；macOS/Windows 请手动下载安装包，完整说明见 [Go 插件端安装与部署](/pages/go-agent/install/)。
+:::
 
 ### 一键安装服务端 [详细的安装说明文档](/pages/install/)
 
