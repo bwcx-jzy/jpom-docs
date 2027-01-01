@@ -180,7 +180,7 @@ The demo system at **<https://demo.jpom.top>** is reachable again — try node m
 
 Default port: `2123`
 
-The Java agent requires a JDK; if the server has no JDK, JDK 8 is installed automatically
+The Java agent requires a JDK (JDK 25 from 2.12.x, JDK 8 for 2.11.x and earlier); if the server has no matching JDK, the script installs it automatically
 
 <code-group>
   <code-block title="centos" active>
@@ -234,7 +234,7 @@ The Java and Go agents can share one configuration/data set for a switch, but on
 
 Default port: `2122`
 
-If the server has no JDK, JDK 8 is installed automatically
+If the server has no matching JDK, the script installs it automatically (JDK 25 from 2.12.x, JDK 8 for 2.11.x and earlier)
 
 <code-group>
   <code-block title="centos" active>

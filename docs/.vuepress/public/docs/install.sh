@@ -14,6 +14,7 @@
 #
 # 用法：bash install.sh [Server|Agent|AgentGo][-版本号] [jdk+mvn+node+default+service+beta+offline+authorize] [token|离线安装包路径]
 #   Server / Agent 为 Java 实现（需要 JDK）；AgentGo 为 Go 插件端（免 JDK，仅 Linux，按 uname -m 自动选 amd64/arm64）
+#   jdk 模块按目标 Jpom 版本自动选 JDK：2.12.x 起 JDK 25，2.11.x 及以前 JDK 8
 
 function absPath() {
 	dir="$1"
@@ -200,17 +201,32 @@ function installJdkFn() {
 			echo "WARN: 环境变量文件 $userProfileName 中已存在 CLASSPATH，保留原配置" >&2
 		fi
 
-		download_url=$(curl -fsS "https://${downloadHost}/jdk-url/${jdk_major}/${ARCH}${authorizeUrl}" 2>/dev/null || true)
+		# JDK 地址优先取 CI 每日刷新的 download_link 清单（Gitee 权威 / GitHub 镜像），再回退下载中心 jdk-url；
+		# 清单里的镜像可能清理旧文件或被反爬拦截，下载失败时继续换下一个来源，最后回退 Adoptium API 直链
+		jdk_sources=()
+		for manifest_url in \
+			"https://gitee.com/dromara/Jpom/raw/download_link/jdk/${jdk_major}/${ARCH}" \
+			"https://raw.githubusercontent.com/dromara/Jpom/download_link/jdk/${jdk_major}/${ARCH}" \
+			"https://${downloadHost}/jdk-url/${jdk_major}/${ARCH}${authorizeUrl}"; do
+			manifest_result=$(curl -LfsS --connect-timeout 15 -m 30 "$manifest_url" 2>/dev/null | head -1 | tr -d '\r' || true)
+			case "$manifest_result" in
+			https://*) jdk_sources+=("$manifest_result") ;;
+			esac
+		done
+		jdk_sources+=("https://api.adoptium.net/v3/binary/latest/${jdk_major}/ga/linux/${ARCH}/jdk/hotspot/normal/eclipse")
 
-		if [[ -z "$download_url" ]]; then
-			errorExit "获取 JDK ${jdk_major} 下载地址失败：当前架构 ${ARCH_O}（jdk-url/${jdk_major}/${ARCH}）可能没有对应安装包，请检查网络/下载中心，或手动安装 JDK ${jdk_major} 后去掉 jdk 模块重试：https://${downloadHost}"
-		fi
-		if ! curl -LfSo jdk.tar.gz "${download_url}"; then
-			errorExit "JDK下载失败，请检查下载地址 : $download_url"
-		fi
-		#	检查下载内容是否为合法压缩包（避免把错误页/空文件当成 JDK）
-		if [[ ! -s jdk.tar.gz ]] || ! tar -tzf jdk.tar.gz >/dev/null 2>&1; then
-			errorExit "JDK压缩包无效，请检查下载地址或网络 : $download_url"
+		jdk_downloaded=0
+		download_url=""
+		for download_url in "${jdk_sources[@]}"; do
+			echo "尝试下载 JDK ${jdk_major}：${download_url}"
+			if curl -LfSo jdk.tar.gz --connect-timeout 15 --max-time 1800 "${download_url}" && [[ -s jdk.tar.gz ]] && tar -tzf jdk.tar.gz >/dev/null 2>&1; then
+				jdk_downloaded=1
+				break
+			fi
+			rm -f jdk.tar.gz
+		done
+		if [ "$jdk_downloaded" != "1" ]; then
+			errorExit "下载 JDK ${jdk_major} 失败（架构 ${ARCH_O}）：已尝试 download_link 清单、下载中心 jdk-url 与 Adoptium API 直链，请检查网络，或手动安装 JDK ${jdk_major} 后去掉 jdk 模块重试"
 		fi
 		#
 		jdk_name=$(tar -tzf jdk.tar.gz | head -1 | cut -d/ -f1)

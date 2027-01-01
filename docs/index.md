@@ -207,7 +207,7 @@ Jpom 从 2017 年诞生、2019 年发布第一个版本，至今已经历 `150+`
 
 默认端口：`2123`
 
-Java 插件端需要 JDK，如果服务器中没有 jdk 会自动安装 jdk8
+Java 插件端需要 JDK（2.12.x 起要求 JDK 25，2.11.x 及以前 JDK 8），如果服务器中没有匹配版本的 JDK 会自动安装（2.12.x 起 JDK 25，2.11.x 及以前 JDK 8）
 
 <code-group>
   <code-block title="centos" active>
@@ -260,7 +260,7 @@ Go 插件端与 Java 插件端可共用一份 conf/data 互切，但同一时间
 
 默认端口：`2122`
 
-如果服务器中没有 jdk 会自动安装 jdk8
+如果服务器中没有匹配版本的 JDK 会自动安装（2.12.x 起 JDK 25，2.11.x 及以前 JDK 8）
 
 <code-group>
   <code-block title="centos" active>
