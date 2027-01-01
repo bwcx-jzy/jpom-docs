@@ -54,6 +54,7 @@ export default [
       {
         text: "大版本升级",
         items: [
+          { text: "v2.11.X 迁移到 v2.12.X", link: "/pages/upgrade/2.11.x-to-2.12.x/" },
           { text: "v2.10.X 迁移到 v2.11.X", link: "/pages/upgrade/2.10.x-to-2.11.x/" },
           { text: "v2.9.X 迁移到 v2.10.X", link: "/pages/upgrade/2.9.x-to-2.10.x/" },
           { text: "v2.8.X 迁移到 v2.9.X", link: "/pages/upgrade/2.8.x-to-2.9.x/" },

@@ -74,6 +74,7 @@ export default [
         text: "Upgrading",
         items: [
           { text: "Upgrading the version", link: "/en/pages/FQA/upgrade/" },
+          { text: "v2.11.x → v2.12.x", link: "/en/pages/upgrade/2.11.x-to-2.12.x/" },
           { text: "v2.10.x → v2.11.x", link: "/en/pages/upgrade/2.10.x-to-2.11.x/" },
           { text: "v2.9.x → v2.10.x", link: "/en/pages/upgrade/2.9.x-to-2.10.x/" },
           { text: "v2.8.x → v2.9.x", link: "/en/pages/upgrade/2.8.x-to-2.9.x/" },
