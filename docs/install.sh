@@ -14,6 +14,7 @@
 #
 # 用法：bash install.sh [Server|Agent|AgentGo][-版本号] [jdk+mvn+node+default+service+beta+offline+authorize] [token|离线安装包路径]
 #   Server / Agent 为 Java 实现（需要 JDK）；AgentGo 为 Go 插件端（免 JDK，仅 Linux，按 uname -m 自动选 amd64/arm64）
+#   jdk 模块按目标 Jpom 版本自动选 JDK：2.12.x 起 JDK 25，2.11.x 及以前 JDK 8
 
 function absPath() {
 	dir="$1"
@@ -137,11 +138,32 @@ function mustMkdir() {
 	echo "$dir"
 }
 
-# 安装 jdk
+# 安装 jdk：按目标 Jpom 版本选择大版本（2.12.x 起要求 JDK 25，2.11.x 及以前用 JDK 8）
 function installJdkFn() {
+	jdk_major="${jdk_major:-8}"
 	javaCommand=$(checkCommand java)
+	needInstallJdk=0
 	if [[ "$javaCommand" == "not found" ]]; then
-		echo "不存在 java 环境,开始尝试安装"
+		echo "不存在 java 环境,开始尝试安装 JDK ${jdk_major}"
+		needInstallJdk=1
+	else
+		existing_java_version=$("$javaCommand" -version 2>&1 | awk -F'"' '/version/ {print $2; exit}')
+		if [[ -z "$existing_java_version" ]]; then
+			existing_java_version=$("$javaCommand" -version 2>&1 | awk '/version/ {print $3; exit}')
+		fi
+		existing_java_major=$(echo "$existing_java_version" | awk -F. '{ if ($1 == "1") print $2; else print $1 }')
+		if [[ "$existing_java_major" =~ ^[0-9]+$ ]]; then
+			if [ "$existing_java_major" -lt "$jdk_major" ]; then
+				echo "已安装 java ${existing_java_version}，低于目标 Jpom 版本要求的 JDK ${jdk_major}，开始安装 JDK ${jdk_major}"
+				needInstallJdk=1
+			else
+				echo "已经存在java环境${javaCommand}（${existing_java_version}），满足 JDK ${jdk_major} 要求"
+			fi
+		else
+			echo "WARN: 无法识别已安装 java 的版本（${existing_java_version:-unknown}），跳过 JDK ${jdk_major} 安装；如启动失败请手动安装 JDK ${jdk_major}" >&2
+		fi
+	fi
+	if [ "$needInstallJdk" == "1" ]; then
 		ARCH_O=$(uname -m)
 		# 判断系统架构
 		case "${ARCH_O}" in
@@ -179,17 +201,32 @@ function installJdkFn() {
 			echo "WARN: 环境变量文件 $userProfileName 中已存在 CLASSPATH，保留原配置" >&2
 		fi
 
-		download_url=$(curl -s https://${downloadHost}/jdk-url/8/${ARCH}${authorizeUrl})
+		# JDK 地址优先取 CI 每日刷新的 download_link 清单（Gitee 权威 / GitHub 镜像），再回退下载中心 jdk-url；
+		# 清单里的镜像可能清理旧文件或被反爬拦截，下载失败时继续换下一个来源，最后回退 Adoptium API 直链
+		jdk_sources=()
+		for manifest_url in \
+			"https://gitee.com/dromara/Jpom/raw/download_link/jdk/${jdk_major}/${ARCH}" \
+			"https://raw.githubusercontent.com/dromara/Jpom/download_link/jdk/${jdk_major}/${ARCH}" \
+			"https://${downloadHost}/jdk-url/${jdk_major}/${ARCH}${authorizeUrl}"; do
+			manifest_result=$(curl -LfsS --connect-timeout 15 -m 30 "$manifest_url" 2>/dev/null | head -1 | tr -d '\r' || true)
+			case "$manifest_result" in
+			https://*) jdk_sources+=("$manifest_result") ;;
+			esac
+		done
+		jdk_sources+=("https://api.adoptium.net/v3/binary/latest/${jdk_major}/ga/linux/${ARCH}/jdk/hotspot/normal/eclipse")
 
-		if [[ -z "$download_url" ]]; then
-			errorExit "获取 JDK 下载地址失败，请检查网络或下载中心：https://${downloadHost}"
-		fi
-		if ! curl -LfSo jdk.tar.gz "${download_url}"; then
-			errorExit "JDK下载失败，请检查下载地址 : $download_url"
-		fi
-		#	检查下载内容是否为合法压缩包（避免把错误页/空文件当成 JDK）
-		if [[ ! -s jdk.tar.gz ]] || ! tar -tzf jdk.tar.gz >/dev/null 2>&1; then
-			errorExit "JDK压缩包无效，请检查下载地址或网络 : $download_url"
+		jdk_downloaded=0
+		download_url=""
+		for download_url in "${jdk_sources[@]}"; do
+			echo "尝试下载 JDK ${jdk_major}：${download_url}"
+			if curl -LfSo jdk.tar.gz --connect-timeout 15 --max-time 1800 "${download_url}" && [[ -s jdk.tar.gz ]] && tar -tzf jdk.tar.gz >/dev/null 2>&1; then
+				jdk_downloaded=1
+				break
+			fi
+			rm -f jdk.tar.gz
+		done
+		if [ "$jdk_downloaded" != "1" ]; then
+			errorExit "下载 JDK ${jdk_major} 失败（架构 ${ARCH_O}）：已尝试 download_link 清单、下载中心 jdk-url 与 Adoptium API 直链，请检查网络，或手动安装 JDK ${jdk_major} 后去掉 jdk 模块重试"
 		fi
 		#
 		jdk_name=$(tar -tzf jdk.tar.gz | head -1 | cut -d/ -f1)
@@ -208,7 +245,7 @@ function installJdkFn() {
 # >>> jpom java >>>
 export JAVA_HOME=$useDir/${jdk_name}
 export CLASSPATH=.:\$JAVA_HOME/lib/dt.jar:\$JAVA_HOME/lib/tools.jar
-export PATH=\$PATH:\$JAVA_HOME/bin
+export PATH=\$JAVA_HOME/bin:\$PATH
 # <<< jpom java <<<
 EOF
 		echo "use profile $userProfileName"
@@ -219,8 +256,11 @@ EOF
 		if [[ "$(checkCommand java)" == "not found" ]]; then
 			errorExit "JDK 安装完成但当前终端仍找不到 java，请手动执行 source $userProfileName 后重试"
 		fi
-	else
-		echo "已经存在java环境${javaCommand}"
+		current_java_version=$("$(checkCommand java)" -version 2>&1 | awk -F'"' '/version/ {print $2; exit}')
+		current_java_major=$(echo "$current_java_version" | awk -F. '{ if ($1 == "1") print $2; else print $1 }')
+		if [[ "$current_java_major" =~ ^[0-9]+$ ]] && [ "$current_java_major" -lt "$jdk_major" ]; then
+			errorExit "JDK ${jdk_major} 安装完成，但当前 java 仍是 ${current_java_version}（$(checkCommand java)）：请检查 PATH 优先级（新 JDK 需要排在旧 java 前面）或 source $userProfileName 后重试"
+		fi
 	fi
 
 }
@@ -395,6 +435,32 @@ if [[ $(echo "$module" | grep "default") != "" ]]; then
 	fi
 fi
 
+use_tag="release"
+if [[ $(echo "$module" | grep "beta") != "" ]]; then
+	use_tag="beta"
+fi
+
+if [ "$offline" == "" ]; then
+	if [[ -z "${versions}" ]]; then
+		# 获取最新的版本号（依赖安装前先取，用于决定 JDK 大版本）
+		versions=$(curl -LfsS https://jpom.top/docs/versions.$use_tag.tag)
+	fi
+
+	if [[ -z "${versions}" ]]; then
+		errorExit "没有可以的版本号"
+	fi
+fi
+
+# 按目标 Jpom 版本解析 JDK 大版本：2.12.x 起要求 JDK 25，2.11.x 及以前用 JDK 8
+jdk_major=8
+if [[ "$versions" =~ ^([0-9]+)\.([0-9]+) ]]; then
+	ver_major=$((10#${BASH_REMATCH[1]}))
+	ver_minor=$((10#${BASH_REMATCH[2]}))
+	if [ "$ver_major" -gt 2 ] || { [ "$ver_major" -eq 2 ] && [ "$ver_minor" -ge 12 ]; }; then
+		jdk_major=25
+	fi
+fi
+
 #开始准备安装相关依赖、判断是否未离线安装
 
 if [ "$offline" == "" ]; then
@@ -416,7 +482,7 @@ else
 	javaCommand=$(checkCommand java)
 	if [[ "$javaCommand" == "not found" ]]; then
 		echo "不能正常安装"
-		errorExit "Cannot find a Java JDK. Please set either set JAVA or put java (>=1.8) in your PATH.（如需免 JDK 可使用 AgentGo 安装 Go 插件端）"
+		errorExit "Cannot find a Java JDK (>=${jdk_major}). Please set either set JAVA or put java in your PATH.（如需免 JDK 可使用 AgentGo 安装 Go 插件端）"
 	fi
 	echo "use java : $javaCommand"
 fi
@@ -477,21 +543,6 @@ if [[ $(echo "$module" | grep "default") == "" ]]; then
 	askInstallPath
 fi
 
-use_tag="release"
-if [[ $(echo "$module" | grep "beta") != "" ]]; then
-	use_tag="beta"
-fi
-
-if [ "$offline" == "" ]; then
-	if [[ -z "${versions}" ]]; then
-		# 获取最新的版本号
-		versions=$(curl -LfsS https://jpom.top/docs/versions.$use_tag.tag)
-	fi
-
-	if [[ -z "${versions}" ]]; then
-		errorExit "没有可以的版本号"
-	fi
-fi
 jpom_dir=$(absPath "$jpom_dir")
 jpom_dir=$(mustMkdir "$jpom_dir" "jpom $JPOM_TYPE")
 echo "开始安装：${JPOM_TYPE} ${versions}, 安装目录 ${jpom_dir}"
